@@ -153,7 +153,11 @@ export async function onRequestPost({ request, env, waitUntil }) {
       if (s.url) rows.push(['refurl', s.url]);
       // 공개 직후 자동 방문 의심 칸(2026-11-11 관제탑, techprice tp-1105-2 와 같은 형식): 유튜브 캠페인 + PC + 공개 1시간 안인 방문을 캠페인별로 따로 센다.
       // 유튜브 손님 2주 50명·쿠팡 이동 0 중 링크마다 정확히 2번씩 오는 방문이 사람인지 가리려는 것. 외부 합계에서 빼지 않는다(칸만 — 판정은 사람이)
-      if (s.url && /^youtube \//.test(s.url) && device(ua) === 'PC' && afterSlot()) rows.push(['ytbot', s.url]);
+      if (s.url && /^youtube \//.test(s.url) && device(ua) === 'PC' && afterSlot()) {
+        rows.push(['ytbot', s.url]);
+        // 같은 방문의 착지 쪽 종류(2026-11-29 담당 에이전트) — 키 '쪽 종류|PC'. landdev '…|PC|외부' 에서 빼면 사람으로 보이는 PC 외부 착지가 된다(11/28 PC 외부 착지 5 중 4 가 이 방문)
+        rows.push(['ytbotland', `${pageKind(path)}|PC`]);
+      }
     } else if (b.f) {
       // 사이트 안 이동: 앞 페이지|이 페이지 (둘 다 사이트맵 경로일 때만)
       const prev = norm(String(b.f).slice(0, 200));
