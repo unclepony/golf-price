@@ -1,6 +1,0 @@
-[
- {"id":"relink-garmin-approach-z82","query":"가민 어프로치 Z82","must":["z82"],"mustAny":["가민","garmin"],"exclude":["케이스","중고","배터리","필름","리퍼"]},
- {"id":"relink-garmin-approach-z82-b","query":"가민 Z82 레이저 거리측정기","must":["z82"],"mustAny":["가민","garmin"],"exclude":["케이스","중고","배터리","필름","리퍼"]},
- {"id":"relink-golfbuddy-atom","query":"골프버디 아톰 거리측정기","must":["골프버디"],"mustAny":["아톰","atom"],"exclude":["케이스","중고","배터리","2s","3s","보이스"]},
- {"id":"relink-caddytalk-cube","query":"캐디톡 큐브 레이저 거리측정기","must":["캐디톡","큐브"],"exclude":["케이스","실리콘","배터리","중고","필름"]}
-]
