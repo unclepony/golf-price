@@ -1,16 +1,10 @@
 {
   "_설명": "src/prices/coupang-refresh.mjs 가 관리한다. 상품 id → { price: 1.5배 넘게 튄 API 값(반영 보류), held: 그때 유지한 직전 값, first: 처음 본 날, last: 마지막으로 본 날 }. 다음 날 이후 같은 값이 다시 나오면 반영하고 지운다.",
-  "mizuno-elite-glove": {
-    "price": 12900,
-    "held": 24000,
-    "first": "2026-11-28",
-    "last": "2026-11-28"
-  },
   "ua-phantom-fore-boa-shoes": {
-    "price": 107800,
+    "price": 107900,
     "held": 210900,
-    "first": "2026-11-28",
-    "last": "2026-11-28"
+    "first": "2026-11-30",
+    "last": "2026-11-30"
   },
   "majesty-sublime-women-fairway": {
     "price": 1961000,
@@ -18,10 +12,10 @@
     "first": "2026-11-29",
     "last": "2026-11-29"
   },
-  "baro-putting-gate": {
-    "price": 17700,
-    "held": 33850,
-    "first": "2026-11-29",
-    "last": "2026-11-29"
+  "prgr-crystalegg-women-utility": {
+    "price": 251620,
+    "held": 436900,
+    "first": "2026-11-30",
+    "last": "2026-11-30"
   }
 }
