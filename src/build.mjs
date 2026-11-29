@@ -987,16 +987,23 @@ function brandSection(g) {
 const seasonOn = (g) => !!g.season?.months?.includes(Number(TODAY.slice(5, 7)));
 // 예산별 1순위 표(2026-11-22 관제탑): 가이드 위쪽에 '○○만원 미만 / ○~○만원 / ○○만원 이상' 가격 구간마다 편집 점수 순위가 가장 높은 상품을
 // 가격·쿠팡 버튼과 함께 둔다. 실력 단계 표만으로는 "20만원대 골프백 추천" 같은 예산 질문의 답이 쪽 안에 없었다(새 쪽은 만들지 않는다).
-// 구간 경계는 그 가이드 상품들의 실제 쿠팡 판매가 분포(3등분)를 만원 단위로 맞춘 값이고, 순위는 rankedPicks 그대로다. 가격은 콘텐츠 지문에서 뺀다.
+// 구간 경계는 그 가이드 상품들의 실제 쿠팡 판매가 분포(3등분)를 단위(5천·1만·10만원)로 맞춘 값이고, 순위는 rankedPicks 그대로다. 가격은 콘텐츠 지문에서 뺀다.
 function budgetBox(g) {
   const ps = rankedPicks(g).filter((pk) => !GONE[pk.id] && outHref(pk.id) && freshPrice(pk.id) && !warned(g, pk));
   if (ps.length < 9) return '';
   const prices = ps.map((pk) => freshPrice(pk.id).won).sort((a, b) => a - b);
-  const unit = prices[prices.length - 1] >= 300000 ? 100000 : prices[prices.length - 1] >= 60000 ? 10000 : 5000;
-  const cut = (q) => Math.max(unit, Math.round(prices[Math.floor((prices.length - 1) * q)] / unit) * unit);
-  const c1 = cut(1 / 3), c2 = cut(2 / 3);
+  const unitOf = (w) => (w >= 300000 ? 100000 : w >= 60000 ? 10000 : 5000);
+  const at = (q) => prices[Math.floor((prices.length - 1) * q)];
+  const cutsBy = (unit) => [1 / 3, 2 / 3].map((q) => Math.max(unit, Math.round(at(q) / unit) * unit));
+  let [c1, c2] = cutsBy(unitOf(prices[prices.length - 1]));
+  // 2026-11-29 낮 관제탑: 가장 비싼 한 상품 때문에 단위가 10만원이 되면 싼 상품이 몰린 가이드(연습용품 5,300~520,000원 → 두 경계 모두 10만원,
+  // 웨지 → 두 경계 모두 20만원)는 구간이 하나로 겹쳐 표가 통째로 빠졌다. 겹칠 때만 2/3 지점 가격으로 단위를 다시 고른다(이미 표가 있는 가이드는 그대로).
+  let fell = false;
+  if (!(c1 < c2)) { [c1, c2] = cutsBy(unitOf(at(2 / 3))); fell = true; }
   if (!(c1 < c2)) return '';
-  const man = (w) => (w % 10000 === 0 ? `${w / 10000}만원` : won(w));
+  // 다시 고른 표는 한 표 안에서 표기를 맞춘다(25,000원~5만원처럼 섞이지 않게 — sonnet 검토). 원래 표는 예전 표기 그대로
+  const mixed = fell && (c1 % 10000 !== 0 || c2 % 10000 !== 0);
+  const man = (w) => (!mixed && w % 10000 === 0 ? `${w / 10000}만원` : won(w));
   const bands = [[`${man(c1)} 미만`, (w) => w < c1], [`${man(c1)}~${man(c2)}`, (w) => w >= c1 && w < c2], [`${man(c2)} 이상`, (w) => w >= c2]];
   const rows = bands.map(([label, f]) => [label, ps.find((pk) => f(freshPrice(pk.id).won)), ps.filter((pk) => f(freshPrice(pk.id).won)).length]).filter(([, pk]) => pk);
   if (rows.length < 2) return '';
