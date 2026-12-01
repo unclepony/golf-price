@@ -1,0 +1,209 @@
+[
+ {
+  "id": "ping-anser-2-putter",
+  "category": "putter",
+  "name": "핑 앤서 2 퍼터 (2024)",
+  "query": "핑 2024 앤서 2 퍼터",
+  "must": [
+   "퍼터"
+  ],
+  "exclude": [
+   "그립",
+   "중고",
+   "pld"
+  ],
+  "mustAny": [
+   "anser2",
+   "앤서2"
+  ],
+  "min": 150000,
+  "max": 900000
+ },
+ {
+  "id": "odyssey-aione-tripletrack-putter",
+  "category": "putter",
+  "name": "오디세이 Ai-ONE 트리플트랙 퍼터",
+  "query": "오디세이 Ai-ONE 트리플트랙 퍼터",
+  "must": [
+   "트리플트랙",
+   "퍼터"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버"
+  ],
+  "min": 180000,
+  "max": 550000
+ },
+ {
+  "id": "odyssey-white-hot-og-2ball-putter",
+  "category": "putter",
+  "name": "오디세이 화이트 핫 OG 투볼 퍼터",
+  "query": "오디세이 화이트 핫 OG 2볼 퍼터",
+  "must": [
+   "og",
+   "퍼터"
+  ],
+  "exclude": [
+   "여성",
+   "레이디",
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립",
+   "aione",
+   "ai-one",
+   "텐",
+   "버사",
+   "versa"
+  ],
+  "mustAny": [
+   "투볼",
+   "2볼",
+   "2ball",
+   "2-ball",
+   "twoball"
+  ]
+ },
+ {
+  "id": "ping-tomcat14-putter",
+  "category": "putter",
+  "name": "핑 탐캣 14 퍼터 (2023)",
+  "query": "핑 2023 탐캣 14 퍼터",
+  "must": [
+   "퍼터"
+  ],
+  "exclude": [
+   "먼디",
+   "mundy",
+   "타인",
+   "tyne",
+   "4종",
+   "미드",
+   "mid",
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "여성",
+   "레이디",
+   "스티커",
+   "보호필름"
+  ],
+  "mustAny": [
+   "탐캣",
+   "tomcat"
+  ]
+ },
+ {
+  "id": "ping-tyne-h-putter",
+  "category": "putter",
+  "name": "핑 타인 H 퍼터 (2024)",
+  "query": "핑 타인H 퍼터 2024",
+  "must": [
+   "퍼터"
+  ],
+  "exclude": [
+   "pld",
+   "타인g",
+   "타인 g",
+   "타인4",
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "여성",
+   "레이디",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "프로디",
+   "어린이"
+  ],
+  "mustAny": [
+   "타인h",
+   "타인 h",
+   "tyneh",
+   "tyne h"
+  ]
+ },
+ {
+  "id": "lab-mezz1-max-putter",
+  "category": "putter",
+  "name": "LAB 골프 MEZZ.1 MAX 퍼터",
+  "query": "랩골프 메즈1 맥스 퍼터",
+  "must": [
+   "퍼터"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "여성",
+   "레이디",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "프로디",
+   "어린이"
+  ],
+  "mustAny": [
+   "메즈1맥스",
+   "메즈1 맥스",
+   "mezz1max",
+   "mezz.1max",
+   "mezz.1 max",
+   "mezz1 max",
+   "메즈.1 맥스"
+  ]
+ },
+ {
+  "id": "lab-oz1i-putter",
+  "category": "putter",
+  "name": "LAB 골프 OZ.1i 퍼터",
+  "query": "랩골프 OZ.1 퍼터",
+  "must": [
+   "퍼터"
+  ],
+  "exclude": [
+   "hs",
+   "힐샤프트",
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "여성",
+   "레이디",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "프로디",
+   "어린이"
+  ],
+  "mustAny": [
+   "oz.1i",
+   "oz1i",
+   "오즈1i"
+  ]
+ }
+]
