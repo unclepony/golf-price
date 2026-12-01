@@ -1,113 +1,266 @@
 {
   "date": "2026-12-01",
   "by": {
+    "act": {
+      "직접·북마크|/p/xxio14-driver": 1,
+      "캠페인: chatgpt.com|/g/golf-shoes-recommend": 1,
+      "캠페인: chatgpt.com|/g/womens-iron-recommend": 1,
+      "캠페인: chatgpt.com|/p/taylormade-gloire27-women-iron": 1
+    },
     "asn": {
-      "AS4766 Sudogwonseobubonbu": 1
+      "AS17853 LGTELECOM": 1,
+      "AS3559 Korea Telecom": 1,
+      "AS4766 Sudogwonseobubonbu": 1,
+      "AS9644 SK Telecom": 3
+    },
+    "asncamp": {
+      "AS17853 LGTELECOM|chatgpt.com|모바일": 1,
+      "AS9644 SK Telecom|chatgpt.com|모바일": 3
     },
     "bot": {
-      "ChatGPT-User|/": 1,
+      "ChatGPT-User|/": 3,
       "ChatGPT-User|/g/golf-ball-compare-intermediate": 1,
+      "ChatGPT-User|/p/taylormade-qi-iron": 1,
+      "ChatGPT-User|/p/taylormade-qi4dmaxlite-women-rescue": 1,
       "ChatGPT-User|/vs/ecco-biom-c4-shoes-vs-adidas-codechaos-shoes": 1,
-      "Googlebot|/robots.txt": 1,
+      "GPTBot|/sitemap.xml": 1,
+      "Googlebot|/robots.txt": 2,
+      "Googlebot|/sitemap.xml": 1,
       "OAI-SearchBot|/": 1,
-      "OAI-SearchBot|/c/bag": 1,
-      "OAI-SearchBot|/c/ball": 5,
-      "OAI-SearchBot|/c/driver": 2,
+      "OAI-SearchBot|/c/bag": 4,
+      "OAI-SearchBot|/c/ball": 8,
+      "OAI-SearchBot|/c/driver": 4,
       "OAI-SearchBot|/c/glove": 1,
       "OAI-SearchBot|/c/gps": 1,
-      "OAI-SearchBot|/c/iron": 2,
-      "OAI-SearchBot|/c/launch": 1,
-      "OAI-SearchBot|/c/practice": 4,
+      "OAI-SearchBot|/c/iron": 4,
+      "OAI-SearchBot|/c/launch": 3,
+      "OAI-SearchBot|/c/practice": 6,
       "OAI-SearchBot|/c/putter": 3,
-      "OAI-SearchBot|/c/rangefinder": 2,
+      "OAI-SearchBot|/c/rangefinder": 4,
       "OAI-SearchBot|/c/shoes": 5,
       "OAI-SearchBot|/c/wedge": 1,
-      "OAI-SearchBot|/g/driver-recommend-2026": 3,
+      "OAI-SearchBot|/c/wood": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 5,
+      "OAI-SearchBot|/g/driver-recommend-2026-advanced": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-beginner": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
       "OAI-SearchBot|/g/fairway-wood-recommend": 1,
-      "OAI-SearchBot|/g/golf-bag-recommend": 1,
-      "OAI-SearchBot|/g/golf-ball-compare": 3,
+      "OAI-SearchBot|/g/fairway-wood-recommend-beginner": 1,
+      "OAI-SearchBot|/g/golf-bag-recommend": 3,
+      "OAI-SearchBot|/g/golf-ball-compare": 5,
       "OAI-SearchBot|/g/golf-ball-compare-advanced": 1,
       "OAI-SearchBot|/g/golf-ball-compare-beginner": 1,
-      "OAI-SearchBot|/g/golf-gift-guide-2026": 1,
-      "OAI-SearchBot|/g/golf-shoes-recommend": 2,
+      "OAI-SearchBot|/g/golf-ball-compare-pro": 1,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 3,
+      "OAI-SearchBot|/g/golf-glove-recommend": 1,
+      "OAI-SearchBot|/g/golf-shoes-recommend": 4,
       "OAI-SearchBot|/g/golf-watch-recommend": 1,
-      "OAI-SearchBot|/g/iron-recommend": 1,
-      "OAI-SearchBot|/g/launch-monitor-recommend": 2,
-      "OAI-SearchBot|/g/practice-gear-recommend": 4,
+      "OAI-SearchBot|/g/golf-watch-recommend-beginner": 1,
+      "OAI-SearchBot|/g/iron-recommend": 3,
+      "OAI-SearchBot|/g/iron-recommend-advanced": 1,
+      "OAI-SearchBot|/g/iron-recommend-beginner": 1,
+      "OAI-SearchBot|/g/iron-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/iron-recommend-pro": 1,
+      "OAI-SearchBot|/g/launch-monitor-recommend": 4,
+      "OAI-SearchBot|/g/practice-gear-recommend": 6,
       "OAI-SearchBot|/g/practice-gear-recommend-beginner": 1,
-      "OAI-SearchBot|/g/putter-recommend": 2,
+      "OAI-SearchBot|/g/putter-recommend": 4,
+      "OAI-SearchBot|/g/putter-recommend-advanced": 1,
       "OAI-SearchBot|/g/putter-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend-intermediate": 1,
       "OAI-SearchBot|/g/putter-recommend-pro": 1,
-      "OAI-SearchBot|/g/rangefinder-recommend": 3,
+      "OAI-SearchBot|/g/rangefinder-recommend": 4,
       "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
       "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
       "OAI-SearchBot|/g/rangefinder-recommend-pro": 1,
+      "OAI-SearchBot|/g/utility-recommend": 1,
+      "OAI-SearchBot|/g/utility-recommend-beginner": 1,
       "OAI-SearchBot|/g/womens-driver-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-advanced": 1,
       "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-pro": 1,
       "OAI-SearchBot|/g/womens-fairway-wood-recommend": 1,
       "OAI-SearchBot|/g/womens-fairway-wood-recommend-advanced": 1,
-      "OAI-SearchBot|/g/womens-iron-recommend": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend": 3,
+      "OAI-SearchBot|/g/womens-iron-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/womens-shoes-recommend": 1,
       "OAI-SearchBot|/g/womens-utility-recommend": 1,
       "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/p/amareo-swing-plane-trainer": 1,
+      "OAI-SearchBot|/p/birdiemaker-divot-hacker": 1,
+      "OAI-SearchBot|/p/callaway-apex26-ut-utility": 1,
+      "OAI-SearchBot|/p/callaway-apex26-uw-utility": 1,
       "OAI-SearchBot|/p/callaway-paradym-fairway": 1,
       "OAI-SearchBot|/p/footjoy-stacooler-women-pair-glove": 1,
+      "OAI-SearchBot|/p/golfit-g269-weight-ring": 1,
+      "OAI-SearchBot|/p/goodprep-alignment-stick": 1,
+      "OAI-SearchBot|/p/h1-hinge-stick": 1,
+      "OAI-SearchBot|/p/layerlab-xputt": 1,
+      "OAI-SearchBot|/p/majesty-prestigio14-hybrid": 1,
+      "OAI-SearchBot|/p/pgm-l-shape-bodyturn-trainer": 1,
       "OAI-SearchBot|/p/ping-g425-max-fairway": 1,
+      "OAI-SearchBot|/p/saiveina-large-swing-mat": 1,
+      "OAI-SearchBot|/p/swingclassic-bodyturn-sickle": 1,
+      "OAI-SearchBot|/p/swingmaker-head-weight-trainer": 1,
       "OAI-SearchBot|/p/taylormade-synfit-glove": 1,
       "OAI-SearchBot|/p/taylormade-tp-flex-glove": 1,
       "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
       "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
       "OAI-SearchBot|/qa/utility-4-recommend": 1,
-      "OAI-SearchBot|/robots.txt": 1,
+      "OAI-SearchBot|/robots.txt": 3,
       "Yeti|/": 1,
+      "Yeti|/p/garmin-marq-golfer-gen2": 1,
       "Yeti|/p/phigolf-2": 1,
       "Yeti|/robots.txt": 1,
+      "bingbot|/c/rangefinder": 1,
       "bingbot|/c/wedge": 1,
+      "bingbot|/g/golf-watch-recommend": 1,
       "bingbot|/g/golf-watch-recommend-pro": 1,
+      "bingbot|/g/womens-driver-recommend": 1,
       "bingbot|/jp/mizuno-jpx-one-driver": 1,
       "bingbot|/p/elord-dynas9-women-utility": 1,
       "bingbot|/p/mizuno-jpxq-women-iron": 1,
+      "bingbot|/p/ping-g440-lst-fairway": 1,
       "bingbot|/p/ping-g440-max-fairway": 1,
+      "bingbot|/p/taylormade-tp5x": 1,
       "bingbot|/p/titleist-velocity": 1,
+      "bingbot|/p/xxio13x-hybrid": 1,
+      "bingbot|/robots.txt": 2,
       "bingbot|/sitemap-products.xml": 1,
-      "bingbot|/sitemap.xml": 1,
+      "bingbot|/sitemap.xml": 2,
       "bingbot|/vs/callaway-xforged-max-iron-vs-ping-i525-iron": 1,
-      "bingbot|/vs/ecco-biom-c4-shoes-vs-footjoy-premiere-packard-shoes": 1
+      "bingbot|/vs/ecco-biom-c4-shoes-vs-footjoy-premiere-packard-shoes": 1,
+      "bingbot|/vs/footjoy-stasof-glove-vs-titleist-players-glove": 1
     },
     "cty": {
-      "KR": 1
+      "KR": 6
     },
     "depth": {
+      "/g/womens-iron-recommend|첫 화면": 2,
+      "/p/taylormade-gloire27-women-iron|25%": 1,
+      "/p/xxio14-driver|50%": 1,
       "/|25%": 1
     },
     "dev": {
-      "PC": 1
+      "PC": 1,
+      "모바일": 5
     },
     "hour": {
+      "11": 1,
+      "13": 1,
+      "14": 3,
       "00": 1
     },
     "landdev": {
+      "/g|모바일|외부": 4,
+      "/p|모바일|직접·지인": 1,
       "홈|PC|직접·지인": 1
     },
+    "nav": {
+      "/g/womens-iron-recommend|/p/taylormade-gloire27-women-iron": 1
+    },
+    "navpos": {
+      "비교표|/g→/p": 1
+    },
+    "out": {
+      "/p/taylormade-gloire27-women-iron|taylormade-gloire27-women-iron": 1
+    },
+    "outact": {
+      "조작 후|캠페인: chatgpt.com": 1
+    },
+    "outcamp": {
+      "chatgpt.com|taylormade-gloire27-women-iron": 1
+    },
+    "outdev": {
+      "/p|모바일|상품 페이지": 1
+    },
+    "outdevx": {
+      "/p|모바일|외부": 1
+    },
+    "outref": {
+      "캠페인: chatgpt.com": 1
+    },
+    "pos": {
+      "상품 페이지": 1
+    },
     "pv": {
-      "/": 1
+      "/": 1,
+      "/g/golf-shoes-recommend": 1,
+      "/g/womens-iron-recommend": 3,
+      "/p/taylormade-gloire27-women-iron": 1,
+      "/p/xxio14-driver": 1
+    },
+    "pvprice": {
+      "가격 보임|/p/taylormade-gloire27-women-iron": 1,
+      "가격 보임|/p/xxio14-driver": 1
     },
     "ref": {
-      "직접·북마크": 1
+      "직접·북마크": 2,
+      "캠페인: chatgpt.com": 4
     },
     "refland": {
-      "직접·북마크|/": 1
+      "직접·북마크|/": 1,
+      "직접·북마크|/p/xxio14-driver": 1,
+      "캠페인: chatgpt.com|/g/golf-shoes-recommend": 1,
+      "캠페인: chatgpt.com|/g/womens-iron-recommend": 3
+    },
+    "refurl": {
+      "chatgpt.com": 4
+    },
+    "seen": {
+      "/g/golf-shoes-recommend": 1,
+      "/g/womens-iron-recommend": 2,
+      "/p/taylormade-gloire27-women-iron": 1,
+      "/p/xxio14-driver": 1
+    },
+    "seendev": {
+      "/g|모바일": 3,
+      "/p|모바일": 2
+    },
+    "seenpos": {
+      "결론 표": 3,
+      "상품 페이지": 2
+    },
+    "seenref": {
+      "직접·북마크": 1,
+      "캠페인: chatgpt.com": 4
     },
     "skip": {
       "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 3
     },
     "stay": {
+      "/g/womens-iron-recommend|10초 미만": 1,
+      "/g/womens-iron-recommend|1~3분": 1,
+      "/p/taylormade-gloire27-women-iron|10초 미만": 1,
+      "/p/xxio14-driver|30초~1분": 1,
       "/|10초 미만": 1
     },
     "visit": {
-      "/": 1
+      "/": 1,
+      "/g/golf-shoes-recommend": 1,
+      "/g/womens-iron-recommend": 3,
+      "/p/xxio14-driver": 1
+    },
+    "xpv": {
+      "/g/golf-shoes-recommend": 1,
+      "/g/womens-iron-recommend": 3,
+      "/p/taylormade-gloire27-women-iron": 1
     }
   },
-  "journey": []
+  "journey": [
+    {
+      "hour": "14",
+      "pid": "taylormade-gloire27-women-iron",
+      "page": "/p/taylormade-gloire27-women-iron",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-iron-recommend",
+      "trail": "/g/womens-iron-recommend → /p/taylormade-gloire27-women-iron",
+      "steps": 2,
+      "secs": 125,
+      "dev": "모바일",
+      "pos": "상품 페이지"
+    }
+  ]
 }

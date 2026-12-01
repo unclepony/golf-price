@@ -1,17 +1,5 @@
 {
   "_설명": "src/prices/coupang-refresh.mjs 가 관리한다. 상품 id → { price: 1.5배 넘게 튄 API 값(반영 보류), held: 그때 유지한 직전 값, first: 처음 본 날, last: 마지막으로 본 날 }. 다음 날 이후 같은 값이 다시 나오면 반영하고 지운다.",
-  "ua-phantom-fore-boa-shoes": {
-    "price": 107900,
-    "held": 210900,
-    "first": "2026-11-30",
-    "last": "2026-11-30"
-  },
-  "prgr-crystalegg-women-utility": {
-    "price": 251620,
-    "held": 436900,
-    "first": "2026-11-30",
-    "last": "2026-11-30"
-  },
   "callaway-winter-glory-women-pair-glove": {
     "price": 28090,
     "held": 48400,
@@ -27,6 +15,30 @@
   "monkeygrip-powerpad-glove": {
     "price": 22000,
     "held": 38000,
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+  },
+  "footjoy-stacooler-women-pair-glove": {
+    "price": 39800,
+    "held": 20850,
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+  },
+  "footjoy-weathersof-women-glove": {
+    "price": 23900,
+    "held": 13560,
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+  },
+  "nike-air-max-1-86-og-g-shoes": {
+    "price": 114900,
+    "held": 199000,
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+  },
+  "adidas-multifit-glove": {
+    "price": 15000,
+    "held": 27440,
     "first": "2026-12-01",
     "last": "2026-12-01"
   }
