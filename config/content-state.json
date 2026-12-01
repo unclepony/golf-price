@@ -2603,8 +2603,8 @@
       "d": "2026-11-30"
     },
     "/p/majesty-prestigio13-women-utility": {
-      "h": "f371506acd25520c",
-      "d": "2026-11-28"
+      "h": "e6df3d9f441fa416",
+      "d": "2026-12-01"
     },
     "/p/callaway-elyte-maxfast-driver": {
       "h": "6c742d2df1cc48df",
@@ -3387,8 +3387,8 @@
       "d": "2026-11-30"
     },
     "/p/pxg-lightning-women-hybrid": {
-      "h": "6fbb2a4e5e5fc3fd",
-      "d": "2026-11-24"
+      "h": "fc5ab8b1752dca36",
+      "d": "2026-12-01"
     },
     "/p/xxio-primeroyal6-women-hybrid": {
       "h": "f543826e5bd6d120",
@@ -4290,6 +4290,10 @@
       "h": "1316719b802e2b3e",
       "d": "2026-12-01"
     },
+    "/p/majesty-prestigio14-women-utility": {
+      "h": "87787d77d2e0a3b5",
+      "d": "2026-12-01"
+    },
     "/c/driver": {
       "h": "dbc0cf4a1d60600d",
       "d": "2026-12-01"
@@ -4299,7 +4303,7 @@
       "d": "2026-12-01"
     },
     "/c/utility": {
-      "h": "d9b73cffdcef8b14",
+      "h": "6bf7fe3ea60fa1d5",
       "d": "2026-12-01"
     },
     "/c/iron": {
@@ -4367,7 +4371,7 @@
       "d": "2026-12-01"
     },
     "/g/womens-utility-recommend": {
-      "h": "e5242df52d604769",
+      "h": "93bc2b06ba188142",
       "d": "2026-12-01"
     },
     "/g/wedge-recommend": {
@@ -4515,8 +4519,8 @@
       "d": "2026-11-30"
     },
     "/g/womens-utility-recommend-advanced": {
-      "h": "4f1237cc4ce5dc49",
-      "d": "2026-11-30"
+      "h": "8a71dad844f5faa7",
+      "d": "2026-12-01"
     },
     "/g/womens-utility-recommend-pro": {
       "h": "673a51b5208a5013",
@@ -4667,7 +4671,7 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "7d5c9e5753bf0423",
+      "h": "4ba8555e93ba9f9b",
       "d": "2026-12-01"
     },
     "/about": {
@@ -5514,6 +5518,36 @@
     },
     {
       "url": "/g/womens-fairway-wood-recommend-advanced",
+      "kind": "updated",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/p/majesty-prestigio13-women-utility",
+      "kind": "updated",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/p/pxg-lightning-women-hybrid",
+      "kind": "updated",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/p/majesty-prestigio14-women-utility",
+      "kind": "new",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/c/utility",
+      "kind": "updated",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/g/womens-utility-recommend",
+      "kind": "updated",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/g/womens-utility-recommend-advanced",
       "kind": "updated",
       "d": "2026-12-01"
     },
