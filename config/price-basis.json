@@ -2247,8 +2247,8 @@
       "d": "2026-11-08"
     },
     "odyssey-aione-tripletrack-putter": {
-      "won": 360000,
-      "d": "2026-11-23"
+      "won": 250000,
+      "d": "2026-12-02"
     },
     "odyssey-aione-twoball-putter": {
       "won": 240000,
@@ -2702,17 +2702,33 @@
       "won": 279000,
       "d": "2026-11-30"
     },
+    "ping-scottsdale-anser2d-putter": {
+      "won": 299000,
+      "d": "2026-12-02"
+    },
     "ping-scottsdale-anser4-putter": {
       "won": 358000,
       "d": "2026-11-08"
+    },
+    "ping-scottsdale-b63-putter": {
+      "won": 420000,
+      "d": "2026-12-02"
     },
     "ping-scottsdale-crazye-putter": {
       "won": 270000,
       "d": "2026-11-29"
     },
+    "ping-scottsdale-ds72-putter": {
+      "won": 358000,
+      "d": "2026-12-02"
+    },
     "ping-scottsdale-oslo3-putter": {
       "won": 264900,
       "d": "2026-11-29"
+    },
+    "ping-scottsdale-prime-tyne-c-putter": {
+      "won": 299000,
+      "d": "2026-12-02"
     },
     "ping-scottsdale-prime-tyne4-putter": {
       "won": 280000,
@@ -2726,9 +2742,17 @@
       "won": 540000,
       "d": "2026-11-16"
     },
+    "ping-scottsdale-tec-hayden-putter": {
+      "won": 540000,
+      "d": "2026-12-02"
+    },
     "ping-scottsdale-tec-ketsch-onset-putter": {
       "won": 540000,
       "d": "2026-11-16"
+    },
+    "ping-scottsdale-tec-ketsch4-putter": {
+      "won": 540000,
+      "d": "2026-12-02"
     },
     "ping-shea-putter": {
       "won": 274010,

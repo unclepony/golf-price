@@ -158,7 +158,7 @@
  {
   "category": "putter",
   "id": "ping-scottsdale-anser2d-putter",
-  "name": "핑 스캇데일 앤서 2D 퍼터 (2025)",
+  "name": "핑 스캇데일 앤서 2D 퍼터",
   "query": "핑 스캇데일 앤서 2D 퍼터",
   "must": [
    "퍼터",
@@ -312,7 +312,7 @@
  {
   "category": "putter",
   "id": "ping-scottsdale-prime-tyne-c-putter",
-  "name": "핑 스캇데일 프라임 타인 C 퍼터 (2025)",
+  "name": "핑 스캇데일 프라임 타인 C 퍼터",
   "query": "핑 스캇데일 프라임 타인 C 퍼터",
   "must": [
    "퍼터",
