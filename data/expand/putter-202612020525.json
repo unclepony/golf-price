@@ -1,0 +1,973 @@
+[
+ {
+  "category": "putter",
+  "id": "ping-scottsdale-tec-hayden-putter",
+  "name": "핑 스캇데일 TEC 헤이든 퍼터 (2026)",
+  "query": "핑 스캇데일 TEC 헤이든 퍼터",
+  "must": [
+   "퍼터"
+  ],
+  "mustAny": [
+   "헤이든",
+   "hayden"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디",
+   "pld",
+   "밀드"
+  ],
+  "min": 200000,
+  "max": 900000,
+  "summary": "핑 스캇데일 TEC 헤이든(2026)은 직선형 스트로크용 말렛입니다. 제조사 표기로 풀샤프트 오프셋 넥, 한 덩어리 PEBAX 페이스 인서트, 헤드 무게 360g이며, 윗면 초점과 긴 정렬선으로 정렬을 돕는 Eye Q 설계를 썼습니다.",
+  "points": [
+   "직선형 스트로크용 말렛",
+   "PEBAX 인서트(부드러운 타감)",
+   "풀샤프트 오프셋 · 360g · Eye Q 정렬"
+  ],
+  "sources": [
+   "https://ping.com/en-us/golf-clubs/putters/scottsdale-tec-hayden-putter",
+   "https://www.golfdigest.com/story/ping-scottsdale-tec-putters--what-you-need-to-know"
+  ],
+  "guidePick": {
+   "role": "직선형 말렛",
+   "forWhom": "스트로크가 곧게 오가고 정렬선을 따라 치는 것이 편한 고급자",
+   "short": "직선형 TEC 말렛",
+   "plus": "정렬",
+   "minus": "가격",
+   "pros": [
+    "긴 정렬선과 윗면 초점으로 겨냥이 쉬움",
+    "PEBAX 인서트로 타감이 부드러움"
+   ],
+   "cons": [
+    "아크가 큰 스트로크에는 맞지 않음",
+    "신모델이라 가격대가 높은 편"
+   ],
+   "scores": [
+    4,
+    3,
+    5,
+    2
+   ],
+   "specs": [
+    "말렛",
+    "TBD",
+    "풀샤프트 오프셋 · PEBAX 인서트 · 360g"
+   ],
+   "verdict": "직선형 스트로크로 정렬을 가장 중시하는 고급자용",
+   "skill": "고급"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "ping-scottsdale-tec-ketsch4-putter",
+  "name": "핑 스캇데일 TEC 케치 4 퍼터 (2026)",
+  "query": "핑 스캇데일 TEC 케치4 퍼터",
+  "must": [
+   "퍼터"
+  ],
+  "mustAny": [
+   "케치4",
+   "ketsch4"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디",
+   "온셋",
+   "onset",
+   "pld",
+   "밀드"
+  ],
+  "min": 200000,
+  "max": 900000,
+  "summary": "핑 스캇데일 TEC 케치 4(2026)는 케치 말렛에 앤서 4 형태의 넥을 달아 토우 행을 늘린 모델입니다. 제조사 설명상 아크가 강한 스트로크용이며, 넥은 라이·로프트 조정이 가능합니다.",
+  "points": [
+   "케치 말렛 + 앤서4형 넥(토우 행 큼)",
+   "아크가 강한 스트로크용",
+   "라이·로프트 조정 가능한 넥"
+  ],
+  "sources": [
+   "https://golf.com/gear/putters/ping-releases-two-new-putters/",
+   "https://www.worldwidegolfshops.com/insider/post/ping-introduces-new-scottsdale-tec-putters"
+  ],
+  "guidePick": {
+   "role": "아크형 말렛",
+   "forWhom": "말렛 안정감을 원하지만 스트로크 아크가 큰 상급자",
+   "short": "강한 아크용 TEC 말렛",
+   "plus": "아크 궁합",
+   "minus": "직선형엔 부적합",
+   "pros": [
+    "말렛인데도 페이스 회전이 자연스러운 토우 행",
+    "케치 헤드의 큰 관성으로 안정적"
+   ],
+   "cons": [
+    "직선형 스트로크에는 맞지 않음",
+    "가격대가 높은 편"
+   ],
+   "scores": [
+    4,
+    4,
+    4,
+    2
+   ],
+   "specs": [
+    "말렛",
+    "TBD",
+    "앤서4형 넥 · 토우 행 큼 · 조정 가능 넥"
+   ],
+   "verdict": "아크가 큰 스트로크로 말렛을 쓰고 싶은 상급자·프로용",
+   "skill": "프로"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "ping-scottsdale-anser2d-putter",
+  "name": "핑 스캇데일 앤서 2D 퍼터 (2025)",
+  "query": "핑 스캇데일 앤서 2D 퍼터",
+  "must": [
+   "퍼터",
+   "스캇데일"
+  ],
+  "mustAny": [
+   "앤서2d",
+   "anser2d"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디",
+   "pld",
+   "밀드",
+   "tec"
+  ],
+  "min": 150000,
+  "max": 800000,
+  "summary": "핑 스캇데일 앤서 2D(2025)는 크게 만든 앤서형 블레이드입니다. 제조사·매체 표기로 풀샤프트 오프셋, 약한 아크 스트로크용, 헤드 무게 360g입니다.",
+  "points": [
+   "큰 앤서형 블레이드",
+   "약한 아크 스트로크용",
+   "풀샤프트 · 360g"
+  ],
+  "sources": [
+   "https://www.golfdigest.com/story/ping-scottsdale-putters-for-2025--what-you-need-to-know",
+   "https://golfwrx.com/755297/ping-announces-2025-scottsdale-putter-lineup/"
+  ],
+  "guidePick": {
+   "role": "블레이드(큰 앤서)",
+   "forWhom": "앤서형 손맛을 원하면서 조금 더 큰 헤드로 안정감을 얻고 싶은 고급자",
+   "short": "큰 앤서 블레이드",
+   "plus": "손맛",
+   "minus": "말렛보다 관용 낮음",
+   "pros": [
+    "앤서 모양이라 어드레스가 익숙함",
+    "일반 앤서보다 헤드가 커 안정적"
+   ],
+   "cons": [
+    "말렛보다 빗맞음 관용이 낮음",
+    "직선형 스트로크와는 궁합이 덜함"
+   ],
+   "scores": [
+    3,
+    4,
+    3,
+    3
+   ],
+   "specs": [
+    "블레이드",
+    "TBD",
+    "풀샤프트 · 약한 아크용 · 360g"
+   ],
+   "verdict": "앤서 감각에 안정감을 조금 더하고 싶은 고급자용",
+   "skill": "고급"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "ping-scottsdale-b63-putter",
+  "name": "핑 스캇데일 B63 퍼터 (2025)",
+  "query": "핑 스캇데일 B63 퍼터",
+  "must": [
+   "퍼터",
+   "b63"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디",
+   "pld",
+   "밀드",
+   "tec"
+  ],
+  "min": 150000,
+  "max": 800000,
+  "summary": "핑 스캇데일 B63(2025)은 플랜지가 넓은 블레이드입니다. 제조사·매체 표기로 풀샤프트 오프셋(H3 넥), 약한 아크 스트로크용, 헤드 무게 350g입니다.",
+  "points": [
+   "넓은 플랜지 블레이드",
+   "약한 아크 스트로크용",
+   "풀샤프트(H3 넥) · 350g"
+  ],
+  "sources": [
+   "https://www.golfdigest.com/story/ping-scottsdale-putters-for-2025--what-you-need-to-know",
+   "https://golfwrx.com/755297/ping-announces-2025-scottsdale-putter-lineup/"
+  ],
+  "guidePick": {
+   "role": "클래식 블레이드",
+   "forWhom": "얇은 블레이드의 손맛과 거리감을 중시하는 상급자",
+   "short": "정통 블레이드",
+   "plus": "거리감",
+   "minus": "관용 낮음",
+   "pros": [
+    "가벼운 헤드로 거리감 조절이 섬세함",
+    "클래식한 모양"
+   ],
+   "cons": [
+    "빗맞으면 거리·방향 손해가 큼",
+    "초보에게는 어려움"
+   ],
+   "scores": [
+    3,
+    5,
+    3,
+    3
+   ],
+   "specs": [
+    "블레이드",
+    "TBD",
+    "풀샤프트(H3) · 약한 아크용 · 350g"
+   ],
+   "verdict": "블레이드 손맛을 원하는 상급자·프로용",
+   "skill": "프로"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "ping-scottsdale-prime-tyne-c-putter",
+  "name": "핑 스캇데일 프라임 타인 C 퍼터 (2025)",
+  "query": "핑 스캇데일 프라임 타인 C 퍼터",
+  "must": [
+   "퍼터",
+   "스캇데일"
+  ],
+  "mustAny": [
+   "타인c",
+   "tynec"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디",
+   "pld",
+   "밀드",
+   "tec"
+  ],
+  "min": 150000,
+  "max": 800000,
+  "summary": "핑 스캇데일 프라임 타인 C(2025)는 샤프트가 헤드 가운데에 꽂힌 센터 샤프트 말렛입니다. 제조사·매체 표기로 오프셋 없음, 직선형 스트로크용, 헤드 무게 360g입니다.",
+  "points": [
+   "센터 샤프트 말렛 · 오프셋 없음",
+   "직선형 스트로크용",
+   "360g"
+  ],
+  "sources": [
+   "https://www.golfdigest.com/story/ping-scottsdale-putters-for-2025--what-you-need-to-know",
+   "https://golfwrx.com/755297/ping-announces-2025-scottsdale-putter-lineup/"
+  ],
+  "guidePick": {
+   "role": "센터샤프트 말렛",
+   "forWhom": "스트로크가 곧고 공을 헤드 가운데로 보는 것이 편한 중급자",
+   "short": "센터샤프트 말렛",
+   "plus": "직진성",
+   "minus": "익숙해질 시간",
+   "pros": [
+    "오프셋이 없어 페이스가 똑바로 보임",
+    "말렛이라 빗맞음에 덜 흔들림"
+   ],
+   "cons": [
+    "일반 넥 퍼터와 보이는 모습이 달라 적응 필요",
+    "아크형 스트로크에는 맞지 않음"
+   ],
+   "scores": [
+    4,
+    3,
+    4,
+    3
+   ],
+   "specs": [
+    "말렛",
+    "TBD",
+    "센터 샤프트 · 오프셋 없음 · 360g"
+   ],
+   "verdict": "직선형 스트로크의 중급자가 센터샤프트를 써 보고 싶을 때",
+   "skill": "중급"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "ping-scottsdale-ds72-putter",
+  "name": "핑 스캇데일 DS72 퍼터 (2025)",
+  "query": "핑 스캇데일 DS72 퍼터",
+  "must": [
+   "퍼터",
+   "스캇데일",
+   "ds72"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디",
+   "pld",
+   "밀드",
+   "tec",
+   "암락",
+   "armlock"
+  ],
+  "min": 150000,
+  "max": 800000,
+  "summary": "핑 스캇데일 DS72(2025)는 디섐보의 DS72 모양을 이은 말렛입니다. 매체 표기로 더블 벤드 넥(풀샤프트 오프셋), 직선형 스트로크용, 헤드 무게 360g입니다.",
+  "points": [
+   "DS72 말렛 모양",
+   "더블 벤드 넥 · 직선형 스트로크용",
+   "360g"
+  ],
+  "sources": [
+   "https://www.golfdigest.com/story/ping-scottsdale-putters-for-2025--what-you-need-to-know",
+   "https://golfwrx.com/755297/ping-announces-2025-scottsdale-putter-lineup/"
+  ],
+  "guidePick": {
+   "role": "직선형 말렛",
+   "forWhom": "페이스 밸런스 말렛으로 곧게 미는 스트로크를 원하는 중급자",
+   "short": "직선형 말렛",
+   "plus": "직진성",
+   "minus": "아크형엔 부적합",
+   "pros": [
+    "더블 벤드 넥이라 직선형 스트로크와 잘 맞음",
+    "말렛이라 방향이 안정적"
+   ],
+   "cons": [
+    "아크가 큰 스트로크에는 맞지 않음",
+    "2023 DS72와 모양이 비슷해 연도 확인 필요"
+   ],
+   "scores": [
+    4,
+    3,
+    4,
+    3
+   ],
+   "specs": [
+    "말렛",
+    "TBD",
+    "더블 벤드 · 직선형 · 360g"
+   ],
+   "verdict": "곧게 미는 스트로크의 중급자에게 무난한 말렛",
+   "skill": "중급"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "odyssey-aione-rossie-putter",
+  "name": "오디세이 Ai-ONE 로시 퍼터",
+  "query": "오디세이 Ai-ONE 로시 퍼터",
+  "must": [
+   "퍼터"
+  ],
+  "mustAny": [
+   "로시",
+   "rossie"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디",
+   "듀얼",
+   "dual",
+   "밀드",
+   "milled",
+   "크루저",
+   "cruiser",
+   "실버",
+   "silver",
+   "스퀘어",
+   "s2s",
+   "화이트핫",
+   "whitehot",
+   "트라이",
+   "tri",
+   "og",
+   "버사",
+   "versa"
+  ],
+  "min": 150000,
+  "max": 700000,
+  "summary": "오디세이 Ai-ONE 로시는 동그란 로시 모양 말렛입니다. 제조사 설명상 Ai-ONE 인서트(알루미늄 뒷판 + 화이트 핫 우레탄 타면)와 스트로크랩 샤프트를 쓰며, 슬랜트(S) 넥은 토우 행 46°·헤드 360g으로 아크 스트로크용입니다.",
+  "points": [
+   "동그란 로시 말렛",
+   "Ai-ONE 인서트(알루미늄 뒷판 + 화이트 핫 우레탄)",
+   "S 넥: 토우 행 46° · 360g · 아크형"
+  ],
+  "sources": [
+   "https://odyssey.callawaygolf.com/putters/ai-one/putters-2024-ai-one-rossie-slant.html",
+   "https://golfmonthly.com/reviews/putters/odyssey-ai-one-rossie-s-putter-review"
+  ],
+  "guidePick": {
+   "role": "로시 말렛",
+   "forWhom": "작고 둥근 말렛으로 블레이드처럼 페이스를 돌리며 치는 중급자",
+   "short": "아크형 로시 말렛",
+   "plus": "타감",
+   "minus": "넥 확인",
+   "pros": [
+    "Ai-ONE 인서트로 빗맞아도 공 속도 차이가 덜함",
+    "작은 말렛이라 블레이드 감각이 남아 있음"
+   ],
+   "cons": [
+    "넥(S·DB)에 따라 맞는 스트로크가 다름",
+    "Ai-DUAL 이 나와 직전 세대"
+   ],
+   "scores": [
+    4,
+    4,
+    3,
+    3
+   ],
+   "specs": [
+    "말렛",
+    "TBD",
+    "Ai-ONE 인서트 · 넥 S(토우 행 46°)/DB"
+   ],
+   "verdict": "블레이드 감각을 살린 작은 말렛을 찾는 중급자용",
+   "skill": "중급"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "odyssey-aione-seven-putter",
+  "name": "오디세이 Ai-ONE #7 퍼터",
+  "query": "오디세이 Ai-ONE 7번 퍼터",
+  "must": [
+   "퍼터"
+  ],
+  "mustAny": [
+   "#7",
+   "7번",
+   "세븐",
+   "seven",
+   "7s",
+   "7db",
+   "7ch"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디",
+   "듀얼",
+   "dual",
+   "밀드",
+   "milled",
+   "크루저",
+   "cruiser",
+   "실버",
+   "silver",
+   "스퀘어",
+   "s2s",
+   "화이트핫",
+   "whitehot",
+   "트라이",
+   "tri",
+   "og",
+   "버사",
+   "versa",
+   "trtl",
+   "dfx",
+   "투볼",
+   "2볼",
+   "2ball",
+   "제일버드",
+   "jailbird"
+  ],
+  "min": 150000,
+  "max": 700000,
+  "summary": "오디세이 Ai-ONE #7은 날개 모양 #7 말렛입니다. 제조사 설명상 Ai-ONE 인서트(알루미늄 뒷판 + 화이트 핫 우레탄 타면)를 쓰고, 슬랜트(S) 넥 기준 토우 행 40°·헤드 360g이며 앞쪽 무게추를 바꿀 수 있습니다.",
+  "points": [
+   "날개형 #7 말렛",
+   "Ai-ONE 인서트",
+   "S 넥: 토우 행 40° · 360g"
+  ],
+  "sources": [
+   "https://odyssey.callawaygolf.com/putters/ai-one/putters-2024-ai-one-seven-slant.html",
+   "https://www.amateurgolf.com/golf-tournament-news/30675/Equipment-Drop--Odyssey-s-New-Ai-ONE-and-Ai-ONE-Milled-Putters"
+  ],
+  "guidePick": {
+   "role": "#7 말렛",
+   "forWhom": "정렬이 쉬운 큰 말렛으로 시작하고 싶은 초심자",
+   "short": "정렬 쉬운 #7 말렛",
+   "plus": "정렬",
+   "minus": "직전 세대",
+   "pros": [
+    "날개 모양과 정렬선으로 겨냥이 쉬움",
+    "Ai-ONE 인서트로 빗맞아도 거리 손해가 덜함"
+   ],
+   "cons": [
+    "Ai-DUAL 이 나와 직전 세대",
+    "넥(S·DB·CH)별 성격이 달라 확인 필요"
+   ],
+   "scores": [
+    4,
+    3,
+    5,
+    3
+   ],
+   "specs": [
+    "말렛",
+    "TBD",
+    "Ai-ONE 인서트 · S 넥 토우 행 40° · 360g"
+   ],
+   "verdict": "정렬 쉬운 말렛을 합리적인 값에 찾는 초심자용",
+   "skill": "초심자"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "taylormade-spider-tour-z-putter",
+  "name": "테일러메이드 스파이더 투어 Z 퍼터",
+  "query": "테일러메이드 스파이더 투어 Z 퍼터",
+  "must": [
+   "퍼터",
+   "스파이더"
+  ],
+  "mustAny": [
+   "투어z",
+   "tourz"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디",
+   "zt",
+   "토치드",
+   "torched"
+  ],
+  "min": 150000,
+  "max": 800000,
+  "summary": "테일러메이드 스파이더 투어 Z는 날개 모양 뒷부분과 낮은 둘레로 공을 감싸 보이게 한 스파이더 투어 라인 모델입니다. 매체 표기로 작은 슬랜트(#3) 넥 기준 토우 행 29°, 무게중심은 페이스에서 29mm 뒤입니다.",
+  "points": [
+   "낮은 날개형 스파이더",
+   "#3 넥: 토우 행 29°",
+   "더블 벤드 넥은 페이스 밸런스"
+  ],
+  "sources": [
+   "https://golf.com/clubpage/taylormade-spider-tour-putters-reviews/",
+   "https://www.pgatour.com/article/news/equipment-report/2023/09/19/taylormade-spider-putter-unveils-new-tour-series"
+  ],
+  "guidePick": {
+   "role": "날개형 스파이더",
+   "forWhom": "스파이더 안정감을 원하면서 낮고 작은 모양을 좋아하는 고급자",
+   "short": "낮은 날개 스파이더",
+   "plus": "안정감",
+   "minus": "넥 확인",
+   "pros": [
+    "낮은 둘레가 공을 감싸 정렬이 쉬움",
+    "스파이더 계열 높은 관성"
+   ],
+   "cons": [
+    "넥(#3·DB)에 따라 스트로크 궁합이 다름",
+    "ZT 등 신모델이 나와 직전 세대"
+   ],
+   "scores": [
+    4,
+    3,
+    4,
+    3
+   ],
+   "specs": [
+    "말렛",
+    "TBD",
+    "#3 넥 토우 행 29° / DB 페이스 밸런스"
+   ],
+   "verdict": "작고 낮은 스파이더를 원하는 고급자용",
+   "skill": "고급"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "taylormade-tp-reserve-m21-putter",
+  "name": "테일러메이드 TP 리저브 M21 퍼터",
+  "query": "테일러메이드 TP 리저브 M21 퍼터",
+  "must": [
+   "퍼터",
+   "m21"
+  ],
+  "mustAny": [
+   "리저브",
+   "reserve"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디"
+  ],
+  "min": 200000,
+  "max": 900000,
+  "summary": "테일러메이드 TP 리저브 M21은 TP 리저브(밀링 고급 라인)의 말렛입니다. 판매처 표기로 L넥(#1), 토우 행 21°로 약한 아크 스트로크용이며, 길이별로 헤드 무게가 다릅니다.",
+  "points": [
+   "TP 리저브 말렛",
+   "L넥 · 토우 행 21° · 약한 아크용",
+   "길이별 헤드 무게"
+  ],
+  "sources": [
+   "https://golf.com/gear/putters/first-look-taylormade-tp-reserve-premium-milled-putters/",
+   "https://www.nationalclubgolfer.com/news/taylormade-tp-reserve-putters-everything-you-need-to-know/"
+  ],
+  "guidePick": {
+   "role": "밀드 말렛",
+   "forWhom": "블레이드 같은 손맛을 원하면서 말렛 모양을 좋아하는 상급자",
+   "short": "아크형 고급 말렛",
+   "plus": "완성도",
+   "minus": "가격",
+   "pros": [
+    "말렛인데 토우 행이 있어 아크 스트로크에 맞음",
+    "TP 라인 고급 마감"
+   ],
+   "cons": [
+    "가격대가 높음",
+    "직선형 스트로크에는 덜 맞음"
+   ],
+   "scores": [
+    4,
+    4,
+    3,
+    2
+   ],
+   "specs": [
+    "말렛",
+    "TBD",
+    "L넥 · 토우 행 21°"
+   ],
+   "verdict": "아크 스트로크로 고급 말렛을 쓰려는 상급자·프로용",
+   "skill": "프로"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "wilson-infinite-bucktown-putter",
+  "name": "윌슨 인피니트 벅타운 퍼터",
+  "query": "윌슨 인피니트 벅타운 퍼터",
+  "must": [
+   "퍼터",
+   "윌슨"
+  ],
+  "mustAny": [
+   "벅타운",
+   "bucktown"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디"
+  ],
+  "min": 50000,
+  "max": 400000,
+  "summary": "윌슨 인피니트 벅타운은 카운터밸런스 설계 말렛입니다. 제조사 설명상 무거운 헤드와 그립 쪽 무게로 균형점을 손 쪽으로 옮겨 시계추처럼 일정한 스트로크를 돕습니다.",
+  "points": [
+   "카운터밸런스 말렛",
+   "무거운 헤드 + 그립 무게",
+   "시계추 같은 일정한 스트로크"
+  ],
+  "sources": [
+   "https://au.wilson.com/products/infinite-bucktown-putter-34-right-hand",
+   "https://www.bunkered.co.uk/?p=61808"
+  ],
+  "guidePick": {
+   "role": "입문 말렛",
+   "forWhom": "부담 없는 값에 손목 덜 쓰는 퍼터를 찾는 초심자",
+   "short": "카운터밸런스 입문 말렛",
+   "plus": "가성비",
+   "minus": "투어 소식 없음",
+   "pros": [
+    "카운터밸런스로 손목 움직임이 줄어듦",
+    "부담 적은 가격대"
+   ],
+   "cons": [
+    "투어 사용 소식은 찾지 못함",
+    "무게감이 커 거리감 적응 필요"
+   ],
+   "scores": [
+    4,
+    3,
+    3,
+    5
+   ],
+   "specs": [
+    "말렛",
+    "TBD",
+    "카운터밸런스"
+   ],
+   "verdict": "값 부담 없이 안정적인 말렛을 원하는 초심자용",
+   "skill": "초심자"
+  }
+ },
+ {
+  "category": "putter",
+  "id": "wilson-infinite-buckingham-putter",
+  "name": "윌슨 인피니트 버킹엄 퍼터",
+  "query": "윌슨 인피니트 버킹엄 퍼터",
+  "must": [
+   "퍼터",
+   "윌슨"
+  ],
+  "mustAny": [
+   "버킹엄",
+   "버킹험",
+   "buckingham"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "시타",
+   "커버",
+   "그립만",
+   "무게추",
+   "왼손",
+   "좌타",
+   "스티커",
+   "보호필름",
+   "주니어",
+   "어린이",
+   "일본",
+   "정규품",
+   "직수입",
+   "usa",
+   "병행",
+   "구매대행",
+   "여성",
+   "레이디"
+  ],
+  "min": 50000,
+  "max": 400000,
+  "summary": "윌슨 인피니트 버킹엄은 슬랜트 넥 말렛형 카운터밸런스 퍼터입니다. 제조사 설명상 무거운 헤드와 그립 쪽 무게로 균형점을 손 쪽으로 옮겨 일정한 스트로크를 돕습니다.",
+  "points": [
+   "슬랜트 넥 말렛",
+   "카운터밸런스",
+   "일정한 스트로크"
+  ],
+  "sources": [
+   "https://au.wilson.com/products/infinite-buckingham-putter-35-left-hand",
+   "https://golfmonthly.com/reviews/putters/wilson-staff-infinite-buckingham-putter-review"
+  ],
+  "guidePick": {
+   "role": "입문 말렛",
+   "forWhom": "저렴하게 말렛을 시작하고 약간의 아크 스트로크를 하는 초심자",
+   "short": "슬랜트 입문 말렛",
+   "plus": "가성비",
+   "minus": "투어 소식 없음",
+   "pros": [
+    "카운터밸런스로 스트로크가 안정됨",
+    "부담 적은 가격대"
+   ],
+   "cons": [
+    "투어 사용 소식은 찾지 못함",
+    "무게감이 커 거리감 적응 필요"
+   ],
+   "scores": [
+    4,
+    3,
+    3,
+    5
+   ],
+   "specs": [
+    "말렛",
+    "TBD",
+    "슬랜트 넥 · 카운터밸런스"
+   ],
+   "verdict": "첫 퍼터로 가성비 말렛을 찾는 초심자용",
+   "skill": "초심자"
+  }
+ }
+]
