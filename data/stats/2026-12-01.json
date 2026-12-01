@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-01",
+  "by": {
+    "asn": {
+      "AS4766 Sudogwonseobubonbu": 1
+    },
+    "bot": {
+      "ChatGPT-User|/": 1,
+      "ChatGPT-User|/g/golf-ball-compare-intermediate": 1,
+      "ChatGPT-User|/vs/ecco-biom-c4-shoes-vs-adidas-codechaos-shoes": 1,
+      "Googlebot|/robots.txt": 1,
+      "OAI-SearchBot|/": 1,
+      "OAI-SearchBot|/c/bag": 1,
+      "OAI-SearchBot|/c/ball": 5,
+      "OAI-SearchBot|/c/driver": 2,
+      "OAI-SearchBot|/c/glove": 1,
+      "OAI-SearchBot|/c/gps": 1,
+      "OAI-SearchBot|/c/iron": 2,
+      "OAI-SearchBot|/c/launch": 1,
+      "OAI-SearchBot|/c/practice": 4,
+      "OAI-SearchBot|/c/putter": 3,
+      "OAI-SearchBot|/c/rangefinder": 2,
+      "OAI-SearchBot|/c/shoes": 5,
+      "OAI-SearchBot|/c/wedge": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 3,
+      "OAI-SearchBot|/g/driver-recommend-2026-beginner": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/golf-bag-recommend": 1,
+      "OAI-SearchBot|/g/golf-ball-compare": 3,
+      "OAI-SearchBot|/g/golf-ball-compare-advanced": 1,
+      "OAI-SearchBot|/g/golf-ball-compare-beginner": 1,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 1,
+      "OAI-SearchBot|/g/golf-shoes-recommend": 2,
+      "OAI-SearchBot|/g/golf-watch-recommend": 1,
+      "OAI-SearchBot|/g/iron-recommend": 1,
+      "OAI-SearchBot|/g/launch-monitor-recommend": 2,
+      "OAI-SearchBot|/g/practice-gear-recommend": 4,
+      "OAI-SearchBot|/g/practice-gear-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend": 2,
+      "OAI-SearchBot|/g/putter-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend-pro": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend": 3,
+      "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-pro": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend-advanced": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend": 1,
+      "OAI-SearchBot|/g/womens-utility-recommend": 1,
+      "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/p/callaway-paradym-fairway": 1,
+      "OAI-SearchBot|/p/footjoy-stacooler-women-pair-glove": 1,
+      "OAI-SearchBot|/p/ping-g425-max-fairway": 1,
+      "OAI-SearchBot|/p/taylormade-synfit-glove": 1,
+      "OAI-SearchBot|/p/taylormade-tp-flex-glove": 1,
+      "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
+      "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
+      "OAI-SearchBot|/qa/utility-4-recommend": 1,
+      "OAI-SearchBot|/robots.txt": 1,
+      "Yeti|/": 1,
+      "Yeti|/p/phigolf-2": 1,
+      "Yeti|/robots.txt": 1,
+      "bingbot|/c/wedge": 1,
+      "bingbot|/g/golf-watch-recommend-pro": 1,
+      "bingbot|/jp/mizuno-jpx-one-driver": 1,
+      "bingbot|/p/elord-dynas9-women-utility": 1,
+      "bingbot|/p/mizuno-jpxq-women-iron": 1,
+      "bingbot|/p/ping-g440-max-fairway": 1,
+      "bingbot|/p/titleist-velocity": 1,
+      "bingbot|/sitemap-products.xml": 1,
+      "bingbot|/sitemap.xml": 1,
+      "bingbot|/vs/callaway-xforged-max-iron-vs-ping-i525-iron": 1,
+      "bingbot|/vs/ecco-biom-c4-shoes-vs-footjoy-premiere-packard-shoes": 1
+    },
+    "cty": {
+      "KR": 1
+    },
+    "depth": {
+      "/|25%": 1
+    },
+    "dev": {
+      "PC": 1
+    },
+    "hour": {
+      "00": 1
+    },
+    "landdev": {
+      "홈|PC|직접·지인": 1
+    },
+    "pv": {
+      "/": 1
+    },
+    "ref": {
+      "직접·북마크": 1
+    },
+    "refland": {
+      "직접·북마크|/": 1
+    },
+    "skip": {
+      "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 3
+    },
+    "stay": {
+      "/|10초 미만": 1
+    },
+    "visit": {
+      "/": 1
+    }
+  },
+  "journey": []
+}

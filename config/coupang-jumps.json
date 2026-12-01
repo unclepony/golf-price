@@ -6,16 +6,28 @@
     "first": "2026-11-30",
     "last": "2026-11-30"
   },
-  "majesty-sublime-women-fairway": {
-    "price": 1961000,
-    "held": 3400000,
-    "first": "2026-11-29",
-    "last": "2026-11-29"
-  },
   "prgr-crystalegg-women-utility": {
     "price": 251620,
     "held": 436900,
     "first": "2026-11-30",
     "last": "2026-11-30"
+  },
+  "callaway-winter-glory-women-pair-glove": {
+    "price": 28090,
+    "held": 48400,
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+  },
+  "ecco-biom-c5-shoes": {
+    "price": 450000,
+    "held": 282280,
+    "first": "2026-12-01",
+    "last": "2026-12-01"
+  },
+  "monkeygrip-powerpad-glove": {
+    "price": 22000,
+    "held": 38000,
+    "first": "2026-12-01",
+    "last": "2026-12-01"
   }
 }
