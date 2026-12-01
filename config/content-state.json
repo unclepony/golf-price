@@ -1987,7 +1987,7 @@
       "d": "2026-12-01"
     },
     "/p/majesty-sublime-women-fairway": {
-      "h": "f55610ceff3ba99b",
+      "h": "e5737d4fd7a8f6d1",
       "d": "2026-12-01"
     },
     "/p/yamaha-cs-hmplus-women-hybrid": {
@@ -3807,7 +3807,7 @@
       "d": "2026-12-01"
     },
     "/p/majesty-prestigio14-women-fairway": {
-      "h": "b63d7d4dbdaf9cc0",
+      "h": "be9ff73dec1863d4",
       "d": "2026-12-01"
     },
     "/p/ryoma-f-women-fairway": {
@@ -4295,7 +4295,7 @@
       "d": "2026-12-01"
     },
     "/c/wood": {
-      "h": "883592e3975b961b",
+      "h": "d8977ef23ee9eb43",
       "d": "2026-12-01"
     },
     "/c/utility": {
@@ -4359,7 +4359,7 @@
       "d": "2026-12-01"
     },
     "/g/womens-fairway-wood-recommend": {
-      "h": "2d47ea5279d9dea1",
+      "h": "ac701243743f245d",
       "d": "2026-12-01"
     },
     "/g/iron-recommend": {
@@ -4483,7 +4483,7 @@
       "d": "2026-12-01"
     },
     "/g/womens-fairway-wood-recommend-advanced": {
-      "h": "2046b8285c43165c",
+      "h": "a74bc03f1beb6ebe",
       "d": "2026-12-01"
     },
     "/g/womens-fairway-wood-recommend-pro": {
@@ -4667,7 +4667,7 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "4a5b8698b96e5f6c",
+      "h": "7d5c9e5753bf0423",
       "d": "2026-12-01"
     },
     "/about": {
@@ -5491,5 +5491,36 @@
       "d": "2026-10-19"
     }
   },
-  "pending": []
+  "pending": [
+    {
+      "url": "/p/majesty-sublime-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/p/majesty-prestigio14-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/c/wood",
+      "kind": "updated",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/g/womens-fairway-wood-recommend",
+      "kind": "updated",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/g/womens-fairway-wood-recommend-advanced",
+      "kind": "updated",
+      "d": "2026-12-01"
+    },
+    {
+      "url": "/",
+      "kind": "updated",
+      "d": "2026-12-01"
+    }
+  ]
 }
