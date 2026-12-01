@@ -1,0 +1,264 @@
+[
+ {
+  "id": "relink-bj-sml-putting-trainer",
+  "query": "편백나무 자동리턴 퍼팅연습기 SML",
+  "must": [
+   "편백"
+  ],
+  "mustAny": [
+   "bj",
+   "비제이",
+   "sml"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼",
+   "부품",
+   "교체용",
+   "파크골프",
+   "장거리",
+   "30m",
+   "투그린홀",
+   "tgh",
+   "thr",
+   "미러"
+  ]
+ },
+ {
+  "id": "relink-roycow-swing-mat",
+  "query": "로이카우 골프 연습 매트 스윙 경로",
+  "must": [
+   "로이카우"
+  ],
+  "mustAny": [
+   "매트"
+  ],
+  "exclude": [
+   "퍼팅",
+   "중고",
+   "부품",
+   "교체용",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d01",
+  "query": "골프 얼라인먼트 스틱 세트",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d02",
+  "query": "골프 퍼팅 연습 레일",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d03",
+  "query": "골프 스윙 웨이트 링 도넛",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d04",
+  "query": "골프 연습 인조잔디 매트 대형",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d05",
+  "query": "골프 퍼팅 홀컵 연습기 실내",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d06",
+  "query": "골프 스윙 분석기 센서",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d07",
+  "query": "골프 퍼팅 레이저 정렬 연습기",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d08",
+  "query": "골프 숏게임 연습 타겟 세트",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d09",
+  "query": "골프 스윙 교정 하네스 벨트",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d10",
+  "query": "골프 체중이동 연습 발판",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d11",
+  "query": "골프 연습 저항 밴드 스윙",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d12",
+  "query": "골프 백스윙 회전 교정 연습기",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d13",
+  "query": "골프 퍼팅 스트로크 가이드",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d14",
+  "query": "골프 스윙 연습 클럽 무게",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d15",
+  "query": "골프 연습장 고무티 높이조절",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d16",
+  "query": "골프 퍼터 연습 게이트",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d17",
+  "query": "골프 칩샷 연습 매트",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d18",
+  "query": "골프 스윙 플레인 연습기",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d19",
+  "query": "골프 연습 거리 측정 레이더",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "d20",
+  "query": "골프 연습용품 세트 선물",
+  "must": [
+   "zzq-nomatch-zzq"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼"
+  ]
+ }
+]
