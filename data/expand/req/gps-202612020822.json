@@ -1,5 +1,0 @@
-[
- {"id":"garmin-approach-s42","query":"가민 어프로치 S42 골프 시계","must":["S42"],"mustAny":["가민","GARMIN","Garmin"],"exclude":["일본","정규품","해외","직구","병행","필름","스트랩","밴드만","케이스","충전"]},
- {"id":"garmin-approach-s12","query":"가민 어프로치 S12 골프 시계","must":["S12"],"mustAny":["가민","GARMIN","Garmin"],"exclude":["일본","정규품","해외","직구","병행","필름","스트랩","밴드만","케이스","충전"]},
- {"id":"galaxy-watch-fe-golf","query":"갤럭시 워치 FE 골프 스마트캐디","must":["FE"],"mustAny":["골프","스마트캐디"],"exclude":["필름","스트랩","케이스","충전","중고","리퍼"]}
-]
