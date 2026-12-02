@@ -166,6 +166,10 @@
       "won": 290000,
       "d": "2026-11-08"
     },
+    "bridgestone-blady-women-iron": {
+      "won": 1523860,
+      "d": "2026-12-02"
+    },
     "bridgestone-bld-women-hybrid": {
       "won": 280000,
       "d": "2026-11-16"
@@ -1873,6 +1877,10 @@
     "majesty-sublime-women-fairway": {
       "won": 1961000,
       "d": "2026-12-01"
+    },
+    "majesty-sublime-women-iron": {
+      "won": 15500000,
+      "d": "2026-12-02"
     },
     "majesty-w-moment-wedge": {
       "won": 177220,
@@ -4241,6 +4249,10 @@
     "yamaha-inpres-udplus2-hybrid": {
       "won": 264700,
       "d": "2026-11-08"
+    },
+    "yamaha-inpres-udplus2-women-iron": {
+      "won": 940500,
+      "d": "2026-12-02"
     },
     "yamaha-rmx-vd-fairway": {
       "won": 680000,
