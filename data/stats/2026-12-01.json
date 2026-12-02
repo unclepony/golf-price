@@ -3,85 +3,105 @@
   "by": {
     "act": {
       "직접·북마크|/p/xxio14-driver": 1,
+      "캠페인: chatgpt.com|/c/shoes": 1,
       "캠페인: chatgpt.com|/g/golf-shoes-recommend": 1,
-      "캠페인: chatgpt.com|/g/womens-iron-recommend": 1,
+      "캠페인: chatgpt.com|/g/womens-iron-recommend": 4,
+      "캠페인: chatgpt.com|/g/womens-shoes-recommend": 1,
+      "캠페인: chatgpt.com|/p/ping-hoofer-stand": 1,
       "캠페인: chatgpt.com|/p/taylormade-gloire27-women-iron": 1
     },
     "asn": {
       "AS17853 LGTELECOM": 1,
+      "AS17858 LG POWERCOMM": 1,
       "AS3559 Korea Telecom": 1,
       "AS4766 Sudogwonseobubonbu": 1,
-      "AS9644 SK Telecom": 3
+      "AS9644 SK Telecom": 12
     },
     "asncamp": {
       "AS17853 LGTELECOM|chatgpt.com|모바일": 1,
-      "AS9644 SK Telecom|chatgpt.com|모바일": 3
+      "AS17858 LG POWERCOMM|chatgpt.com|모바일": 1,
+      "AS9644 SK Telecom|chatgpt.com|모바일": 12
     },
     "bot": {
-      "ChatGPT-User|/": 3,
+      "ChatGPT-User|/": 8,
       "ChatGPT-User|/g/golf-ball-compare-intermediate": 1,
+      "ChatGPT-User|/p/ecco-biom-c4-women-shoes": 1,
+      "ChatGPT-User|/p/orange-whip-puttmaster": 1,
       "ChatGPT-User|/p/taylormade-qi-iron": 1,
       "ChatGPT-User|/p/taylormade-qi4dmaxlite-women-rescue": 1,
       "ChatGPT-User|/vs/ecco-biom-c4-shoes-vs-adidas-codechaos-shoes": 1,
       "GPTBot|/sitemap.xml": 1,
-      "Googlebot|/robots.txt": 2,
-      "Googlebot|/sitemap.xml": 1,
+      "Googlebot|/robots.txt": 3,
+      "Googlebot|/sitemap.xml": 2,
       "OAI-SearchBot|/": 1,
-      "OAI-SearchBot|/c/bag": 4,
-      "OAI-SearchBot|/c/ball": 8,
-      "OAI-SearchBot|/c/driver": 4,
+      "OAI-SearchBot|/c/bag": 9,
+      "OAI-SearchBot|/c/ball": 11,
+      "OAI-SearchBot|/c/driver": 6,
       "OAI-SearchBot|/c/glove": 1,
       "OAI-SearchBot|/c/gps": 1,
-      "OAI-SearchBot|/c/iron": 4,
-      "OAI-SearchBot|/c/launch": 3,
-      "OAI-SearchBot|/c/practice": 6,
-      "OAI-SearchBot|/c/putter": 3,
-      "OAI-SearchBot|/c/rangefinder": 4,
-      "OAI-SearchBot|/c/shoes": 5,
+      "OAI-SearchBot|/c/iron": 7,
+      "OAI-SearchBot|/c/launch": 6,
+      "OAI-SearchBot|/c/practice": 8,
+      "OAI-SearchBot|/c/putter": 6,
+      "OAI-SearchBot|/c/rangefinder": 6,
+      "OAI-SearchBot|/c/shoes": 12,
+      "OAI-SearchBot|/c/utility": 1,
       "OAI-SearchBot|/c/wedge": 1,
       "OAI-SearchBot|/c/wood": 1,
-      "OAI-SearchBot|/g/driver-recommend-2026": 5,
+      "OAI-SearchBot|/g/driver-recommend-2026": 6,
       "OAI-SearchBot|/g/driver-recommend-2026-advanced": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-beginner": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
       "OAI-SearchBot|/g/fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend-advanced": 1,
       "OAI-SearchBot|/g/fairway-wood-recommend-beginner": 1,
-      "OAI-SearchBot|/g/golf-bag-recommend": 3,
-      "OAI-SearchBot|/g/golf-ball-compare": 5,
+      "OAI-SearchBot|/g/golf-bag-recommend": 5,
+      "OAI-SearchBot|/g/golf-ball-compare": 6,
       "OAI-SearchBot|/g/golf-ball-compare-advanced": 1,
       "OAI-SearchBot|/g/golf-ball-compare-beginner": 1,
       "OAI-SearchBot|/g/golf-ball-compare-pro": 1,
-      "OAI-SearchBot|/g/golf-gift-guide-2026": 3,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 6,
       "OAI-SearchBot|/g/golf-glove-recommend": 1,
-      "OAI-SearchBot|/g/golf-shoes-recommend": 4,
+      "OAI-SearchBot|/g/golf-shoes-recommend": 5,
       "OAI-SearchBot|/g/golf-watch-recommend": 1,
       "OAI-SearchBot|/g/golf-watch-recommend-beginner": 1,
-      "OAI-SearchBot|/g/iron-recommend": 3,
+      "OAI-SearchBot|/g/golf-watch-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/iron-recommend": 5,
       "OAI-SearchBot|/g/iron-recommend-advanced": 1,
       "OAI-SearchBot|/g/iron-recommend-beginner": 1,
       "OAI-SearchBot|/g/iron-recommend-intermediate": 1,
       "OAI-SearchBot|/g/iron-recommend-pro": 1,
-      "OAI-SearchBot|/g/launch-monitor-recommend": 4,
-      "OAI-SearchBot|/g/practice-gear-recommend": 6,
+      "OAI-SearchBot|/g/launch-monitor-recommend": 7,
+      "OAI-SearchBot|/g/launch-monitor-recommend-beginner": 1,
+      "OAI-SearchBot|/g/practice-gear-recommend": 7,
+      "OAI-SearchBot|/g/practice-gear-recommend-advanced": 1,
       "OAI-SearchBot|/g/practice-gear-recommend-beginner": 1,
-      "OAI-SearchBot|/g/putter-recommend": 4,
+      "OAI-SearchBot|/g/putter-recommend": 7,
       "OAI-SearchBot|/g/putter-recommend-advanced": 1,
       "OAI-SearchBot|/g/putter-recommend-beginner": 1,
       "OAI-SearchBot|/g/putter-recommend-intermediate": 1,
       "OAI-SearchBot|/g/putter-recommend-pro": 1,
-      "OAI-SearchBot|/g/rangefinder-recommend": 4,
+      "OAI-SearchBot|/g/rangefinder-recommend": 6,
       "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
       "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-intermediate": 1,
       "OAI-SearchBot|/g/rangefinder-recommend-pro": 1,
       "OAI-SearchBot|/g/utility-recommend": 1,
       "OAI-SearchBot|/g/utility-recommend-beginner": 1,
+      "OAI-SearchBot|/g/wedge-recommend": 1,
+      "OAI-SearchBot|/g/wedge-recommend-advanced": 1,
+      "OAI-SearchBot|/g/wedge-recommend-beginner": 1,
+      "OAI-SearchBot|/g/wedge-recommend-intermediate": 1,
       "OAI-SearchBot|/g/womens-driver-recommend": 1,
       "OAI-SearchBot|/g/womens-driver-recommend-advanced": 1,
       "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-intermediate": 1,
       "OAI-SearchBot|/g/womens-driver-recommend-pro": 1,
       "OAI-SearchBot|/g/womens-fairway-wood-recommend": 1,
       "OAI-SearchBot|/g/womens-fairway-wood-recommend-advanced": 1,
-      "OAI-SearchBot|/g/womens-iron-recommend": 3,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend": 5,
+      "OAI-SearchBot|/g/womens-iron-recommend-beginner": 1,
       "OAI-SearchBot|/g/womens-iron-recommend-intermediate": 1,
       "OAI-SearchBot|/g/womens-shoes-recommend": 1,
       "OAI-SearchBot|/g/womens-utility-recommend": 1,
@@ -97,6 +117,7 @@
       "OAI-SearchBot|/p/h1-hinge-stick": 1,
       "OAI-SearchBot|/p/layerlab-xputt": 1,
       "OAI-SearchBot|/p/majesty-prestigio14-hybrid": 1,
+      "OAI-SearchBot|/p/majesty-prestigio14-women-utility": 1,
       "OAI-SearchBot|/p/pgm-l-shape-bodyturn-trainer": 1,
       "OAI-SearchBot|/p/ping-g425-max-fairway": 1,
       "OAI-SearchBot|/p/saiveina-large-swing-mat": 1,
@@ -104,13 +125,19 @@
       "OAI-SearchBot|/p/swingmaker-head-weight-trainer": 1,
       "OAI-SearchBot|/p/taylormade-synfit-glove": 1,
       "OAI-SearchBot|/p/taylormade-tp-flex-glove": 1,
+      "OAI-SearchBot|/qa/golf-bag-stand-vs-caddie": 1,
       "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
       "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
+      "OAI-SearchBot|/qa/golf-swing-analyzer-beginner": 1,
       "OAI-SearchBot|/qa/utility-4-recommend": 1,
-      "OAI-SearchBot|/robots.txt": 3,
-      "Yeti|/": 1,
+      "OAI-SearchBot|/robots.txt": 6,
+      "PerplexityBot|/c/shoes": 1,
+      "PerplexityBot|/robots.txt": 1,
+      "Yeti|/": 2,
       "Yeti|/p/garmin-marq-golfer-gen2": 1,
       "Yeti|/p/phigolf-2": 1,
+      "Yeti|/p/titleist-trufeel": 1,
+      "Yeti|/qa/vokey-wedge-grind": 1,
       "Yeti|/robots.txt": 1,
       "bingbot|/c/rangefinder": 1,
       "bingbot|/c/wedge": 1,
@@ -120,10 +147,11 @@
       "bingbot|/jp/mizuno-jpx-one-driver": 1,
       "bingbot|/p/elord-dynas9-women-utility": 1,
       "bingbot|/p/mizuno-jpxq-women-iron": 1,
-      "bingbot|/p/ping-g440-lst-fairway": 1,
+      "bingbot|/p/ping-g440-lst-fairway": 2,
       "bingbot|/p/ping-g440-max-fairway": 1,
       "bingbot|/p/taylormade-tp5x": 1,
       "bingbot|/p/titleist-velocity": 1,
+      "bingbot|/p/xxio13-iron": 1,
       "bingbot|/p/xxio13x-hybrid": 1,
       "bingbot|/robots.txt": 2,
       "bingbot|/sitemap-products.xml": 1,
@@ -133,117 +161,165 @@
       "bingbot|/vs/footjoy-stasof-glove-vs-titleist-players-glove": 1
     },
     "cty": {
-      "KR": 6
+      "KR": 16
     },
     "depth": {
-      "/g/womens-iron-recommend|첫 화면": 2,
+      "/c/shoes|50%": 1,
+      "/g/womens-iron-recommend|첫 화면": 7,
+      "/g/womens-shoes-recommend|첫 화면": 1,
+      "/p/skechers-go-golf-elite-6-women-shoes|첫 화면": 1,
       "/p/taylormade-gloire27-women-iron|25%": 1,
       "/p/xxio14-driver|50%": 1,
       "/|25%": 1
     },
     "dev": {
       "PC": 1,
-      "모바일": 5
+      "모바일": 15
     },
     "hour": {
       "11": 1,
       "13": 1,
       "14": 3,
+      "18": 7,
+      "21": 3,
       "00": 1
     },
     "landdev": {
-      "/g|모바일|외부": 4,
+      "/c|모바일|외부": 1,
+      "/g|모바일|외부": 12,
+      "/p|모바일|외부": 1,
       "/p|모바일|직접·지인": 1,
       "홈|PC|직접·지인": 1
     },
     "nav": {
+      "/c/shoes|/p/skechers-go-golf-elite-6-women-shoes": 1,
       "/g/womens-iron-recommend|/p/taylormade-gloire27-women-iron": 1
     },
     "navpos": {
+      "비교 카드|/c→/p": 1,
       "비교표|/g→/p": 1
     },
     "out": {
+      "/g/womens-iron-recommend|taylormade-p790-women-iron": 2,
+      "/g/womens-iron-recommend|xxio13-women-iron": 1,
+      "/g/womens-shoes-recommend|skechers-go-golf-elite-6-women-shoes": 2,
+      "/g/womens-shoes-recommend|skechers-go-golf-flight-women-shoes": 1,
       "/p/taylormade-gloire27-women-iron|taylormade-gloire27-women-iron": 1
     },
     "outact": {
-      "조작 후|캠페인: chatgpt.com": 1
+      "조작 후|캠페인: chatgpt.com": 7
     },
     "outcamp": {
-      "chatgpt.com|taylormade-gloire27-women-iron": 1
+      "chatgpt.com|skechers-go-golf-elite-6-women-shoes": 2,
+      "chatgpt.com|skechers-go-golf-flight-women-shoes": 1,
+      "chatgpt.com|taylormade-gloire27-women-iron": 1,
+      "chatgpt.com|taylormade-p790-women-iron": 2,
+      "chatgpt.com|xxio13-women-iron": 1
     },
     "outdev": {
+      "/g|모바일|결론 표": 4,
+      "/g|모바일|예산별 표": 2,
       "/p|모바일|상품 페이지": 1
     },
     "outdevx": {
+      "/g|모바일|외부": 6,
       "/p|모바일|외부": 1
     },
     "outref": {
-      "캠페인: chatgpt.com": 1
+      "캠페인: chatgpt.com": 7
     },
     "pos": {
-      "상품 페이지": 1
+      "결론 표": 4,
+      "상품 페이지": 1,
+      "예산별 표": 2
     },
     "pv": {
       "/": 1,
+      "/c/shoes": 1,
       "/g/golf-shoes-recommend": 1,
-      "/g/womens-iron-recommend": 3,
+      "/g/womens-iron-recommend": 10,
+      "/g/womens-shoes-recommend": 1,
+      "/p/ping-hoofer-stand": 1,
+      "/p/skechers-go-golf-elite-6-women-shoes": 1,
       "/p/taylormade-gloire27-women-iron": 1,
       "/p/xxio14-driver": 1
     },
     "pvprice": {
+      "가격 보임|/p/ping-hoofer-stand": 1,
+      "가격 보임|/p/skechers-go-golf-elite-6-women-shoes": 1,
       "가격 보임|/p/taylormade-gloire27-women-iron": 1,
       "가격 보임|/p/xxio14-driver": 1
     },
     "ref": {
       "직접·북마크": 2,
-      "캠페인: chatgpt.com": 4
+      "캠페인: chatgpt.com": 14
     },
     "refland": {
       "직접·북마크|/": 1,
       "직접·북마크|/p/xxio14-driver": 1,
+      "캠페인: chatgpt.com|/c/shoes": 1,
       "캠페인: chatgpt.com|/g/golf-shoes-recommend": 1,
-      "캠페인: chatgpt.com|/g/womens-iron-recommend": 3
+      "캠페인: chatgpt.com|/g/womens-iron-recommend": 10,
+      "캠페인: chatgpt.com|/g/womens-shoes-recommend": 1,
+      "캠페인: chatgpt.com|/p/ping-hoofer-stand": 1
     },
     "refurl": {
-      "chatgpt.com": 4
+      "chatgpt.com": 14
     },
     "seen": {
+      "/c/shoes": 1,
       "/g/golf-shoes-recommend": 1,
-      "/g/womens-iron-recommend": 2,
+      "/g/womens-iron-recommend": 5,
+      "/g/womens-shoes-recommend": 1,
+      "/p/ping-hoofer-stand": 1,
       "/p/taylormade-gloire27-women-iron": 1,
       "/p/xxio14-driver": 1
     },
     "seendev": {
-      "/g|모바일": 3,
-      "/p|모바일": 2
+      "/c|모바일": 1,
+      "/g|모바일": 7,
+      "/p|모바일": 3
     },
     "seenpos": {
-      "결론 표": 3,
-      "상품 페이지": 2
+      "결론 표": 8,
+      "상품 페이지": 3
     },
     "seenref": {
       "직접·북마크": 1,
-      "캠페인: chatgpt.com": 4
+      "캠페인: chatgpt.com": 10
     },
     "skip": {
+      "내부(관리자 브라우저)": 1,
       "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 3
     },
     "stay": {
-      "/g/womens-iron-recommend|10초 미만": 1,
+      "/c/shoes|30초~1분": 1,
+      "/g/womens-iron-recommend|10~30초": 1,
+      "/g/womens-iron-recommend|10초 미만": 4,
       "/g/womens-iron-recommend|1~3분": 1,
+      "/g/womens-iron-recommend|30초~1분": 1,
+      "/g/womens-shoes-recommend|10~30초": 1,
+      "/p/skechers-go-golf-elite-6-women-shoes|10초 미만": 1,
       "/p/taylormade-gloire27-women-iron|10초 미만": 1,
       "/p/xxio14-driver|30초~1분": 1,
       "/|10초 미만": 1
     },
     "visit": {
       "/": 1,
+      "/c/shoes": 1,
       "/g/golf-shoes-recommend": 1,
-      "/g/womens-iron-recommend": 3,
+      "/g/womens-iron-recommend": 10,
+      "/g/womens-shoes-recommend": 1,
+      "/p/ping-hoofer-stand": 1,
       "/p/xxio14-driver": 1
     },
     "xpv": {
+      "/c/shoes": 1,
       "/g/golf-shoes-recommend": 1,
-      "/g/womens-iron-recommend": 3,
+      "/g/womens-iron-recommend": 10,
+      "/g/womens-shoes-recommend": 1,
+      "/p/ping-hoofer-stand": 1,
+      "/p/skechers-go-golf-elite-6-women-shoes": 1,
       "/p/taylormade-gloire27-women-iron": 1
     }
   },
@@ -261,6 +337,90 @@
       "secs": 125,
       "dev": "모바일",
       "pos": "상품 페이지"
+    },
+    {
+      "hour": "18",
+      "pid": "taylormade-p790-women-iron",
+      "page": "/g/womens-iron-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-iron-recommend",
+      "trail": "/g/womens-iron-recommend",
+      "steps": 1,
+      "secs": 38,
+      "dev": "모바일",
+      "pos": "결론 표"
+    },
+    {
+      "hour": "18",
+      "pid": "taylormade-p790-women-iron",
+      "page": "/g/womens-iron-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-iron-recommend",
+      "trail": "/g/womens-iron-recommend",
+      "steps": 1,
+      "secs": 11,
+      "dev": "모바일",
+      "pos": "결론 표"
+    },
+    {
+      "hour": "18",
+      "pid": "xxio13-women-iron",
+      "page": "/g/womens-iron-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-iron-recommend",
+      "trail": "/g/womens-iron-recommend",
+      "steps": 1,
+      "secs": 18,
+      "dev": "모바일",
+      "pos": "예산별 표"
+    },
+    {
+      "hour": "21",
+      "pid": "skechers-go-golf-elite-6-women-shoes",
+      "page": "/g/womens-shoes-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-shoes-recommend",
+      "trail": "/g/womens-shoes-recommend",
+      "steps": 1,
+      "secs": 15,
+      "dev": "모바일",
+      "pos": "결론 표"
+    },
+    {
+      "hour": "21",
+      "pid": "skechers-go-golf-flight-women-shoes",
+      "page": "/g/womens-shoes-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-shoes-recommend",
+      "trail": "/g/womens-shoes-recommend",
+      "steps": 1,
+      "secs": 39,
+      "dev": "모바일",
+      "pos": "결론 표"
+    },
+    {
+      "hour": "21",
+      "pid": "skechers-go-golf-elite-6-women-shoes",
+      "page": "/g/womens-shoes-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-shoes-recommend",
+      "trail": "/g/womens-shoes-recommend",
+      "steps": 1,
+      "secs": 97,
+      "dev": "모바일",
+      "pos": "예산별 표"
     }
   ]
 }
