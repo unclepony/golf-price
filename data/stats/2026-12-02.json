@@ -2,183 +2,380 @@
   "date": "2026-12-02",
   "by": {
     "act": {
-      "캠페인: chatgpt.com|/g/womens-fairway-wood-recommend": 1
+      "다음·카카오|/": 1,
+      "다음·카카오|/c/putter": 3,
+      "다음·카카오|/g/putter-recommend": 1,
+      "다음·카카오|/p/ping-mundy-putter": 1,
+      "다음·카카오|/p/ping-scottsdale-prime-tyne4-putter": 2,
+      "다음·카카오|/p/taylormade-spider-tour-f-putter": 1,
+      "캠페인: chatgpt.com|/g/womens-fairway-wood-recommend": 1,
+      "캠페인: chatgpt.com|/p/callaway-twoball-ten-putter": 1,
+      "캠페인: chatgpt.com|/p/odyssey-white-hot-og-2ball-putter": 1
     },
     "asn": {
+      "AS10036 DLIVE": 1,
       "AS4766 Korea Telecom": 1,
-      "AS9318 SK Broadband Co Ltd": 1,
-      "AS9644 SK Telecom": 2
+      "AS4766 Sudogwonseobubonbu": 1,
+      "AS9318 SK Broadband Co Ltd": 2,
+      "AS9644 SK Telecom": 4
     },
     "asncamp": {
       "AS4766 Korea Telecom|chatgpt.com|모바일": 1,
-      "AS9644 SK Telecom|youtube / video / t-golf-ball-compare-5|PC": 2
+      "AS9318 SK Broadband Co Ltd|youtube / video / t-womens-driver-recommend-2|PC": 1,
+      "AS9644 SK Telecom|chatgpt.com|모바일": 1,
+      "AS9644 SK Telecom|youtube / video / t-golf-ball-compare-5|PC": 2,
+      "AS9644 SK Telecom|youtube / video / t-womens-driver-recommend-2|PC": 1
     },
     "bot": {
-      "ChatGPT-User|/": 2,
+      "ChatGPT-User|/": 7,
+      "ChatGPT-User|/p/cobra-optm-hybrid": 1,
       "ChatGPT-User|/p/honma-twgs-iron": 1,
       "ChatGPT-User|/p/ping-glide4-wedge": 1,
       "ChatGPT-User|/p/taylormade-qi10-rescue": 1,
-      "Googlebot|/robots.txt": 1,
+      "GPTBot|/p/bridgestone-tour-b-xs-2026": 1,
+      "GPTBot|/p/callaway-chrome-soft-2026": 1,
+      "GPTBot|/p/pxg-xtreme-tour": 1,
+      "GPTBot|/p/pxg-xtreme-tour-x": 1,
+      "GPTBot|/p/taylormade-tp5-2026": 1,
+      "GPTBot|/sitemap.xml": 1,
+      "Googlebot|/robots.txt": 3,
+      "Googlebot|/sitemap.xml": 1,
       "OAI-SearchBot|/": 1,
-      "OAI-SearchBot|/c/bag": 1,
-      "OAI-SearchBot|/c/ball": 4,
-      "OAI-SearchBot|/c/driver": 2,
+      "OAI-SearchBot|/c/bag": 8,
+      "OAI-SearchBot|/c/ball": 9,
+      "OAI-SearchBot|/c/driver": 5,
       "OAI-SearchBot|/c/glove": 1,
       "OAI-SearchBot|/c/gps": 1,
-      "OAI-SearchBot|/c/iron": 1,
-      "OAI-SearchBot|/c/launch": 1,
-      "OAI-SearchBot|/c/practice": 2,
-      "OAI-SearchBot|/c/putter": 1,
-      "OAI-SearchBot|/c/rangefinder": 2,
-      "OAI-SearchBot|/c/shoes": 5,
+      "OAI-SearchBot|/c/iron": 4,
+      "OAI-SearchBot|/c/launch": 4,
+      "OAI-SearchBot|/c/practice": 6,
+      "OAI-SearchBot|/c/putter": 4,
+      "OAI-SearchBot|/c/rangefinder": 5,
+      "OAI-SearchBot|/c/shoes": 12,
+      "OAI-SearchBot|/c/utility": 1,
       "OAI-SearchBot|/c/wedge": 1,
-      "OAI-SearchBot|/g/driver-recommend-2026": 2,
+      "OAI-SearchBot|/c/wood": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 5,
+      "OAI-SearchBot|/g/driver-recommend-2026-advanced": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-beginner": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
       "OAI-SearchBot|/g/fairway-wood-recommend": 1,
-      "OAI-SearchBot|/g/golf-bag-recommend": 2,
-      "OAI-SearchBot|/g/golf-ball-compare": 2,
+      "OAI-SearchBot|/g/fairway-wood-recommend-beginner": 1,
+      "OAI-SearchBot|/g/golf-bag-recommend": 4,
+      "OAI-SearchBot|/g/golf-ball-compare": 6,
       "OAI-SearchBot|/g/golf-ball-compare-advanced": 1,
       "OAI-SearchBot|/g/golf-ball-compare-beginner": 1,
-      "OAI-SearchBot|/g/golf-gift-guide-2026": 1,
-      "OAI-SearchBot|/g/golf-shoes-recommend": 2,
+      "OAI-SearchBot|/g/golf-ball-compare-pro": 1,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 4,
+      "OAI-SearchBot|/g/golf-glove-recommend": 1,
+      "OAI-SearchBot|/g/golf-shoes-recommend": 6,
       "OAI-SearchBot|/g/golf-watch-recommend": 1,
-      "OAI-SearchBot|/g/iron-recommend": 1,
-      "OAI-SearchBot|/g/launch-monitor-recommend": 1,
-      "OAI-SearchBot|/g/practice-gear-recommend": 2,
+      "OAI-SearchBot|/g/golf-watch-recommend-beginner": 1,
+      "OAI-SearchBot|/g/golf-watch-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/iron-recommend": 5,
+      "OAI-SearchBot|/g/iron-recommend-advanced": 1,
+      "OAI-SearchBot|/g/iron-recommend-beginner": 1,
+      "OAI-SearchBot|/g/iron-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/iron-recommend-pro": 1,
+      "OAI-SearchBot|/g/launch-monitor-recommend": 4,
+      "OAI-SearchBot|/g/launch-monitor-recommend-beginner": 1,
+      "OAI-SearchBot|/g/practice-gear-recommend": 5,
       "OAI-SearchBot|/g/practice-gear-recommend-beginner": 1,
-      "OAI-SearchBot|/g/putter-recommend": 1,
+      "OAI-SearchBot|/g/putter-recommend": 6,
+      "OAI-SearchBot|/g/putter-recommend-advanced": 1,
       "OAI-SearchBot|/g/putter-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend-intermediate": 1,
       "OAI-SearchBot|/g/putter-recommend-pro": 1,
-      "OAI-SearchBot|/g/rangefinder-recommend": 2,
+      "OAI-SearchBot|/g/rangefinder-recommend": 5,
       "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
       "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-intermediate": 1,
       "OAI-SearchBot|/g/rangefinder-recommend-pro": 1,
+      "OAI-SearchBot|/g/utility-recommend": 1,
+      "OAI-SearchBot|/g/utility-recommend-beginner": 1,
+      "OAI-SearchBot|/g/wedge-recommend": 1,
+      "OAI-SearchBot|/g/wedge-recommend-advanced": 1,
+      "OAI-SearchBot|/g/wedge-recommend-beginner": 1,
+      "OAI-SearchBot|/g/wedge-recommend-intermediate": 1,
       "OAI-SearchBot|/g/womens-driver-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-advanced": 1,
       "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-pro": 1,
       "OAI-SearchBot|/g/womens-fairway-wood-recommend": 1,
       "OAI-SearchBot|/g/womens-fairway-wood-recommend-advanced": 1,
-      "OAI-SearchBot|/g/womens-iron-recommend": 1,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend": 6,
+      "OAI-SearchBot|/g/womens-iron-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/womens-shoes-recommend": 1,
       "OAI-SearchBot|/g/womens-utility-recommend": 1,
       "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/p/bridgestone-blady-women-iron": 1,
+      "OAI-SearchBot|/p/bridgestone-tour-b-xs-2026": 1,
+      "OAI-SearchBot|/p/bushnell-pro-xm": 1,
       "OAI-SearchBot|/p/honma-tw-w21-wedge": 1,
+      "OAI-SearchBot|/p/majesty-sublime-women-iron": 1,
+      "OAI-SearchBot|/p/ping-scottsdale-anser2d-putter": 1,
+      "OAI-SearchBot|/p/ping-scottsdale-b63-putter": 1,
+      "OAI-SearchBot|/p/ping-scottsdale-ds72-putter": 1,
+      "OAI-SearchBot|/p/ping-scottsdale-prime-tyne-c-putter": 1,
+      "OAI-SearchBot|/p/ping-scottsdale-tec-hayden-putter": 1,
+      "OAI-SearchBot|/p/ping-scottsdale-tec-ketsch4-putter": 1,
+      "OAI-SearchBot|/p/pxg-xtreme-tour": 1,
+      "OAI-SearchBot|/p/pxg-xtreme-tour-x": 1,
+      "OAI-SearchBot|/p/taylormade-tp5-2026": 1,
+      "OAI-SearchBot|/p/yamaha-inpres-udplus2-women-iron": 1,
+      "OAI-SearchBot|/qa/golf-bag-stand-vs-caddie": 1,
       "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
       "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
-      "OAI-SearchBot|/robots.txt": 3,
-      "Yeti|/": 6,
+      "OAI-SearchBot|/qa/golf-swing-analyzer-beginner": 1,
+      "OAI-SearchBot|/qa/utility-4-recommend": 1,
+      "OAI-SearchBot|/qa/womens-golf-club-recommend": 1,
+      "OAI-SearchBot|/robots.txt": 5,
+      "PerplexityBot|/": 1,
+      "PerplexityBot|/robots.txt": 1,
+      "Yeti|/": 7,
+      "Yeti|/p/xxio13-women-driver": 1,
+      "Yeti|/qa/mens-golf-shoes-beginner": 1,
+      "Yeti|/robots.txt": 1,
       "Yeti|/sitemap.xml": 3,
+      "bingbot|/c/rangefinder": 1,
       "bingbot|/g/driver-recommend-2026-advanced": 1,
       "bingbot|/g/driver-recommend-2026-beginner": 1,
+      "bingbot|/g/fairway-wood-recommend-intermediate": 1,
+      "bingbot|/jp/prgr-super-egg-2026-driver": 1,
+      "bingbot|/p/callaway-chrome-tour-x": 1,
+      "bingbot|/p/callaway-elyte-hl-iron": 1,
+      "bingbot|/p/callaway-elyte-td-driver": 1,
       "bingbot|/p/cobra-ds-adapt-x-fairway": 1,
+      "bingbot|/p/golfbuddy-aim-w12": 1,
+      "bingbot|/p/mizuno-jpx925-hotmetal-iron": 1,
+      "bingbot|/p/nike-air-max-90-g-women-shoes": 1,
+      "bingbot|/p/ping-s159-wedge": 1,
       "bingbot|/p/srixon-q-star-tour-divide": 1,
+      "bingbot|/p/titleist-velocity": 1,
       "bingbot|/p/titleist-vokey-sm11": 1,
       "bingbot|/p/xxio12-fairway": 1,
-      "bingbot|/robots.txt": 3,
+      "bingbot|/p/xxio13-women-hybrid": 1,
+      "bingbot|/robots.txt": 4,
       "bingbot|/sitemap-products.xml": 1,
-      "bingbot|/sitemap.xml": 2,
+      "bingbot|/sitemap.xml": 4,
+      "bingbot|/vs/fourteen-rm4-wedge-vs-ping-s159-wedge": 1,
       "bingbot|/vs/ping-gle3-women-fairway-vs-majesty-royal-women-fairway": 1,
+      "bingbot|/vs/prgr-sweep-women-driver-vs-taylormade-qi35-maxlite-women-driver": 1,
       "bingbot|/vs/sunmountain-h2no-stand-vs-ping-sporty-lt-bag": 1,
-      "bingbot|/vs/taylormade-qi35-rescue-vs-taylormade-qi10-rescue": 1
+      "bingbot|/vs/sunmountain-h2no-stand-vs-titleist-cart14-bag": 1,
+      "bingbot|/vs/taylormade-qi35-rescue-vs-taylormade-qi10-rescue": 1,
+      "bingbot|/vs/titleist-gt2-driver-vs-taylormade-qi35ls-driver": 1,
+      "bingbot|/vs/titleist-players5-carbon-stand-vs-titleist-cart14-bag": 1,
+      "bingbot|/vs/titleist-pro-v1-vs-srixon-z-star": 1,
+      "bingbot|/vs/xxio12-fairway-vs-callaway-elyte-fairway": 1
     },
     "cty": {
-      "KR": 4
+      "KR": 9
     },
     "depth": {
+      "/c/putter|25%": 4,
+      "/g/putter-recommend|첫 화면": 2,
       "/g/womens-fairway-wood-recommend|첫 화면": 1,
-      "/p/sklz-grip-trainer|첫 화면": 1
+      "/p/callaway-twoball-ten-putter|25%": 1,
+      "/p/odyssey-aione-jailbird-mini-putter|첫 화면": 1,
+      "/p/odyssey-white-hot-og-2ball-putter|첫 화면": 1,
+      "/p/ping-mundy-putter|끝까지": 1,
+      "/p/ping-scottsdale-prime-tyne4-putter|끝까지": 2,
+      "/p/sklz-grip-trainer|첫 화면": 1,
+      "/p/taylormade-spider-tour-f-putter|끝까지": 1,
+      "/|25%": 1,
+      "/|첫 화면": 2
     },
     "dev": {
-      "PC": 2,
-      "모바일": 2
+      "PC": 5,
+      "모바일": 4
     },
     "hour": {
+      "13": 1,
+      "18": 2,
+      "20": 2,
       "01": 1,
       "07": 3
     },
+    "kw": {
+      "다음·카카오|퍼터 추천": 1
+    },
     "landdev": {
-      "/g|PC|외부": 2,
+      "/g|PC|외부": 4,
       "/g|모바일|외부": 1,
-      "/p|모바일|직접·지인": 1
+      "/p|모바일|외부": 1,
+      "/p|모바일|직접·지인": 1,
+      "홈|PC|직접·지인": 1,
+      "홈|모바일|외부": 1
+    },
+    "nav": {
+      "/c/putter|/p/odyssey-aione-jailbird-mini-putter": 1,
+      "/c/putter|/p/ping-scottsdale-prime-tyne4-putter": 2,
+      "/c/putter|/p/taylormade-spider-tour-f-putter": 1,
+      "/g/putter-recommend|/p/ping-mundy-putter": 1,
+      "/p/odyssey-white-hot-og-2ball-putter|/p/callaway-twoball-ten-putter": 1,
+      "/p/ping-scottsdale-prime-tyne4-putter|/g/putter-recommend": 2,
+      "/|/c/putter": 4
+    },
+    "navnoref": {
+      "/c/putter|/": 1
+    },
+    "navpos": {
+      "결론 표|/g→/p": 1,
+      "대체 상품|/p→/p": 1,
+      "본문|/→/c": 1,
+      "상품 목록|/c→/p": 3,
+      "실력별 비교 링크|/p→/g": 1
     },
     "out": {
-      "/g/womens-fairway-wood-recommend|xxio13-women-fairway": 1
+      "/g/womens-fairway-wood-recommend|xxio13-women-fairway": 1,
+      "/p/callaway-twoball-ten-putter|callaway-twoball-ten-putter": 1
     },
     "outact": {
-      "조작 후|캠페인: chatgpt.com": 1
+      "조작 후|캠페인: chatgpt.com": 2
     },
     "outcamp": {
+      "chatgpt.com|callaway-twoball-ten-putter": 1,
       "chatgpt.com|xxio13-women-fairway": 1
     },
     "outdev": {
-      "/g|모바일|비교표": 1
+      "/g|모바일|비교표": 1,
+      "/p|모바일|상품 페이지": 1
     },
     "outdevx": {
-      "/g|모바일|외부": 1
+      "/g|모바일|외부": 1,
+      "/p|모바일|외부": 1
     },
     "outref": {
-      "캠페인: chatgpt.com": 1
+      "캠페인: chatgpt.com": 2
     },
     "pos": {
-      "비교표": 1
+      "비교표": 1,
+      "상품 페이지": 1
     },
     "pv": {
+      "/": 3,
+      "/c/putter": 4,
       "/g/golf-ball-compare": 2,
+      "/g/putter-recommend": 2,
+      "/g/womens-driver-recommend": 2,
       "/g/womens-fairway-wood-recommend": 1,
-      "/p/sklz-grip-trainer": 1
+      "/p/callaway-twoball-ten-putter": 1,
+      "/p/odyssey-aione-jailbird-mini-putter": 1,
+      "/p/odyssey-white-hot-og-2ball-putter": 1,
+      "/p/ping-mundy-putter": 1,
+      "/p/ping-scottsdale-prime-tyne4-putter": 2,
+      "/p/sklz-grip-trainer": 1,
+      "/p/taylormade-spider-tour-f-putter": 1
     },
     "pvprice": {
-      "가격 보임|/p/sklz-grip-trainer": 1
+      "가격 보임|/p/odyssey-aione-jailbird-mini-putter": 1,
+      "가격 보임|/p/ping-scottsdale-prime-tyne4-putter": 2,
+      "가격 보임|/p/sklz-grip-trainer": 1,
+      "가격 보임|/p/taylormade-spider-tour-f-putter": 1,
+      "가격 숨김|/p/callaway-twoball-ten-putter": 1,
+      "가격 숨김|/p/ping-mundy-putter": 1,
+      "링크 없음|/p/odyssey-white-hot-og-2ball-putter": 1
     },
     "ref": {
+      "다음·카카오": 1,
+      "직접·북마크": 1,
       "카카오톡": 1,
-      "캠페인: chatgpt.com": 1,
-      "캠페인: youtube": 2
+      "캠페인: chatgpt.com": 2,
+      "캠페인: youtube": 4
     },
     "refland": {
+      "다음·카카오|/": 1,
+      "직접·북마크|/": 1,
       "카카오톡|/p/sklz-grip-trainer": 1,
       "캠페인: chatgpt.com|/g/womens-fairway-wood-recommend": 1,
-      "캠페인: youtube|/g/golf-ball-compare": 2
+      "캠페인: chatgpt.com|/p/odyssey-white-hot-og-2ball-putter": 1,
+      "캠페인: youtube|/g/golf-ball-compare": 2,
+      "캠페인: youtube|/g/womens-driver-recommend": 2
     },
     "refurl": {
-      "chatgpt.com": 1,
-      "youtube / video / t-golf-ball-compare-5": 2
+      "chatgpt.com": 2,
+      "youtube / video / t-golf-ball-compare-5": 2,
+      "youtube / video / t-womens-driver-recommend-2": 2
     },
     "seen": {
       "/g/golf-ball-compare": 2,
-      "/g/womens-fairway-wood-recommend": 1
+      "/g/womens-driver-recommend": 2,
+      "/g/womens-fairway-wood-recommend": 1,
+      "/p/callaway-twoball-ten-putter": 1,
+      "/p/odyssey-white-hot-og-2ball-putter": 1,
+      "/p/ping-mundy-putter": 1,
+      "/p/ping-scottsdale-prime-tyne4-putter": 2,
+      "/p/taylormade-spider-tour-f-putter": 1
     },
     "seendev": {
-      "/g|PC": 2,
-      "/g|모바일": 1
+      "/g|PC": 4,
+      "/g|모바일": 1,
+      "/p|모바일": 6
     },
     "seenpos": {
-      "결론 표": 3
+      "결론 표": 5,
+      "상세 끝 구매 상자": 1,
+      "상품 페이지": 4,
+      "소모품 상자": 1
     },
     "seenref": {
-      "캠페인: chatgpt.com": 1,
-      "캠페인: youtube": 2
+      "다음·카카오": 4,
+      "캠페인: chatgpt.com": 3,
+      "캠페인: youtube": 4
     },
     "skip": {
-      "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 2
+      "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 3
     },
     "stay": {
+      "/c/putter|10~30초": 2,
+      "/c/putter|10초 미만": 1,
+      "/c/putter|30초~1분": 1,
+      "/g/putter-recommend|10~30초": 1,
+      "/g/putter-recommend|10초 미만": 1,
       "/g/womens-fairway-wood-recommend|1~3분": 1,
-      "/p/sklz-grip-trainer|10초 미만": 1
+      "/p/callaway-twoball-ten-putter|10초 미만": 1,
+      "/p/odyssey-aione-jailbird-mini-putter|10초 미만": 1,
+      "/p/odyssey-white-hot-og-2ball-putter|10초 미만": 1,
+      "/p/ping-mundy-putter|10~30초": 1,
+      "/p/ping-scottsdale-prime-tyne4-putter|10~30초": 1,
+      "/p/ping-scottsdale-prime-tyne4-putter|1~3분": 1,
+      "/p/sklz-grip-trainer|10초 미만": 1,
+      "/p/taylormade-spider-tour-f-putter|30초~1분": 1,
+      "/|10~30초": 1,
+      "/|10초 미만": 2
     },
     "visit": {
+      "/": 2,
       "/g/golf-ball-compare": 2,
+      "/g/womens-driver-recommend": 2,
       "/g/womens-fairway-wood-recommend": 1,
+      "/p/odyssey-white-hot-og-2ball-putter": 1,
       "/p/sklz-grip-trainer": 1
     },
     "xpv": {
+      "/": 2,
+      "/c/putter": 4,
       "/g/golf-ball-compare": 2,
-      "/g/womens-fairway-wood-recommend": 1
+      "/g/putter-recommend": 2,
+      "/g/womens-driver-recommend": 2,
+      "/g/womens-fairway-wood-recommend": 1,
+      "/p/callaway-twoball-ten-putter": 1,
+      "/p/odyssey-aione-jailbird-mini-putter": 1,
+      "/p/odyssey-white-hot-og-2ball-putter": 1,
+      "/p/ping-mundy-putter": 1,
+      "/p/ping-scottsdale-prime-tyne4-putter": 2,
+      "/p/taylormade-spider-tour-f-putter": 1
     },
     "ytbot": {
-      "youtube / video / t-golf-ball-compare-5": 2
+      "youtube / video / t-golf-ball-compare-5": 2,
+      "youtube / video / t-womens-driver-recommend-2": 2
     },
     "ytbotland": {
-      "/g|PC": 2
+      "/g|PC": 4
     }
   },
   "journey": [
@@ -195,6 +392,20 @@
       "secs": 91,
       "dev": "모바일",
       "pos": "비교표"
+    },
+    {
+      "hour": "13",
+      "pid": "callaway-twoball-ten-putter",
+      "page": "/p/callaway-twoball-ten-putter",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/p/odyssey-white-hot-og-2ball-putter",
+      "trail": "/p/odyssey-white-hot-og-2ball-putter → /p/callaway-twoball-ten-putter",
+      "steps": 2,
+      "secs": 11,
+      "dev": "모바일",
+      "pos": "상품 페이지"
     }
   ]
 }

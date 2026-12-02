@@ -11,5 +11,47 @@
     "held": 104000,
     "first": "2026-12-02",
     "last": "2026-12-02"
+  },
+  "saintnine-n-pro": {
+    "price": 144000,
+    "held": 72000,
+    "first": "2026-12-02",
+    "last": "2026-12-02"
+  },
+  "srixon-zxumk2-utility": {
+    "price": 250000,
+    "held": 150000,
+    "first": "2026-12-02",
+    "last": "2026-12-02"
+  },
+  "taylormade-tp-genuine-leather-glove": {
+    "price": 42000,
+    "held": 22190,
+    "first": "2026-12-02",
+    "last": "2026-12-02"
+  },
+  "techskin-elite-fit-women-pair-glove": {
+    "price": 35000,
+    "held": 17600,
+    "first": "2026-12-02",
+    "last": "2026-12-02"
+  },
+  "xxio-x-fairway": {
+    "price": 239000,
+    "held": 380000,
+    "first": "2026-12-02",
+    "last": "2026-12-02"
+  },
+  "adidas-adizero-zg-boa-shoes": {
+    "price": 239000,
+    "held": 140000,
+    "first": "2026-12-02",
+    "last": "2026-12-02"
+  },
+  "adidas-multifit-glove": {
+    "price": 29400,
+    "held": 15000,
+    "first": "2026-12-02",
+    "last": "2026-12-02"
   }
 }
