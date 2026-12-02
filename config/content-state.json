@@ -4342,6 +4342,10 @@
       "h": "b142784895b9f1bd",
       "d": "2026-12-02"
     },
+    "/p/bushnell-pro-xm": {
+      "h": "a1257f64a55fd4c5",
+      "d": "2026-12-02"
+    },
     "/c/driver": {
       "h": "effda6c2391ad16f",
       "d": "2026-12-02"
@@ -4371,8 +4375,8 @@
       "d": "2026-12-02"
     },
     "/c/rangefinder": {
-      "h": "ed17c7d53138e4a1",
-      "d": "2026-12-01"
+      "h": "1f2574fb829c7988",
+      "d": "2026-12-02"
     },
     "/c/gps": {
       "h": "5d5d0acd35cc70ce",
@@ -4431,8 +4435,8 @@
       "d": "2026-12-02"
     },
     "/g/rangefinder-recommend": {
-      "h": "785dd73f75137017",
-      "d": "2026-11-30"
+      "h": "6bf1d923af7250c2",
+      "d": "2026-12-02"
     },
     "/g/womens-driver-recommend": {
       "h": "40a4428e57cfa3fa",
@@ -4615,8 +4619,8 @@
       "d": "2026-11-26"
     },
     "/g/rangefinder-recommend-advanced": {
-      "h": "525b76294535fe74",
-      "d": "2026-11-08"
+      "h": "83ff43d10a023de4",
+      "d": "2026-12-02"
     },
     "/g/rangefinder-recommend-pro": {
       "h": "5ca2bb69c432daa2",
@@ -4719,7 +4723,7 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "10df37eb1afab225",
+      "h": "eff9cd346e7f8f42",
       "d": "2026-12-02"
     },
     "/about": {
@@ -6528,7 +6532,27 @@
       "d": "2026-12-02"
     },
     {
+      "url": "/c/rangefinder",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/g/rangefinder-recommend",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/g/rangefinder-recommend-advanced",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
       "url": "/",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/bushnell-pro-xm",
       "kind": "updated",
       "d": "2026-12-02"
     }
