@@ -35,7 +35,7 @@
       "d": "2026-11-30"
     },
     "/p/titleist-pro-v1": {
-      "h": "235cb615a6e47360",
+      "h": "1a03f25d5519ce53",
       "d": "2026-12-02"
     },
     "/p/srixon-z-star": {
@@ -1031,27 +1031,27 @@
       "d": "2026-12-01"
     },
     "/p/titleist-pro-v1x": {
-      "h": "4c895a03731a9e53",
+      "h": "0874707cf8625a19",
       "d": "2026-12-02"
     },
     "/p/callaway-chrome-tour": {
-      "h": "2834bf1ab7b5b8c7",
+      "h": "40a3d8651347aeab",
       "d": "2026-12-02"
     },
     "/p/taylormade-tp5x": {
-      "h": "f416c8933d1fc8b5",
+      "h": "a7e1bb2b388da218",
       "d": "2026-12-02"
     },
     "/p/bridgestone-tour-b-x": {
-      "h": "8db46bf4c75c80ac",
+      "h": "6a16caddcdc95291",
       "d": "2026-12-02"
     },
     "/p/srixon-z-star-xv": {
-      "h": "95e8b40abadbfe15",
+      "h": "4997946a834ffd46",
       "d": "2026-12-02"
     },
     "/p/titleist-avx": {
-      "h": "739c6c72ff776f5a",
+      "h": "b8255fb02f262c91",
       "d": "2026-12-02"
     },
     "/p/titleist-tour-soft": {
@@ -1283,19 +1283,19 @@
       "d": "2026-12-02"
     },
     "/p/titleist-pro-v1x-left-dash": {
-      "h": "a327e9952a6812f9",
+      "h": "06aa0944530f3966",
       "d": "2026-12-02"
     },
     "/p/callaway-chrome-tour-x": {
-      "h": "9eb89efc1c8a5a66",
+      "h": "72f60b156af94b74",
       "d": "2026-12-02"
     },
     "/p/callaway-chrome-tour-triple-diamond": {
-      "h": "759fa7f3d582932c",
+      "h": "04cc56d1ff962c77",
       "d": "2026-12-02"
     },
     "/p/bridgestone-tour-b-xs": {
-      "h": "2e367a2e9d402ca7",
+      "h": "7719f8c52c7002a6",
       "d": "2026-12-02"
     },
     "/p/srixon-soft-feel-lady": {
@@ -1303,11 +1303,11 @@
       "d": "2026-12-02"
     },
     "/p/volvik-condor-x": {
-      "h": "13dcb19193717bfb",
+      "h": "e1292cddf6e1d690",
       "d": "2026-12-02"
     },
     "/p/volvik-condor-s4": {
-      "h": "26519b263e46784c",
+      "h": "7384b91b8ba119a3",
       "d": "2026-12-02"
     },
     "/p/volvik-vivid": {
@@ -2079,7 +2079,7 @@
       "d": "2026-11-28"
     },
     "/p/srixon-z-star-diamond": {
-      "h": "60489b8ab7e15781",
+      "h": "ccb4b9e5d208db55",
       "d": "2026-12-02"
     },
     "/p/bridgestone-e6": {
@@ -2755,11 +2755,11 @@
       "d": "2026-11-29"
     },
     "/p/saintnine-n-pro-x": {
-      "h": "1b9545c84bf80ba6",
+      "h": "78aee31aac864023",
       "d": "2026-12-02"
     },
     "/p/taylormade-tp5x-pix": {
-      "h": "024b0afbb7901803",
+      "h": "5e56fe072f4d84ab",
       "d": "2026-12-02"
     },
     "/p/volvik-magma": {
@@ -3471,7 +3471,7 @@
       "d": "2026-11-29"
     },
     "/p/srixon-z-star-xv-divide": {
-      "h": "fbe2da053e368f15",
+      "h": "503064644b53f351",
       "d": "2026-12-02"
     },
     "/p/r2g-mate-x": {
@@ -4011,11 +4011,11 @@
       "d": "2026-12-02"
     },
     "/p/bridgestone-tour-b-x-2026": {
-      "h": "61fe89b95d96219d",
+      "h": "3aabaa303dd40968",
       "d": "2026-12-02"
     },
     "/p/srixon-z-star-diamond-2025": {
-      "h": "3d97648bf3c78350",
+      "h": "2dbcc2ef865481aa",
       "d": "2026-12-02"
     },
     "/p/vice-drive": {
@@ -4322,6 +4322,26 @@
       "h": "57cf7619f678592e",
       "d": "2026-12-02"
     },
+    "/p/taylormade-tp5-2026": {
+      "h": "eb9e46b8f641e537",
+      "d": "2026-12-02"
+    },
+    "/p/callaway-chrome-soft-2026": {
+      "h": "469aa783e0305177",
+      "d": "2026-12-02"
+    },
+    "/p/bridgestone-tour-b-xs-2026": {
+      "h": "4d958976d6fb399f",
+      "d": "2026-12-02"
+    },
+    "/p/pxg-xtreme-tour": {
+      "h": "9035898ea570d90e",
+      "d": "2026-12-02"
+    },
+    "/p/pxg-xtreme-tour-x": {
+      "h": "b142784895b9f1bd",
+      "d": "2026-12-02"
+    },
     "/c/driver": {
       "h": "effda6c2391ad16f",
       "d": "2026-12-02"
@@ -4347,8 +4367,8 @@
       "d": "2026-12-02"
     },
     "/c/ball": {
-      "h": "ce9ae7c83434d3e4",
-      "d": "2026-12-01"
+      "h": "eef6fdef19ee16a3",
+      "d": "2026-12-02"
     },
     "/c/rangefinder": {
       "h": "ed17c7d53138e4a1",
@@ -4407,7 +4427,7 @@
       "d": "2026-12-02"
     },
     "/g/golf-ball-compare": {
-      "h": "32d38ede0382ca4d",
+      "h": "4786bc353450ce24",
       "d": "2026-12-02"
     },
     "/g/rangefinder-recommend": {
@@ -4579,12 +4599,12 @@
       "d": "2026-11-30"
     },
     "/g/golf-ball-compare-advanced": {
-      "h": "e8e8a82208a31e6f",
-      "d": "2026-12-01"
+      "h": "8775ab5d6b27884b",
+      "d": "2026-12-02"
     },
     "/g/golf-ball-compare-pro": {
-      "h": "cc7695767d7551d9",
-      "d": "2026-11-30"
+      "h": "d097ec38ffeafead",
+      "d": "2026-12-02"
     },
     "/g/rangefinder-recommend-beginner": {
       "h": "8825926e23c44d5f",
@@ -4699,7 +4719,7 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "a6dd9392164e9e68",
+      "h": "10df37eb1afab225",
       "d": "2026-12-02"
     },
     "/about": {
@@ -6043,11 +6063,6 @@
       "d": "2026-12-02"
     },
     {
-      "url": "/p/titleist-pro-v1",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
       "url": "/p/srixon-z-star",
       "kind": "updated",
       "d": "2026-12-02"
@@ -6059,36 +6074,6 @@
     },
     {
       "url": "/p/taylormade-tp5-ball",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/titleist-pro-v1x",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/callaway-chrome-tour",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/taylormade-tp5x",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/bridgestone-tour-b-x",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/srixon-z-star-xv",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/titleist-avx",
       "kind": "updated",
       "d": "2026-12-02"
     },
@@ -6143,37 +6128,7 @@
       "d": "2026-12-02"
     },
     {
-      "url": "/p/titleist-pro-v1x-left-dash",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/callaway-chrome-tour-x",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/callaway-chrome-tour-triple-diamond",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/bridgestone-tour-b-xs",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
       "url": "/p/srixon-soft-feel-lady",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/volvik-condor-x",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/volvik-condor-s4",
       "kind": "updated",
       "d": "2026-12-02"
     },
@@ -6253,11 +6208,6 @@
       "d": "2026-12-02"
     },
     {
-      "url": "/p/srixon-z-star-diamond",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
       "url": "/p/bridgestone-e6",
       "kind": "updated",
       "d": "2026-12-02"
@@ -6294,16 +6244,6 @@
     },
     {
       "url": "/p/monkeygrip-powerpad-glove",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/saintnine-n-pro-x",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/taylormade-tp5x-pix",
       "kind": "updated",
       "d": "2026-12-02"
     },
@@ -6353,11 +6293,6 @@
       "d": "2026-12-02"
     },
     {
-      "url": "/p/srixon-z-star-xv-divide",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
       "url": "/p/volvik-bellows-candy",
       "kind": "updated",
       "d": "2026-12-02"
@@ -6384,16 +6319,6 @@
     },
     {
       "url": "/p/nike-air-max-1-86-og-g-shoes",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/bridgestone-tour-b-x-2026",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
-      "url": "/p/srixon-z-star-diamond-2025",
       "kind": "updated",
       "d": "2026-12-02"
     },
@@ -6438,11 +6363,6 @@
       "d": "2026-12-02"
     },
     {
-      "url": "/g/golf-ball-compare",
-      "kind": "updated",
-      "d": "2026-12-02"
-    },
-    {
       "url": "/g/womens-driver-recommend",
       "kind": "updated",
       "d": "2026-12-02"
@@ -6464,6 +6384,146 @@
     },
     {
       "url": "/g/golf-shoes-recommend-intermediate",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/titleist-pro-v1",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/titleist-pro-v1x",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/callaway-chrome-tour",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/taylormade-tp5x",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/bridgestone-tour-b-x",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/srixon-z-star-xv",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/titleist-avx",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/titleist-pro-v1x-left-dash",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/callaway-chrome-tour-x",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/callaway-chrome-tour-triple-diamond",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/bridgestone-tour-b-xs",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/volvik-condor-x",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/volvik-condor-s4",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/srixon-z-star-diamond",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/saintnine-n-pro-x",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/taylormade-tp5x-pix",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/srixon-z-star-xv-divide",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/bridgestone-tour-b-x-2026",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/srixon-z-star-diamond-2025",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/taylormade-tp5-2026",
+      "kind": "new",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/callaway-chrome-soft-2026",
+      "kind": "new",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/bridgestone-tour-b-xs-2026",
+      "kind": "new",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/pxg-xtreme-tour",
+      "kind": "new",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/p/pxg-xtreme-tour-x",
+      "kind": "new",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/c/ball",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/g/golf-ball-compare",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/g/golf-ball-compare-advanced",
+      "kind": "updated",
+      "d": "2026-12-02"
+    },
+    {
+      "url": "/g/golf-ball-compare-pro",
       "kind": "updated",
       "d": "2026-12-02"
     },
