@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-03",
+  "by": {
+    "asn": {
+      "AS9050 Orange Romania Communications": 1,
+      "AS9050 Orange Romania S.A.": 1
+    },
+    "asncamp": {
+      "AS9050 Orange Romania Communications|youtube / video / t-womens-driver-recommend-3|PC": 1,
+      "AS9050 Orange Romania S.A.|youtube / video / t-womens-driver-recommend-3|PC": 1
+    },
+    "bot": {
+      "ChatGPT-User|/": 1,
+      "ChatGPT-User|/vs/nikon-coolshot-pro3-vs-voicecaddie-sl3": 1,
+      "Googlebot|/robots.txt": 1,
+      "OAI-SearchBot|/": 1,
+      "OAI-SearchBot|/c/bag": 1,
+      "OAI-SearchBot|/c/ball": 5,
+      "OAI-SearchBot|/c/driver": 4,
+      "OAI-SearchBot|/c/glove": 1,
+      "OAI-SearchBot|/c/gps": 1,
+      "OAI-SearchBot|/c/iron": 2,
+      "OAI-SearchBot|/c/launch": 2,
+      "OAI-SearchBot|/c/practice": 3,
+      "OAI-SearchBot|/c/putter": 1,
+      "OAI-SearchBot|/c/rangefinder": 3,
+      "OAI-SearchBot|/c/shoes": 4,
+      "OAI-SearchBot|/c/wedge": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 3,
+      "OAI-SearchBot|/g/driver-recommend-2026-beginner": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/golf-bag-recommend": 3,
+      "OAI-SearchBot|/g/golf-ball-compare": 4,
+      "OAI-SearchBot|/g/golf-ball-compare-advanced": 1,
+      "OAI-SearchBot|/g/golf-ball-compare-beginner": 1,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 2,
+      "OAI-SearchBot|/g/golf-shoes-recommend": 2,
+      "OAI-SearchBot|/g/golf-watch-recommend": 1,
+      "OAI-SearchBot|/g/iron-recommend": 2,
+      "OAI-SearchBot|/g/launch-monitor-recommend": 2,
+      "OAI-SearchBot|/g/practice-gear-recommend": 3,
+      "OAI-SearchBot|/g/practice-gear-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend": 2,
+      "OAI-SearchBot|/g/putter-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend-pro": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend": 4,
+      "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend": 2,
+      "OAI-SearchBot|/g/womens-shoes-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-utility-recommend": 1,
+      "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/p/prgr-ls-2025-driver": 1,
+      "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
+      "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
+      "OAI-SearchBot|/robots.txt": 2,
+      "Yeti|/qa/golf-bag-stand-vs-caddie": 1,
+      "bingbot|/g/golf-ball-compare-intermediate": 1,
+      "bingbot|/g/putter-recommend-advanced": 1,
+      "bingbot|/g/wedge-recommend": 1,
+      "bingbot|/p/bridgestone-tour-b-rx": 1,
+      "bingbot|/p/callaway-gbb-women-fairway": 1,
+      "bingbot|/p/cleveland-rtz-wedge": 1,
+      "bingbot|/p/ping-g440-lst-fairway": 1,
+      "bingbot|/p/pxg-fairway-lite-cart": 1,
+      "bingbot|/p/taylormade-gloire-women-rescue": 1,
+      "bingbot|/p/volvik-power-soft": 1,
+      "bingbot|/robots.txt": 1,
+      "bingbot|/vs/mizuno-stmax230-hybrid-vs-majesty-royalgold-hybrid": 1
+    },
+    "cty": {
+      "RO": 2
+    },
+    "dev": {
+      "PC": 2
+    },
+    "hour": {
+      "07": 2
+    },
+    "landdev": {
+      "/g|PC|외부": 2
+    },
+    "pv": {
+      "/g/womens-driver-recommend": 2
+    },
+    "ref": {
+      "캠페인: youtube": 2
+    },
+    "refland": {
+      "캠페인: youtube|/g/womens-driver-recommend": 2
+    },
+    "refurl": {
+      "youtube / video / t-womens-driver-recommend-3": 2
+    },
+    "seen": {
+      "/g/womens-driver-recommend": 2
+    },
+    "seendev": {
+      "/g|PC": 2
+    },
+    "seenpos": {
+      "결론 표": 2
+    },
+    "seenref": {
+      "캠페인: youtube": 2
+    },
+    "skip": {
+      "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 1
+    },
+    "visit": {
+      "/g/womens-driver-recommend": 2
+    },
+    "xpv": {
+      "/g/womens-driver-recommend": 2
+    },
+    "ytbot": {
+      "youtube / video / t-womens-driver-recommend-3": 2
+    },
+    "ytbotland": {
+      "/g|PC": 2
+    }
+  },
+  "journey": []
+}
