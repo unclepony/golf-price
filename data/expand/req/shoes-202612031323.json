@@ -1,0 +1,6 @@
+[
+ {"id":"relink-skechers-go-golf-flight-shoes","query":"스케쳐스 고골프 플라이트 슬립인스 남성 골프화","must":["스케쳐스"],"mustAny":["플라이트","flight"],"exclude":["여성","우먼스","주니어","중고","깔창","직구","해외","일본"]},
+ {"id":"relink-ecco-biom-g5-boa-shoes","query":"에코 바이옴 G5 보아 골프화","must":["에코"],"mustAny":["바이옴g5","biomg5","바이옴 g5","biom g5"],"exclude":["여성","우먼스","주니어","에코로바","중고","깔창","직구","해외","미국"]},
+ {"id":"relink-ecco-biom-g5-boa-shoes-b","query":"ECCO BIOM G5 BOA 남성 골프화","must":[],"mustAny":["g5"],"exclude":["여성","우먼스","주니어","에코로바","중고","깔창","직구","해외","미국"]},
+ {"id":"malbon-course-shoes","query":"말본골프 코스 골프화","must":["말본"],"mustAny":["골프화","슈즈","코스"],"exclude":["여성","우먼","주니어","키즈","중고","깔창","직구","해외","병행","양말","모자","캡","벨트","장갑"]}
+]
