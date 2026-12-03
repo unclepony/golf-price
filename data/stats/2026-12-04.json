@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-04",
+  "by": {
+    "bot": {
+      "OAI-SearchBot|/c/driver": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 1,
+      "OAI-SearchBot|/g/golf-bag-recommend": 1,
+      "OAI-SearchBot|/g/golf-ball-compare": 1,
+      "OAI-SearchBot|/g/iron-recommend": 1,
+      "OAI-SearchBot|/robots.txt": 1,
+      "bingbot|/p/mizuno-pro-t1-wedge": 1,
+      "bingbot|/p/ping-g430-lst-driver": 1,
+      "bingbot|/p/xxio-prime-women-fairway": 1,
+      "bingbot|/robots.txt": 2
+    },
+    "skip": {
+      "내부(관리자 브라우저)": 1
+    }
+  },
+  "journey": []
+}
