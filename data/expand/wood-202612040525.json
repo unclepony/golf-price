@@ -1,0 +1,322 @@
+[
+ {
+  "id": "ping-g425-lst-fairway",
+  "category": "wood",
+  "name": "핑 G425 LST 페어웨이 우드 (남성)",
+  "query": "핑 G425 LST 페어웨이우드",
+  "must": [
+   "g425",
+   "lst"
+  ],
+  "exclude": [
+   "여성",
+   "레이디",
+   "우먼",
+   "ladies",
+   "lady",
+   "헤드만",
+   "샤프트만",
+   "헤드커버",
+   "커버만",
+   "중고",
+   "병행",
+   "직수입",
+   "무게추",
+   "웨이트",
+   "호환",
+   "시타",
+   "드라이버",
+   "유틸",
+   "하이브리드",
+   "레스큐",
+   "아이언",
+   "풀세트",
+   "왼손",
+   "좌타",
+   "슬리브",
+   "max",
+   "sft"
+  ],
+  "mustAny": [
+   "우드",
+   "페어웨이"
+  ],
+  "summary": "핑이 2021년 내놓은 G425 페어웨이 우드의 저스핀형입니다. 3번(14.5도) 한 가지로 나왔고, 작은 헤드로 스핀을 줄여 거리를 노립니다. 후속은 G430 LST·G440 LST입니다.",
+  "points": [
+   "3번 14.5도 한 가지, ±1.5도 로프트 조절 호젤",
+   "G425 MAX·SFT와 같은 해 출시, 그중 가장 낮은 탄도"
+  ],
+  "sources": [
+   "https://www.pgatour.com/article/news/equipment-report/2021/02/25/product-spotlight-ping-g425-golf-clubs-equipment",
+   "https://golfmonthly.com/reviews/fairways/ping-g425-lst-fairway-review"
+  ],
+  "guidePick": {
+   "role": "두 세대 전 저스핀형",
+   "forWhom": "값이 내려간 핑 저스핀 3번 우드를 찾는 고급 골퍼",
+   "short": "G425 LST",
+   "plus": "낮은 스핀·조절 호젤",
+   "minus": "두 세대 전·띄우기 어려움",
+   "pros": [
+    "스핀을 줄인 작은 헤드로 거리 중심",
+    "±1.5도 로프트 조절"
+   ],
+   "cons": [
+    "두 세대 전 모델(후속 G430·G440 LST)",
+    "3번 14.5도 한 가지라 띄우기 어려움"
+   ],
+   "scores": [
+    4,
+    3,
+    2,
+    4
+   ],
+   "specs": [
+    "TBD",
+    "TBD",
+    "2021년"
+   ],
+   "verdict": "헤드 스피드가 빠르고 값을 아끼려는 골퍼용 3번",
+   "skill": "고급"
+  }
+ },
+ {
+  "id": "ping-g430-hl-fairway",
+  "category": "wood",
+  "name": "핑 G430 MAX HL 페어웨이 우드 (남성)",
+  "query": "핑 G430 HL 페어웨이우드 남성",
+  "must": [
+   "g430",
+   "hl"
+  ],
+  "exclude": [
+   "여성",
+   "레이디",
+   "우먼",
+   "ladies",
+   "lady",
+   "헤드만",
+   "샤프트만",
+   "헤드커버",
+   "커버만",
+   "중고",
+   "병행",
+   "직수입",
+   "무게추",
+   "웨이트",
+   "호환",
+   "시타",
+   "드라이버",
+   "유틸",
+   "하이브리드",
+   "레스큐",
+   "아이언",
+   "풀세트",
+   "왼손",
+   "좌타",
+   "슬리브",
+   "lst",
+   "sft"
+  ],
+  "mustAny": [
+   "우드",
+   "페어웨이"
+  ],
+  "summary": "핑 G430 MAX 페어웨이 우드의 HL(높은 탄도) 구성입니다. 가벼운 샤프트(ALTA Quick 35·45)와 가벼운 그립으로 스윙 속도가 느린 골퍼가 공을 쉽게 띄우게 했습니다. 2023년 모델로, 후속은 G440 MAX HL입니다.",
+  "points": [
+   "G430 MAX 헤드 + 가벼운 샤프트·그립(HL 구성)",
+   "3·5·7·9번(15·18·21·24도), ±1.5도 조절"
+  ],
+  "sources": [
+   "https://ping.com/en-us/golf-clubs/fairways/g430-max-hl-fairway"
+  ],
+  "guidePick": {
+   "role": "직전 세대 경량 고탄도형",
+   "forWhom": "스윙이 느려 우드가 잘 안 뜨는 초심자·시니어 골퍼",
+   "short": "G430 HL",
+   "plus": "가벼움·높은 탄도",
+   "minus": "직전 세대",
+   "pros": [
+    "가벼운 샤프트·그립으로 휘두르기 쉬움",
+    "7·9번까지 있어 높은 로프트 선택 가능"
+   ],
+   "cons": [
+    "직전 세대(후속 G440 MAX HL)",
+    "스윙이 빠르면 탄도가 너무 높을 수 있음"
+   ],
+   "scores": [
+    3,
+    5,
+    5,
+    4
+   ],
+   "specs": [
+    "TBD",
+    "TBD",
+    "2023년"
+   ],
+   "verdict": "G440 HL보다 싸면 스윙 느린 골퍼에게 좋은 선택",
+   "skill": "초심자"
+  }
+ },
+ {
+  "id": "taylormade-sim2-titanium-fairway",
+  "category": "wood",
+  "name": "테일러메이드 SIM2 티타늄 페어웨이 우드 (남성)",
+  "query": "테일러메이드 SIM2 티타늄 페어웨이우드",
+  "must": [
+   "sim2"
+  ],
+  "exclude": [
+   "여성",
+   "레이디",
+   "우먼",
+   "ladies",
+   "lady",
+   "헤드만",
+   "샤프트만",
+   "헤드커버",
+   "커버만",
+   "중고",
+   "병행",
+   "직수입",
+   "무게추",
+   "웨이트",
+   "호환",
+   "시타",
+   "드라이버",
+   "유틸",
+   "하이브리드",
+   "레스큐",
+   "아이언",
+   "풀세트",
+   "왼손",
+   "좌타",
+   "슬리브",
+   "max",
+   "맥스"
+  ],
+  "mustAny": [
+   "티타늄",
+   "titanium",
+   "ti"
+  ],
+  "summary": "테일러메이드가 2021년 내놓은 SIM2 페어웨이 우드 가운데 티타늄 헤드 모델입니다. SIM2 MAX보다 헤드가 작고(3번 170cc) 티타늄 페이스와 무거운 V자 바닥 무게로 무게중심을 낮췄습니다.",
+  "points": [
+   "SIM2 계열 중 유일한 티타늄 페이스",
+   "14도(로켓 3)·15도·19도"
+  ],
+  "sources": [
+   "https://www.golfdigest.com/hot-list-2021/golf-clubs/fairway-woods/taylormade-sim2-titanium",
+   "https://www.golfdigest.com/story/taylormade-sim2-fairway-woods--hybrids-push-forgiveness--distanc"
+  ],
+  "guidePick": {
+   "role": "구형 티타늄 상급형",
+   "forWhom": "작은 헤드로 강한 탄도를 원하는 고급 골퍼",
+   "short": "SIM2 티타늄",
+   "plus": "티타늄 페이스·작은 헤드",
+   "minus": "2021년 구형",
+   "pros": [
+    "티타늄 페이스로 공 속도 중심",
+    "작은 헤드로 다루기 쉬움(상급자)"
+   ],
+   "cons": [
+    "2021년 모델(후속 스텔스·Qi 계열)",
+    "MAX보다 관용성이 낮음"
+   ],
+   "scores": [
+    4,
+    3,
+    3,
+    3
+   ],
+   "specs": [
+    "TBD",
+    "TBD",
+    "2021년"
+   ],
+   "verdict": "SIM2 MAX보다 작은 헤드를 원하는 상급자용 구형 모델",
+   "skill": "고급"
+  }
+ },
+ {
+  "id": "callaway-roguest-ls-fairway",
+  "category": "wood",
+  "name": "캘러웨이 로그 ST LS 페어웨이 우드 (남성)",
+  "query": "캘러웨이 로그 ST LS 페어웨이우드",
+  "must": [
+   "로그",
+   "ls"
+  ],
+  "exclude": [
+   "여성",
+   "레이디",
+   "우먼",
+   "ladies",
+   "lady",
+   "헤드만",
+   "샤프트만",
+   "헤드커버",
+   "커버만",
+   "중고",
+   "병행",
+   "직수입",
+   "무게추",
+   "웨이트",
+   "호환",
+   "시타",
+   "드라이버",
+   "유틸",
+   "하이브리드",
+   "레스큐",
+   "아이언",
+   "풀세트",
+   "왼손",
+   "좌타",
+   "슬리브",
+   "max",
+   "맥스",
+   "트리플"
+  ],
+  "mustAny": [
+   "우드",
+   "페어웨이"
+  ],
+  "summary": "캘러웨이가 2022년 내놓은 로그 ST 페어웨이 우드 가운데 스핀이 가장 적은 LS 모델입니다. 깊은 페이스·작은 헤드에 텅스텐 무게(28g)와 앞쪽 무게추로 낮고 앞쪽 무게중심을 만들었습니다.",
+  "points": [
+   "로그 ST 중 가장 낮은 스핀·페이드 성향",
+   "13.5·15·16.5·18도"
+  ],
+  "sources": [
+   "https://www.callawaygolf.com/golf-clubs/fairway-woods/fwoods-2022-rogue-st-ls.html",
+   "https://www.golfdigest.com/hot-list-2022/golf-clubs/fairway-woods/callaway-rogue-st-max-st-max-d-st-ls"
+  ],
+  "guidePick": {
+   "role": "구형 저스핀형",
+   "forWhom": "스핀이 많아 거리를 잃는 고급 골퍼",
+   "short": "로그 ST LS",
+   "plus": "낮은 스핀·값",
+   "minus": "구형·띄우기 어려움",
+   "pros": [
+    "앞쪽 무게중심으로 스핀 감소",
+    "값이 많이 내려간 구형"
+   ],
+   "cons": [
+    "2022년 모델(후속 패러다임·Ai 스모크·엘리트)",
+    "관용성이 MAX보다 낮음"
+   ],
+   "scores": [
+    4,
+    2,
+    2,
+    4
+   ],
+   "specs": [
+    "TBD",
+    "TBD",
+    "2022년"
+   ],
+   "verdict": "값을 아끼는 상급자의 저스핀 3번 우드",
+   "skill": "고급"
+  }
+ }
+]
