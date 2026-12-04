@@ -94,9 +94,17 @@
       "won": 181130,
       "d": "2026-11-08"
     },
+    "alpha-power-trainer": {
+      "won": 15570,
+      "d": "2026-12-04"
+    },
     "amareo-swing-plane-trainer": {
       "won": 19500,
       "d": "2026-12-01"
+    },
+    "andora-swing-board": {
+      "won": 6400,
+      "d": "2026-12-04"
     },
     "anychip-chipping-net": {
       "won": 18550,
@@ -1038,6 +1046,10 @@
       "won": 230000,
       "d": "2026-11-12"
     },
+    "ecobell-mirror-putter-trainer": {
+      "won": 7100,
+      "d": "2026-12-04"
+    },
     "elord-dynas8-hybrid": {
       "won": 450000,
       "d": "2026-11-13"
@@ -1285,6 +1297,10 @@
     "fzcspeed-sound-swing-stick": {
       "won": 30520,
       "d": "2026-11-22"
+    },
+    "fzcspeed-swing-plane-plate": {
+      "won": 19360,
+      "d": "2026-12-04"
     },
     "galaxy-watch8-classic-golf": {
       "won": 544000,
@@ -1618,6 +1634,14 @@
       "won": 42800,
       "d": "2026-11-13"
     },
+    "hoongolf-honeycomb-board": {
+      "won": 18800,
+      "d": "2026-12-04"
+    },
+    "icheck-stay-tee": {
+      "won": 15800,
+      "d": "2026-12-04"
+    },
     "idmakers-aiming-height-control-tee": {
       "won": 12600,
       "d": "2026-11-11"
@@ -1741,6 +1765,14 @@
     "lag-shot-driver-trainer": {
       "won": 240000,
       "d": "2026-11-08"
+    },
+    "launcher-basic-putting-mat-cup": {
+      "won": 20400,
+      "d": "2026-12-04"
+    },
+    "layerlab-hexball": {
+      "won": 10050,
+      "d": "2026-12-04"
     },
     "layerlab-xputt": {
       "won": 23800,
@@ -1893,6 +1925,10 @@
     "malbon-basic-performance-stand": {
       "won": 700000,
       "d": "2026-11-24"
+    },
+    "marketplan-pinwheel-trainer": {
+      "won": 11400,
+      "d": "2026-12-04"
     },
     "maruman-shuttle-women-fairway": {
       "won": 161200,
@@ -2125,6 +2161,10 @@
     "mizuno-t24-wedge": {
       "won": 207660,
       "d": "2026-11-08"
+    },
+    "mmc-putting-gate": {
+      "won": 6800,
+      "d": "2026-12-04"
     },
     "monkeygrip-powerpad-glove": {
       "won": 22000,
@@ -3151,8 +3191,8 @@
       "d": "2026-11-30"
     },
     "sklz-putting-cup-trainer": {
-      "won": 48700,
-      "d": "2026-11-09"
+      "won": 32050,
+      "d": "2026-12-04"
     },
     "sklz-quickster-chipping-net": {
       "won": 90440,
@@ -3165,6 +3205,10 @@
     "skulldog-short-7iron": {
       "won": 19000,
       "d": "2026-11-08"
+    },
+    "snbro-camo-putting-mat-rail": {
+      "won": 49000,
+      "d": "2026-12-04"
     },
     "solbaramjip-putting-mat-3m": {
       "won": 99990,
@@ -4025,6 +4069,10 @@
     "volvik-vivid": {
       "won": 38020,
       "d": "2026-11-23"
+    },
+    "wangyeosa-balance-board": {
+      "won": 34500,
+      "d": "2026-12-04"
     },
     "wellsense-black-eagle-metal": {
       "won": 275000,
