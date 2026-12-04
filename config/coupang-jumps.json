@@ -1,16 +1,10 @@
 {
   "_설명": "src/prices/coupang-refresh.mjs 가 관리한다. 상품 id → { price: 1.5배 넘게 튄 API 값(반영 보류), held: 그때 유지한 직전 값, first: 처음 본 날, last: 마지막으로 본 날 }. 다음 날 이후 같은 값이 다시 나오면 반영하고 지운다.",
   "footjoy-raingrip-glove": {
-    "price": 33160,
+    "price": 31620,
     "held": 17000,
-    "first": "2026-12-03",
-    "last": "2026-12-03"
-  },
-  "honma-d1": {
-    "price": 55000,
-    "held": 104000,
-    "first": "2026-12-03",
-    "last": "2026-12-03"
+    "first": "2026-12-05",
+    "last": "2026-12-05"
   },
   "saintnine-n-pro": {
     "price": 38000,
@@ -30,10 +24,10 @@
     "first": "2026-12-04",
     "last": "2026-12-04"
   },
-  "adidas-multifit-glove": {
-    "price": 29400,
-    "held": 15000,
-    "first": "2026-12-04",
-    "last": "2026-12-04"
+  "callaway-winter-glory-women-pair-glove": {
+    "price": 30000,
+    "held": 48400,
+    "first": "2026-12-05",
+    "last": "2026-12-05"
   }
 }

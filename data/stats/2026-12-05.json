@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-05",
+  "by": {
+    "act": {
+      "캠페인: chatgpt.com|/g/womens-driver-recommend": 1,
+      "캠페인: perplexity|/c/shoes": 1
+    },
+    "asn": {
+      "AS4766 Korea Telecom": 1,
+      "AS9318 SK Broadband Co Ltd": 2
+    },
+    "asncamp": {
+      "AS4766 Korea Telecom|chatgpt.com|모바일": 1,
+      "AS9318 SK Broadband Co Ltd|perplexity|모바일": 2
+    },
+    "bot": {
+      "OAI-SearchBot|/": 1,
+      "OAI-SearchBot|/c/bag": 1,
+      "OAI-SearchBot|/c/ball": 6,
+      "OAI-SearchBot|/c/driver": 2,
+      "OAI-SearchBot|/c/gps": 1,
+      "OAI-SearchBot|/c/iron": 2,
+      "OAI-SearchBot|/c/launch": 1,
+      "OAI-SearchBot|/c/practice": 1,
+      "OAI-SearchBot|/c/putter": 3,
+      "OAI-SearchBot|/c/rangefinder": 2,
+      "OAI-SearchBot|/c/shoes": 3,
+      "OAI-SearchBot|/c/wedge": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 1,
+      "OAI-SearchBot|/g/golf-bag-recommend": 1,
+      "OAI-SearchBot|/g/golf-ball-compare": 2,
+      "OAI-SearchBot|/g/golf-ball-compare-advanced": 1,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 1,
+      "OAI-SearchBot|/g/golf-shoes-recommend": 2,
+      "OAI-SearchBot|/g/golf-watch-recommend": 1,
+      "OAI-SearchBot|/g/iron-recommend": 1,
+      "OAI-SearchBot|/g/launch-monitor-recommend": 1,
+      "OAI-SearchBot|/g/practice-gear-recommend": 1,
+      "OAI-SearchBot|/g/practice-gear-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend": 3,
+      "OAI-SearchBot|/g/putter-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend-pro": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend": 3,
+      "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend": 1,
+      "OAI-SearchBot|/g/womens-shoes-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-utility-recommend": 1,
+      "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/p/honma-beres10-women-utility": 1,
+      "OAI-SearchBot|/p/majesty-sublime-women-utility": 1,
+      "OAI-SearchBot|/p/yamaha-udplus2-women-utility": 1,
+      "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
+      "OAI-SearchBot|/robots.txt": 2,
+      "PerplexityBot|/c/shoes": 1,
+      "PerplexityBot|/robots.txt": 1,
+      "bingbot|/g/putter-recommend": 1,
+      "bingbot|/p/adidas-multifit-glove": 1,
+      "bingbot|/p/bridgestone-v300x-women-iron": 1,
+      "bingbot|/p/honma-bezeal3-women-hybrid": 1,
+      "bingbot|/p/honma-gc13001-glove": 1,
+      "bingbot|/p/odyssey-aione-tripletrack-putter": 1,
+      "bingbot|/p/ping-g440hl-women-driver": 1,
+      "bingbot|/p/todin-impact-powerbag-plus": 1,
+      "bingbot|/qa/driver-best-time-to-buy": 1,
+      "bingbot|/robots.txt": 1,
+      "bingbot|/sitemap.xml": 1
+    },
+    "cty": {
+      "KR": 3
+    },
+    "depth": {
+      "/c/shoes|첫 화면": 2,
+      "/g/womens-driver-recommend|첫 화면": 2
+    },
+    "dev": {
+      "모바일": 3
+    },
+    "hour": {
+      "00": 2,
+      "01": 1
+    },
+    "landdev": {
+      "/c|모바일|외부": 2,
+      "/g|모바일|외부": 1
+    },
+    "navnoref": {
+      "(같은 쪽)|/g/womens-driver-recommend": 1
+    },
+    "out": {
+      "/g/womens-driver-recommend|callaway-elyte-maxfast-women-driver": 1,
+      "/g/womens-driver-recommend|callaway-roguest-women-driver": 1
+    },
+    "outact": {
+      "조작 후|캠페인: chatgpt.com": 2
+    },
+    "outcamp": {
+      "chatgpt.com|callaway-elyte-maxfast-women-driver": 1,
+      "chatgpt.com|callaway-roguest-women-driver": 1
+    },
+    "outdev": {
+      "/g|모바일|결론 표": 2
+    },
+    "outdevx": {
+      "/g|모바일|외부": 2
+    },
+    "outref": {
+      "캠페인: chatgpt.com": 2
+    },
+    "pos": {
+      "결론 표": 2
+    },
+    "pv": {
+      "/c/shoes": 2,
+      "/g/womens-driver-recommend": 2
+    },
+    "ref": {
+      "캠페인: chatgpt.com": 1,
+      "캠페인: perplexity": 2
+    },
+    "refland": {
+      "캠페인: chatgpt.com|/g/womens-driver-recommend": 1,
+      "캠페인: perplexity|/c/shoes": 2
+    },
+    "refurl": {
+      "chatgpt.com": 1,
+      "perplexity": 2
+    },
+    "seen": {
+      "/c/shoes": 2,
+      "/g/womens-driver-recommend": 2
+    },
+    "seendev": {
+      "/c|모바일": 2,
+      "/g|모바일": 2
+    },
+    "seenpos": {
+      "결론 표": 4
+    },
+    "seenref": {
+      "캠페인: chatgpt.com": 2,
+      "캠페인: perplexity": 2
+    },
+    "stay": {
+      "/c/shoes|10초 미만": 1,
+      "/c/shoes|30초~1분": 1,
+      "/g/womens-driver-recommend|10~30초": 1,
+      "/g/womens-driver-recommend|10초 미만": 1
+    },
+    "visit": {
+      "/c/shoes": 2,
+      "/g/womens-driver-recommend": 1
+    },
+    "xpv": {
+      "/c/shoes": 2,
+      "/g/womens-driver-recommend": 2
+    }
+  },
+  "journey": [
+    {
+      "hour": "01",
+      "pid": "callaway-elyte-maxfast-women-driver",
+      "page": "/g/womens-driver-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-driver-recommend",
+      "trail": "/g/womens-driver-recommend",
+      "steps": 1,
+      "secs": 16,
+      "dev": "모바일",
+      "pos": "결론 표"
+    },
+    {
+      "hour": "03",
+      "pid": "callaway-roguest-women-driver",
+      "page": "/g/womens-driver-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-driver-recommend",
+      "trail": "/g/womens-driver-recommend",
+      "steps": 1,
+      "secs": 5192,
+      "dev": "모바일",
+      "pos": "결론 표"
+    }
+  ]
+}
