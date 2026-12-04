@@ -170,6 +170,10 @@
       "won": 279000,
       "d": "2026-11-08"
     },
+    "bridgestone-blady-women-driver": {
+      "won": 500000,
+      "d": "2026-12-04"
+    },
     "bridgestone-blady-women-fairway": {
       "won": 290000,
       "d": "2026-11-08"
@@ -309,6 +313,10 @@
     "callaway-aismoke-maxd-fairway": {
       "won": 264700,
       "d": "2026-11-28"
+    },
+    "callaway-aismoke-maxfast-women-driver": {
+      "won": 614000,
+      "d": "2026-12-04"
     },
     "callaway-aismokemaxfast-women-fairway": {
       "won": 344000,
@@ -4354,6 +4362,10 @@
       "won": 387600,
       "d": "2026-11-23"
     },
+    "yamaha-udplus2-women-driver": {
+      "won": 435000,
+      "d": "2026-12-04"
+    },
     "yamaha-udplus2-women-fairway": {
       "won": 330000,
       "d": "2026-11-19"
@@ -4369,6 +4381,10 @@
     "yonex-ezonegt3-fairway": {
       "won": 269000,
       "d": "2026-11-30"
+    },
+    "yonex-ezonegt3-women-driver": {
+      "won": 684450,
+      "d": "2026-12-04"
     },
     "yonex-ezonegt3-women-fairway": {
       "won": 279000,
