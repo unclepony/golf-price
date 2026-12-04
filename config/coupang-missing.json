@@ -168,18 +168,6 @@
     "last": "2026-12-04",
     "why": "상품 번호는 검색 결과에 있음 · 가격 35,000원(기존 16,800원의 0.5~2배 밖)"
   },
-  "xxio13-hybrid": {
-    "since": "2026-11-24",
-    "days": 7,
-    "last": "2026-12-04",
-    "why": "검색 결과 5건에 상품 번호 없음"
-  },
-  "xxio13x-hybrid": {
-    "since": "2026-11-24",
-    "days": 7,
-    "last": "2026-12-04",
-    "why": "검색 결과 7건에 상품 번호 없음"
-  },
   "ping-g440-lst-fairway": {
     "since": "2026-11-25",
     "days": 6,
@@ -198,23 +186,11 @@
     "last": "2026-12-04",
     "why": "검색 결과 6건에 상품 번호 없음"
   },
-  "yamaha-inpres-udplus2-hybrid": {
-    "since": "2026-11-25",
-    "days": 6,
-    "last": "2026-12-04",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
   "callaway-paradym-aismoke-max-driver": {
     "since": "2026-11-25",
     "days": 7,
     "last": "2026-12-03",
     "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "cobra-kingtec-utility": {
-    "since": "2026-11-26",
-    "days": 6,
-    "last": "2026-12-03",
-    "why": "검색 결과 8건에 상품 번호 없음"
   },
   "volvik-bellows-candy": {
     "since": "2026-11-26",
@@ -223,12 +199,6 @@
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "ecco-biom-g5-boa-shoes": {
-    "since": "2026-11-27",
-    "days": 5,
-    "last": "2026-12-03",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "majesty-prestigio13-women-utility": {
     "since": "2026-11-27",
     "days": 5,
     "last": "2026-12-03",
@@ -274,12 +244,6 @@
     "since": "2026-11-28",
     "days": 5,
     "last": "2026-12-04",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "callaway-elytex-hybrid": {
-    "since": "2026-11-28",
-    "days": 5,
-    "last": "2026-12-03",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "honma-beres10-women-driver": {
