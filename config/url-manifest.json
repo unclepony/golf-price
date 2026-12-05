@@ -2734,7 +2734,6 @@
     "/vs/callaway-epic-superhybrid-vs-mizuno-stz230-hybrid",
     "/vs/callaway-gbb-women-fairway-vs-callaway-quantummax-women-fairway",
     "/vs/callaway-gbb-women-fairway-vs-ping-gle4-women-fairway",
-    "/vs/callaway-gbb-women-fairway-vs-xxio14-women-fairway",
     "/vs/callaway-paradym-driver-vs-ping-g440-driver",
     "/vs/callaway-quantum-td-driver-vs-callaway-quantum-tdmax-driver",
     "/vs/callaway-quantum-td-driver-vs-cobra-darkspeed-ls-driver",
@@ -2827,6 +2826,7 @@
     "/vs/srixon-zxi-fairway-vs-taylormade-qi4dmax-fairway",
     "/vs/srixon-zxi-rkt-driver-vs-honma-tw757s-driver",
     "/vs/srixon-zxi-rkt-ls-driver-vs-srixon-zxi-driver",
+    "/vs/srixon-zxi7-iron-vs-srixon-zxi5-iron",
     "/vs/srixon-zxmk2-fairway-vs-ping-g430lst-fairway",
     "/vs/srixon-zxmk2-fairway-vs-srixon-zxi-fairway",
     "/vs/sunmountain-h2no-stand-vs-ping-sporty-lt-bag",
@@ -2859,6 +2859,7 @@
     "/vs/titleist-pro-v1-vs-srixon-z-star",
     "/vs/titleist-pro-v1-vs-taylormade-tp5-ball",
     "/vs/titleist-t100-iron-vs-bridgestone-242cb-iron",
+    "/vs/titleist-t100-iron-vs-srixon-zxi7-iron",
     "/vs/titleist-t100-iron-vs-titleist-t250-iron",
     "/vs/titleist-t250-iron-vs-mizuno-jpx925-hmpro-iron",
     "/vs/titleist-vokey-sm8-vs-fourteen-frz-wedge",
@@ -2872,7 +2873,6 @@
     "/vs/xxio13-iron-vs-mizuno-jpx925-hmpro-iron",
     "/vs/xxio13-women-fairway-vs-majesty-royal-women-fairway",
     "/vs/xxio13x-hybrid-vs-xxio14-hybrid",
-    "/vs/xxio14-women-fairway-vs-mizuno-jpxq2-women-fairway",
     "/vs/xxio14-women-hybrid-vs-xxio13-women-hybrid"
   ]
 }

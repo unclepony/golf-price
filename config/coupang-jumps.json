@@ -6,28 +6,28 @@
     "first": "2026-12-05",
     "last": "2026-12-05"
   },
-  "saintnine-n-pro": {
-    "price": 38000,
-    "held": 72000,
-    "first": "2026-12-04",
-    "last": "2026-12-04"
-  },
-  "saintnine-n-pro-x": {
-    "price": 67000,
-    "held": 38400,
-    "first": "2026-12-04",
-    "last": "2026-12-04"
-  },
-  "volvik-skull-lycra-glove": {
-    "price": 15700,
-    "held": 29800,
-    "first": "2026-12-04",
-    "last": "2026-12-04"
-  },
   "callaway-winter-glory-women-pair-glove": {
     "price": 30000,
     "held": 48400,
     "first": "2026-12-05",
     "last": "2026-12-05"
+  },
+  "taylormade-tp-flex-glove": {
+    "price": 43700,
+    "held": 21850,
+    "first": "2026-12-06",
+    "last": "2026-12-06"
+  },
+  "under72-impact-sticker": {
+    "price": 8010,
+    "held": 14700,
+    "first": "2026-12-06",
+    "last": "2026-12-06"
+  },
+  "zikandi-ball-picker": {
+    "price": 6800,
+    "held": 11900,
+    "first": "2026-12-06",
+    "last": "2026-12-06"
   }
 }
