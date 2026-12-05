@@ -201,6 +201,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const D = ['첫 화면', '25%', '50%', '75%', '끝까지'], S = ['10초 미만', '10~30초', '30초~1분', '1~3분', '3분 이상'];
     if (D.includes(b.d)) rows.push(['depth', `${path}|${b.d}`]);
     if (S.includes(b.s)) rows.push(['stay', `${path}|${b.s}`]);
+    // 쪽 종류|기기|머문 시간|쿠팡 이동 여부(2026-12-06 담당) — '10초 미만'이 빨리 사러 간 손님인지 바로 나간 손님인지 가른다
+    if (S.includes(b.s)) rows.push(['stayout', `${pageKind(path)}|${device(ua)}|${b.s}|${b.o ? '이동함' : '이동 없음'}`]);
     if (!rows.length) return done;
   } else if (b.t === 'act') {
     // 페이지뷰에서 사람이 처음 조작했을 때 한 번(2026-10-23) — 키: 유입 경로|페이지. 같은 키의 pv 와 견주면 '조작 없이 열기만 한' 비율이 나온다

@@ -102,6 +102,8 @@
     : a.closest('.ebuy') ? '상세 끝 구매 상자' // 2026-10-22: 상품 상세 끝 구매 상자를 위쪽 가격 상자('상품 페이지')와 나눠 센다
     : location.pathname.startsWith('/p/') ? '상품 페이지'
     : '기타';
+  // 2026-12-06 담당: 이 페이지뷰에서 쿠팡으로 넘어갔나 — 떠날 때 머문 시간(eng)에 붙여 '10초 미만'을 '빨리 사러 감'과 '바로 나감'으로 나눈다(#61 판정에서 둘이 섞여 해석 불가)
+  let wentOut = false;
   const onOut = (e) => {
     const a = e.target.closest?.('a[href]');
     if (a?.dataset.out) { // 쿠팡 외 제휴 링크(아고다 등): 쿠팡 클릭률에 섞지 않고 따로 센다
@@ -110,6 +112,7 @@
     }
     if (!a || !(/(^|\.)coupang\.com$/.test(a.hostname) || a.pathname.startsWith('/go/'))) return;
     if (e.type === 'auxclick' && e.button !== 1) return;
+    wentOut = true;
     beacon({ t: 'out', h: a.getAttribute('href'), w: where(a), a: acted ? 1 : 0, ...jour() });
   };
   document.addEventListener('click', onOut, true);
@@ -137,7 +140,7 @@
     if (sentEng) return;
     sentEng = true;
     const sec = (Date.now() - t0) / 1000;
-    beacon({ t: 'eng', d: depth >= 0.95 ? '끝까지' : depth >= 0.75 ? '75%' : depth >= 0.5 ? '50%' : depth >= 0.25 ? '25%' : '첫 화면', s: sec < 10 ? '10초 미만' : sec < 30 ? '10~30초' : sec < 60 ? '30초~1분' : sec < 180 ? '1~3분' : '3분 이상' });
+    beacon({ t: 'eng', d: depth >= 0.95 ? '끝까지' : depth >= 0.75 ? '75%' : depth >= 0.5 ? '50%' : depth >= 0.25 ? '25%' : '첫 화면', s: sec < 10 ? '10초 미만' : sec < 30 ? '10~30초' : sec < 60 ? '30초~1분' : sec < 180 ? '1~3분' : '3분 이상', o: wentOut ? 1 : 0 });
   };
   addEventListener('pagehide', sendEng);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sendEng(); });
