@@ -21,7 +21,7 @@
     "womens-iron"
   ],
   "last": {
-    "driver": "2026-12-03",
+    "driver": "2026-12-06",
     "wedge": "2026-12-05",
     "womens-driver": "2026-12-04",
     "ball": "2026-12-05",
@@ -68,6 +68,7 @@
     "ping-mundy-putter": 3,
     "ping-shea-putter": 3,
     "ping-scottsdale-anser4-putter": 3,
-    "voicecaddie-sl3": 3
+    "voicecaddie-sl3": 3,
+    "titleist-gts2-driver": 3
   }
 }
