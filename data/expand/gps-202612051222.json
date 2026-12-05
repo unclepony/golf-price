@@ -1,0 +1,43 @@
+[
+ {
+  "category": "gps",
+  "id": "garmin-approach-s70-42mm",
+  "name": "가민 어프로치 S70 42mm 골프 시계",
+  "query": "가민 어프로치 S70 42mm",
+  "must": ["s70", "42"],
+  "mustAny": ["가민", "garmin"],
+  "exclude": ["47mm", "47 mm", "중고", "스트랩", "밴드", "필름", "케이스", "충전", "직구", "병행", "해외", "호환", "리퍼"],
+  "min": 500000,
+  "max": 1300000,
+  "summary": "가민 프리미엄 골프 시계 어프로치 S70의 작은 크기(42mm)입니다. 47mm와 같은 골프 기능을 1.2인치 AMOLED 화면에 담아 손목이 가는 분도 차기 편합니다.",
+  "points": [
+   "42mm · 1.2인치 AMOLED 화면(47mm는 1.4인치, 가민 보도자료)",
+   "스마트워치 모드 최대 10일, 모든 위성 모드 최대 15시간(가민 설명서, 47mm는 16일)",
+   "2023년 국내 출시, 2024년 국내 코스 그린 등고선을 더해 재출시(가민코리아)"
+  ],
+  "guidePick": {
+   "role": "프리미엄 작은 크기",
+   "forWhom": "S70 기능을 원하지만 47mm가 크게 느껴지는 분·여성 골퍼",
+   "short": "손목 가는 분의 S70",
+   "plus": "작고 가벼운 AMOLED",
+   "minus": "배터리 47mm보다 짧음",
+   "pros": [
+    "47mm와 같은 S70 골프 기능을 작은 몸체로",
+    "선명한 AMOLED 화면"
+   ],
+   "cons": [
+    "배터리가 47mm(최대 16일)보다 짧은 최대 10일",
+    "화면이 1.2인치로 47mm보다 작음"
+   ],
+   "scores": [5, 4, 5, 2],
+   "specs": ["TBD", "가민", "TBD"],
+   "verdict": "S70이 크게 느껴지면 같은 기능의 42mm",
+   "skill": "프로"
+  },
+  "sources": [
+   "https://www.garmin.com/ko-KR/newsroom/press-release/news-2023-jun-approach-s70/",
+   "https://www.garmin.com/ko-KR/newsroom/press-release/news-2024-mar-approach-s70/",
+   "https://www8.garmin.com/manuals/webhelp/GUID-0F89E6A5-EC1C-4382-964E-27DC4B5FC932/EN-US/GUID-EF6FE444-6C42-47D9-BF25-903C57A0AFCD.html"
+  ]
+ }
+]
