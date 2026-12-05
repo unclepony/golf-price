@@ -1,0 +1,79 @@
+[
+ {
+  "id": "srixon-zx5ls-mk2-driver",
+  "category": "driver",
+  "name": "스릭슨 ZX5 LS Mk II 드라이버",
+  "query": "스릭슨 ZX5 LS MK2 드라이버",
+  "must": ["zx5", "ls", "드라이버"],
+  "mustAny": ["mk2", "mkii", "mk ii", "마크2", "mk"],
+  "exclude": ["여성", "레이디", "헤드만", "샤프트만", "헤드커버", "중고", "병행", "직수입", "직구", "해외", "무게추", "호환", "페어웨이", "우드", "유틸", "아이언", "풀세트", "시타", "보호필름", "슬리브", "렌치", "zx7", "zxi"],
+  "summary": "스릭슨 ZX Mk II(2023) 드라이버 3종 가운데 저스핀 모델로, 앞쪽에 둔 조절식 8g 무게추로 스핀을 줄여 최대 비거리를 노리는 골퍼를 위해 만든 것으로 소개됩니다. 국내에서는 던롭스포츠코리아가 2023년 1월 ZX Mk II 시리즈로 내놓았습니다.",
+  "points": ["ZX Mk II(2023) 저스핀 모델", "앞쪽 조절식 8g 무게추", "던롭스포츠코리아 정식 수입"],
+  "guidePick": {
+   "role": "스릭슨 저스핀 직전 세대",
+   "forWhom": "스핀이 많아 비거리를 손해 보는 중상급 골퍼",
+   "short": "ZX5 LS Mk II",
+   "plus": "낮은 스핀",
+   "minus": "직전 세대",
+   "pros": ["앞쪽 무게추로 스핀을 낮춤", "호젤로 로프트·라이 조절"],
+   "cons": ["직전 세대(2023년) 모델", "초보에겐 관용성이 부족할 수 있음"],
+   "scores": [3, 4, 2, 4],
+   "specs": ["ZX5·ZX5 LS·ZX7", "2023년", "TBD"],
+   "verdict": "ZX5 Mk II 보다 스핀을 줄인 버전으로, 값이 내려간 저스핀 스릭슨을 찾는 중상급 골퍼용",
+   "skill": "고급",
+   "dist": 8
+  },
+  "sources": ["https://www.asiae.co.kr/en/article/2023011009271214694", "https://us.dunlopsports.com/srixon/clubs/drivers/zx5-ls-mk-ii-drivers"]
+ },
+ {
+  "id": "callaway-quantum-mini-driver",
+  "category": "driver",
+  "name": "캘러웨이 퀀텀 미니 드라이버 (2026)",
+  "query": "캘러웨이 퀀텀 미니 드라이버 2026",
+  "must": ["퀀텀", "미니", "드라이버"],
+  "exclude": ["여성", "레이디", "헤드만", "샤프트만", "헤드커버", "중고", "병행", "직수입", "직구", "해외", "무게추", "호환", "유틸", "아이언", "풀세트", "시타", "보호필름", "슬리브", "렌치", "버피", "스피너"],
+  "summary": "캘러웨이골프코리아가 2026년 4월 '퀀텀 미니 시리즈'로 내놓은 미니 드라이버로, 드라이버의 비거리와 페어웨이 우드의 안정성을 합친 모델로 소개됩니다. 작은 헤드와 짧은 샤프트, 페어웨이 우드식 스텝 솔을 썼습니다.",
+  "points": ["2026 퀀텀 미니 시리즈", "작은 헤드·짧은 샤프트", "티샷·페어웨이 겸용"],
+  "guidePick": {
+   "role": "미니 드라이버",
+   "forWhom": "드라이버 티샷이 자주 휘어 안정감을 원하는 골퍼",
+   "short": "퀀텀 미니",
+   "plus": "티샷 안정감",
+   "minus": "비거리는 일반 드라이버보다 짧음",
+   "pros": ["짧은 샤프트로 정확도에 유리", "페어웨이에서도 칠 수 있는 스텝 솔"],
+   "cons": ["460cc 드라이버보다 비거리 손해", "일반 드라이버를 대신할지 따로 쓸지 정해야 함"],
+   "scores": [3, 4, 3, 3],
+   "specs": ["미니 드라이버", "2026년", "TBD"],
+   "verdict": "큰 드라이버가 부담스러워 티샷을 똑바로 보내고 싶은 골퍼를 위한 캘러웨이 미니 드라이버",
+   "skill": "중급",
+   "dist": 5
+  },
+  "sources": ["https://www.heraldk.com/article/2026041515562449445", "https://www.callawaygolf.com/press/callaway-golf-announces-quantum-mini-driver-and-ti-fairway-woods"]
+ },
+ {
+  "id": "callaway-paradym-aismoke-tdmax-driver",
+  "category": "driver",
+  "name": "캘러웨이 패러다임 Ai 스모크 트리플 다이아몬드 MAX 드라이버",
+  "query": "캘러웨이 패러다임 Ai 스모크 트리플 다이아몬드 맥스 드라이버",
+  "must": ["패러다임", "스모크", "드라이버"],
+  "mustAny": ["td max", "tdmax", "트리플다이아몬드max", "트리플다이아몬드맥스", "트리플 다이아몬드 max"],
+  "exclude": ["여성", "레이디", "헤드만", "샤프트만", "헤드커버", "중고", "병행", "직수입", "직구", "해외", "무게추", "호환", "페어웨이", "우드", "유틸", "아이언", "풀세트", "시타", "보호필름", "슬리브", "렌치", "엘리트", "퀀텀", "fast", "패스트"],
+  "summary": "캘러웨이 패러다임 Ai 스모크(2024) 드라이버 가운데 다섯 번째로 나온 모델로, 트리플 다이아몬드의 낮은 스핀에 460cc 헤드의 관용성을 더한 것으로 소개됩니다.",
+  "points": ["패러다임 Ai 스모크(2024)", "460cc 트리플 다이아몬드", "저스핀+관용성"],
+  "guidePick": {
+   "role": "관용형 저스핀",
+   "forWhom": "낮은 스핀을 원하지만 관용성도 챙기고 싶은 상급 골퍼",
+   "short": "Ai 스모크 TD MAX",
+   "plus": "저스핀+관용성",
+   "minus": "직전 세대",
+   "pros": ["트리플 다이아몬드보다 큰 460cc 헤드", "낮은 스핀"],
+   "cons": ["직전 세대(2024년) 모델", "초보에겐 탄도가 낮을 수 있음"],
+   "scores": [3, 4, 2, 3],
+   "specs": ["MAX·MAX D·MAX FAST·TD·TD MAX", "2024년", "TBD"],
+   "verdict": "Ai 스모크 트리플 다이아몬드보다 관용성을 높인 저스핀 드라이버",
+   "skill": "고급",
+   "dist": 8
+  },
+  "sources": ["https://golf.com/gear/callaway-paradym-ai-smoke-triple-diamond-max-driver/", "https://www.geconomy.co.kr/news/article.html?no=282540"]
+ }
+]
