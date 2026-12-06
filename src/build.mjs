@@ -2095,6 +2095,18 @@ const finderData = {
 const finderCats = cats.filter((c) => pageGuides.some((g) => guideCat(g)?.id === c.id));
 const FEATURED = ['driver-recommend-2026', 'womens-driver-recommend', 'iron-recommend', 'womens-iron-recommend', 'putter-recommend', 'wedge-recommend'];
 const featured = FEATURED.map((slug) => pageGuides.find((g) => g.slug === slug)).filter(Boolean);
+// 홈 '분야별 초보 1위' 한 줄(2026-12-07 아침 관제탑, 실험): ChatGPT-User 가 11/30~12/06 초이스골프에서 가장 많이 읽은 쪽이 홈(/)인데
+// 홈 위쪽은 인기 상품 슬라이드뿐이라 '초보에게 맞는 모델' 답이 없었다. 각 비교 가이드 결론 표와 같은 계산(stageTop 초심자 1위)으로
+// 분야 이름은 그 가이드(/g, 휴대폰 결론 표에서 이동이 가장 많이 나는 쪽)로, 모델 이름은 상품 쪽으로 잇는다. 되돌리기: 이 블록과 hhero 의 ${HOME_BEGIN} 삭제.
+const HOME_BEGIN_SLUGS = [['driver-recommend-2026', '남성 드라이버'], ['womens-driver-recommend', '여성 드라이버'], ['iron-recommend', '남성 아이언'], ['womens-iron-recommend', '여성 아이언'], ['putter-recommend', '퍼터'], ['golf-ball-compare', '골프공'], ['rangefinder-recommend', '거리측정기'], ['golf-shoes-recommend', '남성 골프화'], ['womens-shoes-recommend', '여성 골프화']];
+const HOME_BEGIN = (() => {
+  const items = HOME_BEGIN_SLUGS.map(([slug, label]) => {
+    const g = pageGuides.find((x) => x.slug === slug);
+    const pk = g && stageTop(g, '초심자');
+    return pk && stageRank(g, pk.id)?.r && byId[pk.id] && !GONE[pk.id] ? `<a href="/g/${slug}">${esc(label)}</a> <a href="/p/${pk.id}"><b>${esc(byId[pk.id].p.name)}</b></a>` : '';
+  }).filter(Boolean);
+  return items.length >= 5 ? `<p class="answer-lead"><b>분야별 초보 1위:</b> ${items.join(' · ')} (각 비교 가이드 결론 표 기준, 주관적 편집 점수)</p>` : '';
+})();
 // 최근 가격 하락: API 기록이 7일 이상 쌓인 상품 중 7일 전보다 3% 이상 내린 것
 const drops = tracked
   .filter((e) => e.a.change7 != null && e.a.change7 < 0 && Math.abs(e.a.change7) / (e.a.cur - e.a.change7) >= 0.03 && sellable(e.p.id))
@@ -2163,6 +2175,7 @@ ${homeBest(rctx(), HOME_RANKED, BEST_URL)}
 <section class="hhero">
 <h1>골프용품을 <em>실력·성별·가격대</em>별로 비교해, 나에게 맞는 모델과 쿠팡 판매가를 한 번에 보여 드립니다.</h1>
 <p>${pageGuides.length}개 비교 가이드 · ${entries.filter((e) => sellable(e.p.id)).length}개 상품 · 점수는 주관적 참고 점수이며 순위는 같은 실력 단계 안에서만 매깁니다.</p>
+${HOME_BEGIN}
 <nav class="hcats" aria-label="카테고리 바로가기">${homeCats}</nav>
 </section>
 
