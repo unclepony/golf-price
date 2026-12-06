@@ -1,17 +1,5 @@
 {
   "_설명": "src/prices/coupang-refresh.mjs 가 관리한다. 상품 id → { price: 1.5배 넘게 튄 API 값(반영 보류), held: 그때 유지한 직전 값, first: 처음 본 날, last: 마지막으로 본 날 }. 다음 날 이후 같은 값이 다시 나오면 반영하고 지운다.",
-  "footjoy-raingrip-glove": {
-    "price": 31620,
-    "held": 17000,
-    "first": "2026-12-05",
-    "last": "2026-12-05"
-  },
-  "callaway-winter-glory-women-pair-glove": {
-    "price": 30000,
-    "held": 48400,
-    "first": "2026-12-05",
-    "last": "2026-12-05"
-  },
   "taylormade-tp-flex-glove": {
     "price": 43700,
     "held": 21850,
@@ -29,5 +17,17 @@
     "held": 11900,
     "first": "2026-12-06",
     "last": "2026-12-06"
+  },
+  "footjoy-tropicool-glove": {
+    "price": 15650,
+    "held": 29550,
+    "first": "2026-12-07",
+    "last": "2026-12-07"
+  },
+  "honma-d1": {
+    "price": 32000,
+    "held": 55000,
+    "first": "2026-12-07",
+    "last": "2026-12-07"
   }
 }
