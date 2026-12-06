@@ -183,15 +183,15 @@
       "d": "2026-12-06"
     },
     "/p/garmin-approach-r10": {
-      "h": "cdcc8ca0f0cfeb31",
-      "d": "2026-12-04"
+      "h": "6482ee3f8f772050",
+      "d": "2026-12-06"
     },
     "/p/voicecaddie-sc4-pro": {
-      "h": "15c63c0071f3a24b",
-      "d": "2026-12-04"
+      "h": "b299082690ae1353",
+      "d": "2026-12-06"
     },
     "/p/blacktee-shot5": {
-      "h": "d9341ae8801cc070",
+      "h": "c1792369103fd57b",
       "d": "2026-12-06"
     },
     "/p/rapsodo-mlm2pro": {
@@ -1455,8 +1455,8 @@
       "d": "2026-12-06"
     },
     "/p/voicecaddie-sc300i": {
-      "h": "790f6ccae7b4ba16",
-      "d": "2026-12-04"
+      "h": "69920e4f847bc1ed",
+      "d": "2026-12-06"
     },
     "/p/footjoy-quantum-shoes": {
       "h": "6bd87795c3bd6dd0",
@@ -4519,7 +4519,7 @@
       "d": "2026-12-02"
     },
     "/c/launch": {
-      "h": "6e58a17a12a92309",
+      "h": "90592d7cef57a3e2",
       "d": "2026-12-06"
     },
     "/c/shoes": {
@@ -4591,7 +4591,7 @@
       "d": "2026-12-06"
     },
     "/g/launch-monitor-recommend": {
-      "h": "0eed75f356148b46",
+      "h": "8c50d68c0197bc1c",
       "d": "2026-12-06"
     },
     "/g/golf-bag-recommend": {
@@ -4819,7 +4819,7 @@
       "d": "2026-11-14"
     },
     "/g/launch-monitor-recommend-beginner": {
-      "h": "6b6a113bb7e46e52",
+      "h": "ac9949ffe79496c9",
       "d": "2026-12-06"
     },
     "/g/golf-glove-recommend-beginner": {
@@ -4863,7 +4863,7 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "a65b23f544525f86",
+      "h": "c638ca346c0ee68e",
       "d": "2026-12-06"
     },
     "/about": {
@@ -5242,6 +5242,10 @@
       "h": "04fec04c765ba4bb",
       "d": "2026-11-20"
     },
+    "/vs/garmin-approach-r10-vs-voicecaddie-sc4-pro": {
+      "h": "cf421cbc14809de2",
+      "d": "2026-12-06"
+    },
     "/vs/garmin-approach-s50-vs-golfbuddy-aim-w12": {
       "h": "83648fc4caf16016",
       "d": "2026-11-14"
@@ -5447,8 +5451,8 @@
       "d": "2026-11-28"
     },
     "/vs/rapsodo-mlm2pro-vs-garmin-approach-r10": {
-      "h": "a98f192cb8602b11",
-      "d": "2026-11-26"
+      "h": "7ec0fe3b51da88ba",
+      "d": "2026-12-06"
     },
     "/vs/srixon-z-star-vs-callaway-chrome-soft": {
       "h": "9fc06449fc5d1d51",
@@ -5626,6 +5630,10 @@
       "h": "d3a3c3eaec21b6e8",
       "d": "2026-11-17"
     },
+    "/vs/voicecaddie-sc4-pro-vs-blacktee-shot5": {
+      "h": "b77310877ae57e95",
+      "d": "2026-12-06"
+    },
     "/vs/voicecaddie-sl3-vs-bushnell-tour-v6-shift": {
       "h": "fe8bcc3db1b89ea7",
       "d": "2026-12-04"
@@ -5691,5 +5699,61 @@
       "d": "2026-10-19"
     }
   },
-  "pending": []
+  "pending": [
+    {
+      "url": "/p/garmin-approach-r10",
+      "kind": "updated",
+      "d": "2026-12-06"
+    },
+    {
+      "url": "/p/voicecaddie-sc4-pro",
+      "kind": "updated",
+      "d": "2026-12-06"
+    },
+    {
+      "url": "/p/blacktee-shot5",
+      "kind": "updated",
+      "d": "2026-12-06"
+    },
+    {
+      "url": "/p/voicecaddie-sc300i",
+      "kind": "updated",
+      "d": "2026-12-06"
+    },
+    {
+      "url": "/c/launch",
+      "kind": "updated",
+      "d": "2026-12-06"
+    },
+    {
+      "url": "/g/launch-monitor-recommend",
+      "kind": "updated",
+      "d": "2026-12-06"
+    },
+    {
+      "url": "/g/launch-monitor-recommend-beginner",
+      "kind": "updated",
+      "d": "2026-12-06"
+    },
+    {
+      "url": "/",
+      "kind": "updated",
+      "d": "2026-12-06"
+    },
+    {
+      "url": "/vs/garmin-approach-r10-vs-voicecaddie-sc4-pro",
+      "kind": "new",
+      "d": "2026-12-06"
+    },
+    {
+      "url": "/vs/rapsodo-mlm2pro-vs-garmin-approach-r10",
+      "kind": "updated",
+      "d": "2026-12-06"
+    },
+    {
+      "url": "/vs/voicecaddie-sc4-pro-vs-blacktee-shot5",
+      "kind": "new",
+      "d": "2026-12-06"
+    }
+  ]
 }
