@@ -40,8 +40,12 @@ await new Promise((r) => ws.addEventListener('open', r, { once: true }));
 let seq = 0;
 const waits = new Map();
 const events = [];
+const reqUrl = new Map(); // requestId → 주소(받지 못한 요청의 주소를 찾으려고)
+const noNet = new Set();
+const noNetSrc = new Set();
 ws.addEventListener('message', (e) => {
   const m = JSON.parse(e.data);
+  if (m.method === 'Network.requestWillBeSent') reqUrl.set(m.params.requestId, m.params.request.url);
   if (m.id && waits.has(m.id)) { waits.get(m.id)(m); waits.delete(m.id); } else if (m.method) events.push(m);
 });
 const cdp = (method, params = {}) => new Promise((res, rej) => { const id = ++seq; waits.set(id, (m) => (m.error ? rej(new Error(m.error.message)) : res(m.result))); ws.send(JSON.stringify({ id, method, params })); });
@@ -94,7 +98,13 @@ for (const path of targets) {
     const r = result.value ?? {};
     const tag = `${path} [${mobile ? '휴대폰' : 'PC'}]`;
     if (r.overflow > 1) issues.push(`가로 스크롤 ${r.overflow}px: ${tag} — ${r.wide.join(', ') || '원인 요소 찾지 못함'}`);
-    for (const b of r.broken ?? []) issues.push(`깨진 이미지: ${tag} — ${b}`);
+    // 바깥 이미지 서버에 아예 닿지 못한 것(프록시 차단·이름 못 찾음 — 응답 코드 없음)은 이 실행 환경 문제라 '깨진 이미지'와 따로 센다(2026-12-07 담당: 클라우드에서 쿠팡 이미지 서버 차단으로 754건이 잡혀 진짜 문제를 가림).
+    // 바깥 서버가 404 등으로 답한 것과 사이트 안 이미지는 그대로 '깨진 이미지'.
+    const unreached = new Set(events.filter((e) => e.method === 'Network.loadingFailed' && !e.params.canceled).map((e) => reqUrl.get(e.params.requestId)).filter((u) => u && !u.startsWith(`http://127.0.0.1:${PORT}`)));
+    for (const b of r.broken ?? []) {
+      if (/^https?:/.test(b) && [...unreached].some((u) => u.startsWith(b))) { noNet.add(new URL(b).hostname.split('.').slice(-2).join('.')); noNetSrc.add(b); continue; }
+      issues.push(`깨진 이미지: ${tag} — ${b}`);
+    }
     for (const c of r.clipped ?? []) issues.push(`글자 넘침/좁은 칸: ${tag} — ${c}`);
     if (r.empty) issues.push(`본문이 거의 비어 있음: ${tag}`);
     const errs = events.filter((e) => e.method === 'Runtime.exceptionThrown').map((e) => e.params.exceptionDetails?.exception?.description?.split('\n')[0] ?? 'JS 오류');
@@ -107,6 +117,6 @@ ws.close();
 chrome.kill();
 server.kill();
 const uniq = [...new Set(issues)];
-const md = [`## 화면 점검 ${new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10)}`, '', `페이지 ${targets.length}개 × PC·휴대폰, 문제 ${uniq.length}건`, '', ...uniq.map((x) => `- ${x}`)].join('\n');
+const md = [`## 화면 점검 ${new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10)}`, '', `페이지 ${targets.length}개 × PC·휴대폰, 문제 ${uniq.length}건`, '', ...(noNetSrc.size ? [`(참고: 바깥 이미지 ${noNetSrc.size}개는 이 실행 환경에서 서버에 닿지 못해 확인 못 함 — ${[...noNet].join(', ')}. 문제 수에 넣지 않음)`, ''] : []), ...uniq.map((x) => `- ${x}`)].join('\n');
 if (out) writeFileSync(out, md);
 console.log(md);
