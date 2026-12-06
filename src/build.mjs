@@ -911,13 +911,28 @@ function answerBlock(g, ps, skill) {
 // 실력 단계별 1위 + 판매가 범위·확인일 + 짧은 결론 표. 값은 answerBlock 과 같은 기존 데이터(편집 점수·판매가·확인일)
 // inCat(2026-11-11 셀프 개선): 분류 페이지(/c/)에서는 성별 가이드의 결론 앞에 '여성'·'남성'을 붙인다.
 // /c/shoes 첫 화면에 여성 가이드 결론만 '골프화 14종 … 1위'로 떠서 분류 전체 1위처럼 읽혔다(남성 가이드는 실력 단계 1위가 1개뿐이라 결론이 안 나옴).
-function stageAnswer(g, inCat = false) {
-  if (!g.answerFirst) return '';
+function answerTops(g) {
   // 실력 단계가 없는 가이드(골프백 등, 2026-10-25 gp-1025-2 이어서)는 종합 편집 점수 상위 3개
   const noSkill = !g.picks.some((pk) => pk.skill);
   const tops = noSkill
     ? rankedPicks(g).filter((pk) => stageRank(g, pk.id)?.r).slice(0, 3).map((pk, i) => ({ s: `${i + 1}위`, pk }))
     : SKILLS.map((s) => ({ s, pk: stageTop(g, s) })).filter((x) => x.pk && stageRank(g, x.pk.id)?.r);
+  return { noSkill, tops };
+}
+// 분류 첫 화면 '여성용' 바로가기 줄(2026-12-06 저녁 관제탑, 실험): /c/shoes 는 남성 결론 표가 먼저 나오고 여성 결론은 그 아래라
+// 휴대폰 첫 화면에서 여성 답이 안 보였다(11/21~12/05 /c/shoes 착지 9 → 이동 2 모두 남성, 같은 2주 골프화 이동 10 중 8이 여성 모델).
+// guides.json catWomenLine 이 켜진 가이드의 결론 문장 바로 아래에, 같은 분류 여성 가이드의 실력별 1위와 여성 결론 표로 가는 링크 한 줄.
+function womenJump(wg) {
+  if (!wg?.answerFirst) return '';
+  wg.ansId = true; // 여기서 가리키는 여성 결론에만 id(다른 분류 쪽은 지문·갱신일이 바뀌지 않게, 12/06 sonnet 검토)
+  const { tops } = answerTops(wg);
+  if (tops.length < 2) return '';
+  const nm = (pk) => byId[pk.id].p.name;
+  return `<p class="answer-lead"><b>여성용:</b> 여성 ${esc(guideCat(wg)?.name ?? '')}는 ${tops.map((x) => `${esc(SKILL_WORD[x.s] ?? x.s)}는 <a href="/p/${x.pk.id}"><b>${esc(nm(x.pk))}</b></a>`).join(', ')}가 1위입니다(주관적 편집 점수 기준) — <a href="#ans-${wg.slug}">여성 결론 표 보기</a></p>`;
+}
+function stageAnswer(g, inCat = false, jump = '') {
+  if (!g.answerFirst) return '';
+  const { noSkill, tops } = answerTops(g);
   if (tops.length < 2) return '';
   const all = rankedPicks(g).filter((pk) => stageRank(g, pk.id)?.r);
   const nm = (pk) => byId[pk.id].p.name;
@@ -951,7 +966,7 @@ function stageAnswer(g, inCat = false) {
       return `<tr><td class="ar">${label}</td><td><a href="/p/${pk.id}">${esc(nm(pk))}</a><small>${esc(pk.short ?? pk.role ?? '')}</small></td><td class="as">${totalScore(pk).toFixed(1)}</td><td class="al">${esc(priceLevel(pk.id)?.label ?? '-')}</td><td class="aw">${ph((sp ? `${won(sp.won)}<small>${+sp.d.slice(5, 7)}.${+sp.d.slice(8, 10)} 확인</small>` : '<small>판매처에서 확인</small>') + (go ? `<a class="answer-go" href="${esc(go)}" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>` : ''))}</td></tr>`;
     })
     .join('');
-  return `<section class="answer" aria-label="바로 답">${lead}${wLine}
+  return `<section class="answer"${inCat && g.ansId ? ` id="ans-${g.slug}"` : ''} aria-label="바로 답">${lead}${wLine}${jump}
 <div class="tablewrap"><table class="answer-t"><caption>${esc(word)} ${noSkill ? '상위 3개' : '실력별 1위'}${budget ? '·예산 1순위' : ''} 결론 표 · 순위는 ${noSkill ? '' : '같은 실력 단계 안의 '}주관적 편집 점수(5점 만점)${budget ? ', 예산 1순위는 점수가 중간 이상인 모델 중 가장 싼 모델' : ''}, 가격대는 같은 분류 안 비교</caption><thead><tr><th>${noSkill ? '순위' : '실력'}</th><th>모델 · 특징</th><th>점수</th><th>가격대</th><th>쿠팡 판매가</th></tr></thead><tbody>${tr}</tbody></table></div></section>`;
 }
 // 브랜드별 정리(2026-11-10 관제탑: '골프백·골프공·장갑 브랜드 순위' 검색 수요). guides.json brandSection 이 켜진 가이드에만.
@@ -1793,7 +1808,7 @@ for (const c of cats) {
       ld: [crumbLd([['홈', '/'], [c.name, `/c/${c.id}`]]), ...(related[0] ? [listLd(`${c.name} 추천 순위`, rankedPicks(related[0]).slice(0, 30).map((pk) => pk.id))] : [])],
       body: `<nav class="crumb"><a href="/">홈</a> › ${esc(c.name)}</nav>
 <h1>${esc(c.name)}</h1>
-${updatedTag(max2(...related.map((g) => g.updated)))}${related.map((g) => stageAnswer(g, true)).join('')}${related.map((g) => seasonSection(g, true)).join('')}
+${updatedTag(max2(...related.map((g) => g.updated)))}${related.map((g) => stageAnswer(g, true, g.catWomenLine ? womenJump(related.find((w) => w.gender === '여성' && w !== g)) : '')).join('')}${related.map((g) => seasonSection(g, true)).join('')}
 <p class="plp-intro">${esc(c.intro)}</p>
 ${listBlock(rctx(), c, items)}
 ${related.length ? `<h2 class="plp-h2">${esc(c.name)} 실력별 비교 가이드</h2>` : ''}
