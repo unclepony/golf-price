@@ -1090,6 +1090,10 @@
       "won": 450000,
       "d": "2026-11-10"
     },
+    "empire-training-grip-g2681": {
+      "won": 22860,
+      "d": "2026-12-07"
+    },
     "esnbro-backswing-tempo-trainer": {
       "won": 29800,
       "d": "2026-11-28"
@@ -1314,12 +1318,20 @@
       "won": 17860,
       "d": "2026-11-25"
     },
+    "fzcspeed-putting-cup-flag": {
+      "won": 32630,
+      "d": "2026-12-07"
+    },
     "fzcspeed-sound-swing-stick": {
       "won": 30520,
       "d": "2026-11-22"
     },
     "fzcspeed-swing-plane-plate": {
       "won": 24900,
+      "d": "2026-12-07"
+    },
+    "fzcspeed-triangle-trainer": {
+      "won": 16000,
       "d": "2026-12-07"
     },
     "galaxy-watch8-classic-golf": {
@@ -1429,6 +1441,10 @@
     "goodprep-chipping-net": {
       "won": 20830,
       "d": "2026-11-08"
+    },
+    "grosspang-face-aimer": {
+      "won": 9990,
+      "d": "2026-12-07"
     },
     "h1-hinge-stick": {
       "won": 80000,
@@ -1754,13 +1770,25 @@
       "won": 5500,
       "d": "2026-11-25"
     },
+    "kaxiya-sponge-ball-6p": {
+      "won": 2200,
+      "d": "2026-12-07"
+    },
     "kaxiya-straight-putting-mirror": {
       "won": 36000,
+      "d": "2026-12-07"
+    },
+    "kaxiya-swing-weight-ring": {
+      "won": 22520,
       "d": "2026-12-07"
     },
     "kero-putting-mat-3m": {
       "won": 34300,
       "d": "2026-11-30"
+    },
+    "klife-autoreturn-putting-trainer": {
+      "won": 68800,
+      "d": "2026-12-07"
     },
     "kukmin-control-tee": {
       "won": 5300,
@@ -1808,6 +1836,10 @@
     },
     "macclyde-tempo-trainer": {
       "won": 49000,
+      "d": "2026-12-07"
+    },
+    "macgolf-swing-trainer": {
+      "won": 114400,
       "d": "2026-12-07"
     },
     "majesty-conquest-fairway": {
@@ -2470,6 +2502,10 @@
       "won": 19900,
       "d": "2026-11-25"
     },
+    "pgm-putter-wrist-trainer": {
+      "won": 25660,
+      "d": "2026-12-07"
+    },
     "pgm-putting-mat-3m": {
       "won": 35000,
       "d": "2026-11-30"
@@ -2505,6 +2541,10 @@
     "phigolf-2": {
       "won": 269000,
       "d": "2026-11-08"
+    },
+    "pikjju-balance-plate": {
+      "won": 55000,
+      "d": "2026-12-07"
     },
     "ping-anser-2-putter": {
       "won": 328600,
@@ -3170,6 +3210,10 @@
       "won": 8100,
       "d": "2026-12-07"
     },
+    "rocketswing-rocketputt-mirror": {
+      "won": 15000,
+      "d": "2026-12-07"
+    },
     "rookierookie-distance-rope": {
       "won": 31900,
       "d": "2026-11-09"
@@ -3201,6 +3245,10 @@
     "saiveina-large-swing-mat": {
       "won": 80900,
       "d": "2026-12-01"
+    },
+    "seyoung-digital-360-putting": {
+      "won": 149000,
+      "d": "2026-12-07"
     },
     "sharon-tent-practice-net": {
       "won": 42380,
@@ -3425,6 +3473,10 @@
     "swingclassic-wrist-trainer": {
       "won": 22000,
       "d": "2026-11-22"
+    },
+    "swingcraft-swing-trainer": {
+      "won": 11900,
+      "d": "2026-12-07"
     },
     "swingimpact-swingcaddie": {
       "won": 270000,
@@ -4006,9 +4058,21 @@
       "won": 14700,
       "d": "2026-11-16"
     },
+    "upset-cocking-guide": {
+      "won": 6900,
+      "d": "2026-12-07"
+    },
+    "upset-elbow-trainer": {
+      "won": 10900,
+      "d": "2026-12-07"
+    },
     "vice-drive": {
       "won": 46900,
       "d": "2026-11-26"
+    },
+    "viewday-impact-bag": {
+      "won": 38500,
+      "d": "2026-12-07"
     },
     "voicecaddie-el3": {
       "won": 280900,
@@ -4477,6 +4541,10 @@
     "zikandi-wrist-brace-trainer": {
       "won": 11900,
       "d": "2026-11-28"
+    },
+    "zion-training-grip": {
+      "won": 5900,
+      "d": "2026-12-07"
     }
   }
 }
