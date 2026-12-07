@@ -716,6 +716,9 @@ table.answer-t td.ar, table.answer-t td.as { white-space: nowrap; font-weight: 7
 table.answer-t td.aw { white-space: nowrap; }
 table.answer-t td a { font-weight: 600; }
 table.answer-t td a.answer-go { display: block; margin-top: 3px; font-size: 12px; font-weight: 700; }
+/* 휴대폰 첫 화면에 결론 표 첫 '쿠팡에서 보기'가 들어오게 머리 여백만 줄인다(2026-12-08 아침 관제탑): 390×664 에서 착지 상위 /g 5쪽의 첫 버튼이 666~744px 로 모두 첫 화면 밖이었다.
+   11/22 주문 자료상 주문은 휴대폰 첫 화면 위쪽 버튼에서 난다. 글·순서·표는 그대로, 여백·줄 간격만. 되돌리기: 이 블록 삭제 */
+@media (max-width: 480px) { .crumb { margin-top: 10px; } .crumb + .g-kicker { margin-top: 8px; } .g-kicker + h1 { margin: 16px 0 8px; } section.answer { margin-top: 6px; } section.answer .answer-lead { line-height: 1.55; } }
 @media (max-width: 600px) { table.answer-t { font-size: 13px; } table.answer-t th, table.answer-t td { padding: 6px 5px; } table.answer-t td.ar, table.answer-t td.as { padding-right: 2px; } }
 /* 한 줄 결론 */
 .conclusion { margin: 14px 0; padding: 14px 16px; border: 2px solid var(--accent); border-radius: 14px; background: var(--surface); }
