@@ -1,0 +1,6 @@
+[
+ {"id":"fullset-m","query":"골프채 풀세트 남성 초보","must":["풀세트"],"mustAny":["남성","남자"]},
+ {"id":"fullset-w","query":"골프채 풀세트 여성 초보","must":["풀세트"],"mustAny":["여성","여자"]},
+ {"id":"fullset-m-seen","query":"골프채 풀세트 남성 초보","must":["zzz-목록만-보기"]},
+ {"id":"fullset-w-seen","query":"골프채 풀세트 여성 초보","must":["zzz-목록만-보기"]}
+]
