@@ -1199,6 +1199,7 @@
     "/p/xxio-nanofront-glove",
     "/p/xxio-premium-ball",
     "/p/xxio-premium-sheepskin-glove",
+    "/p/xxio-prime-re6-women-fairway",
     "/p/xxio-prime-royal6-fairway",
     "/p/xxio-prime-women-fairway",
     "/p/xxio-primeroyal-iron",
@@ -2653,6 +2654,7 @@
     "/p/xxio-nanofront-glove",
     "/p/xxio-premium-ball",
     "/p/xxio-premium-sheepskin-glove",
+    "/p/xxio-prime-re6-women-fairway",
     "/p/xxio-prime-royal6-fairway",
     "/p/xxio-prime-women-fairway",
     "/p/xxio-primeroyal-iron",
@@ -2778,6 +2780,7 @@
     "/vs/callaway-epic-superhybrid-vs-mizuno-stz230-hybrid",
     "/vs/callaway-gbb-women-fairway-vs-callaway-quantummax-women-fairway",
     "/vs/callaway-gbb-women-fairway-vs-ping-gle4-women-fairway",
+    "/vs/callaway-gbb-women-fairway-vs-xxio14-women-fairway",
     "/vs/callaway-paradym-driver-vs-ping-g440-driver",
     "/vs/callaway-quantum-td-driver-vs-callaway-quantum-tdmax-driver",
     "/vs/callaway-quantum-td-driver-vs-cobra-darkspeed-ls-driver",
@@ -2919,6 +2922,7 @@
     "/vs/xxio13-iron-vs-mizuno-jpx925-hmpro-iron",
     "/vs/xxio13-women-fairway-vs-majesty-royal-women-fairway",
     "/vs/xxio13x-hybrid-vs-xxio14-hybrid",
+    "/vs/xxio14-women-fairway-vs-mizuno-jpxq2-women-fairway",
     "/vs/xxio14-women-hybrid-vs-xxio13-women-hybrid"
   ]
 }
