@@ -1,0 +1,205 @@
+[
+ {
+  "id": "callaway-chrome-tour-2026",
+  "category": "ball",
+  "name": "캘러웨이 크롬투어 2026 골프공 (1더즌)",
+  "query": "캘러웨이 크롬투어 2026 골프공",
+  "must": [
+   "캘러웨이",
+   "크롬투어"
+  ],
+  "mustAny": [
+   "2026",
+   "26년"
+  ],
+  "exclude": [
+   "로스트",
+   "중고",
+   "리퍼",
+   "로고",
+   "반더즌",
+   "하프",
+   "6구",
+   "3구",
+   "6p",
+   "6개입",
+   "2종",
+   "3종",
+   "4종",
+   "혼합",
+   "랜덤",
+   "직수입",
+   "정규품",
+   "미국",
+   "usa",
+   "us사양",
+   "24구",
+   "2더즌",
+   "3더즌",
+   "4더즌",
+   "36구",
+   "48구",
+   "인쇄",
+   ",2개",
+   ",3개",
+   ",4개",
+   "2세트",
+   "3세트",
+   "벌크",
+   "30구",
+   "병행",
+   "일본",
+   "15구",
+   "15개입",
+   "2024",
+   "2025",
+   "투어x",
+   "트리플",
+   "다이아몬드",
+   "크롬소프트",
+   "트루트랙",
+   "truetrack",
+   "trutrack"
+  ],
+  "summary": "2026년형 캘러웨이 크롬투어는 우레탄 커버 투어 볼로, 2026 크롬 라인 전 모델에 들어간 Tour Fast 맨틀을 적용했습니다(캘러웨이골프 코리아 2026년 2월 국내 출시).",
+  "points": [
+   "직전 크롬투어의 다음 세대 모델입니다.",
+   "제조사 기준 바깥 맨틀 소재를 새로 바꿨습니다."
+  ],
+  "sources": [
+   "https://www.callawaygolf.com/press/callaway-golf-announces-new-chrome-tour-golf-balls",
+   "https://www.pgatour.com/article/news/equipment-report/2026/01/06/callaway-introduces-2026-chrome-tour-tour-x-and-soft-golf-balls-schauffele-min-woo-lee-burns-bhatia",
+   "https://www.golfdigest.com/story/callaway-chrome-tour--chrome-tour-x--chrome-soft-golf-balls-for-",
+   "https://www.heraldk.com/article/2026020415584115944"
+  ],
+  "guidePick": {
+   "role": "2026년형 캘러웨이 투어 볼",
+   "forWhom": "드라이버 스핀은 줄이고 그린 주변 스핀을 원하는 상급자",
+   "short": "2026 크롬투어",
+   "plus": "롱게임 저스핀·숏게임 스핀",
+   "minus": "높은 가격",
+   "pros": [
+    "제조사 기준 새 Tour Fast 맨틀을 넣었습니다",
+    "우레탄 커버로 짧은 샷 스핀을 확보합니다"
+   ],
+   "cons": [
+    "가격이 높은 편입니다",
+    "우레탄 커버라 흠집에 약한 편입니다"
+   ],
+   "scores": [
+    5,
+    3,
+    2,
+    2
+   ],
+   "specs": [
+    "판매처 확인",
+    "우레탄",
+    "판매처 확인"
+   ],
+   "verdict": "티샷 스핀은 줄이고 그린 주변 제어를 챙기려는 상급자에게 맞는 2026년형 캘러웨이 투어 볼입니다.",
+   "skill": "프로"
+  }
+ },
+ {
+  "id": "callaway-chrome-tour-x-2026",
+  "category": "ball",
+  "name": "캘러웨이 크롬투어 X 2026 골프공 (1더즌)",
+  "query": "캘러웨이 크롬투어X 2026 골프공",
+  "must": [
+   "캘러웨이",
+   "크롬투어x"
+  ],
+  "mustAny": [
+   "2026",
+   "26년"
+  ],
+  "exclude": [
+   "로스트",
+   "중고",
+   "리퍼",
+   "로고",
+   "반더즌",
+   "하프",
+   "6구",
+   "3구",
+   "6p",
+   "6개입",
+   "2종",
+   "3종",
+   "4종",
+   "혼합",
+   "랜덤",
+   "직수입",
+   "정규품",
+   "미국",
+   "usa",
+   "us사양",
+   "24구",
+   "2더즌",
+   "3더즌",
+   "4더즌",
+   "36구",
+   "48구",
+   "인쇄",
+   ",2개",
+   ",3개",
+   ",4개",
+   "2세트",
+   "3세트",
+   "벌크",
+   "30구",
+   "병행",
+   "일본",
+   "15구",
+   "15개입",
+   "2024",
+   "2025",
+   "트리플",
+   "다이아몬드",
+   "크롬소프트",
+   "트루트랙",
+   "truetrack",
+   "trutrack"
+  ],
+  "summary": "2026년형 캘러웨이 크롬투어 X는 4겹 구조의 우레탄 커버 투어 볼로, 캘러웨이 크롬 가운데 스핀과 조작성이 높은 쪽입니다(캘러웨이골프 코리아 2026년 2월 국내 출시).",
+  "points": [
+   "직전 크롬투어 X의 다음 세대 모델입니다.",
+   "제조사 기준 바깥 맨틀 소재를 새로 바꿨습니다."
+  ],
+  "sources": [
+   "https://www.callawaygolf.com/press/callaway-golf-announces-new-chrome-tour-golf-balls",
+   "https://www.pgatour.com/article/news/equipment-report/2026/01/06/callaway-introduces-2026-chrome-tour-tour-x-and-soft-golf-balls-schauffele-min-woo-lee-burns-bhatia",
+   "https://www.golfdigest.com/story/callaway-chrome-tour--chrome-tour-x--chrome-soft-golf-balls-for-",
+   "https://www.heraldk.com/article/2026020415584115944"
+  ],
+  "guidePick": {
+   "role": "2026년형 캘러웨이 고스핀 투어 볼",
+   "forWhom": "빠른 스윙으로 공을 의도대로 휘게 치고 싶은 상급자",
+   "short": "2026 크롬투어 X",
+   "plus": "높은 스핀·조작성",
+   "minus": "단단한 타구감",
+   "pros": [
+    "제조사 기준 새 Tour Fast 맨틀을 넣었습니다",
+    "크롬 가운데 스핀·조작성이 높은 쪽입니다"
+   ],
+   "cons": [
+    "타구감이 단단한 편입니다",
+    "가격이 높은 편입니다"
+   ],
+   "scores": [
+    5,
+    2,
+    2,
+    2
+   ],
+   "specs": [
+    "4피스",
+    "우레탄",
+    "단단한 편"
+   ],
+   "verdict": "스핀과 조작성을 중시하는 빠른 스윙의 골퍼에게 맞는 2026년형 캘러웨이 투어 볼입니다.",
+   "skill": "프로"
+  }
+ }
+]
