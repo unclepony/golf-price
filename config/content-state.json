@@ -4479,8 +4479,8 @@
       "d": "2026-12-08"
     },
     "/p/callaway-quantum-mini-driver": {
-      "h": "7bc053b5de382197",
-      "d": "2026-12-06"
+      "h": "f832926c9341f3a5",
+      "d": "2026-12-09"
     },
     "/p/puma-fusion-grip-shoes": {
       "h": "e95313fcdcd8c16d",
@@ -4586,8 +4586,12 @@
       "h": "a6b1b8fd412c66da",
       "d": "2026-12-09"
     },
+    "/p/cobra-aerojet-driver": {
+      "h": "d722227e78002c63",
+      "d": "2026-12-09"
+    },
     "/c/driver": {
-      "h": "baa66836be8fd4a5",
+      "h": "fb6f1a30e61db5dd",
       "d": "2026-12-09"
     },
     "/c/wood": {
@@ -4643,8 +4647,8 @@
       "d": "2026-12-09"
     },
     "/g/driver-recommend-2026": {
-      "h": "1e76ecc53e85c995",
-      "d": "2026-12-08"
+      "h": "eb954752ae8557d5",
+      "d": "2026-12-09"
     },
     "/g/fairway-wood-recommend": {
       "h": "735a366d4d3815bd",
@@ -4727,8 +4731,8 @@
       "d": "2026-12-07"
     },
     "/g/driver-recommend-2026-intermediate": {
-      "h": "c8fff8180864214e",
-      "d": "2026-12-06"
+      "h": "f8b6e260edc11af5",
+      "d": "2026-12-09"
     },
     "/g/driver-recommend-2026-advanced": {
       "h": "7c704b8c33131ebd",
@@ -4967,7 +4971,7 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "c85cbfc877b8190c",
+      "h": "2d03440af44be3fa",
       "d": "2026-12-09"
     },
     "/about": {
@@ -6335,11 +6339,6 @@
       "d": "2026-12-09"
     },
     {
-      "url": "/c/driver",
-      "kind": "updated",
-      "d": "2026-12-09"
-    },
-    {
       "url": "/c/iron",
       "kind": "updated",
       "d": "2026-12-09"
@@ -6376,6 +6375,31 @@
     },
     {
       "url": "/g/womens-iron-recommend-intermediate",
+      "kind": "updated",
+      "d": "2026-12-09"
+    },
+    {
+      "url": "/p/callaway-quantum-mini-driver",
+      "kind": "updated",
+      "d": "2026-12-09"
+    },
+    {
+      "url": "/p/cobra-aerojet-driver",
+      "kind": "new",
+      "d": "2026-12-09"
+    },
+    {
+      "url": "/c/driver",
+      "kind": "updated",
+      "d": "2026-12-09"
+    },
+    {
+      "url": "/g/driver-recommend-2026",
+      "kind": "updated",
+      "d": "2026-12-09"
+    },
+    {
+      "url": "/g/driver-recommend-2026-intermediate",
       "kind": "updated",
       "d": "2026-12-09"
     },
