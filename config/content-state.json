@@ -1103,8 +1103,8 @@
       "d": "2026-11-28"
     },
     "/p/garmin-marq-golfer-gen2": {
-      "h": "a156a2be198da4cf",
-      "d": "2026-12-08"
+      "h": "af2c74d7df5a217d",
+      "d": "2026-12-09"
     },
     "/p/garmin-fenix-8-amoled": {
       "h": "4368b878062da80c",
@@ -4587,7 +4587,7 @@
       "d": "2026-12-09"
     },
     "/p/cobra-aerojet-driver": {
-      "h": "d722227e78002c63",
+      "h": "454ce776d4f96923",
       "d": "2026-12-09"
     },
     "/c/driver": {
@@ -4695,8 +4695,8 @@
       "d": "2026-12-07"
     },
     "/g/golf-watch-recommend": {
-      "h": "977865a5c318dd11",
-      "d": "2026-12-08"
+      "h": "a1304af2df1128d3",
+      "d": "2026-12-09"
     },
     "/g/launch-monitor-recommend": {
       "h": "12ecb3540161dc68",
@@ -6384,11 +6384,6 @@
       "d": "2026-12-09"
     },
     {
-      "url": "/p/cobra-aerojet-driver",
-      "kind": "new",
-      "d": "2026-12-09"
-    },
-    {
       "url": "/c/driver",
       "kind": "updated",
       "d": "2026-12-09"
@@ -6405,6 +6400,21 @@
     },
     {
       "url": "/",
+      "kind": "updated",
+      "d": "2026-12-09"
+    },
+    {
+      "url": "/p/cobra-aerojet-driver",
+      "kind": "updated",
+      "d": "2026-12-09"
+    },
+    {
+      "url": "/p/garmin-marq-golfer-gen2",
+      "kind": "updated",
+      "d": "2026-12-09"
+    },
+    {
+      "url": "/g/golf-watch-recommend",
       "kind": "updated",
       "d": "2026-12-09"
     }
