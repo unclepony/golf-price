@@ -1796,14 +1796,45 @@ if (existsSync(join(ROOT, 'content', 'detail'))) mkdirSync(join(OUT, 'detail'), 
 if (existsSync(join(ROOT, 'content', 'detail'))) for (const f of readdirSync(join(ROOT, 'content', 'detail'))) if (f.endsWith('.webp')) copyFileSync(join(ROOT, 'content', 'detail', f), join(OUT, 'detail', f));
 
 // ---------- 분류 페이지 ----------
+// 분류 쪽 제목·설명도 사장님 10/23 'AI 답변' 형식(기준 연도·종 수·가격 시작대, 설명 첫머리에 가격 범위·확인일·1순위)으로(2026-12-08 낮 관제탑).
+// 근거: ChatGPT 색인 로봇이 가장 많이 읽는 쪽이 /c(14일 1,019번 — /c/ball 77·/c/shoes 75·/c/bag 63번/주)인데,
+// 제목은 '추천 순위·비교 (2026): 브랜드별 상위 모델…', 설명은 '…정리했습니다. 상품명 나열 등.'이라 가격·1순위 바로 답이 없었다(/g 가이드는 이미 이 형식).
+// 1순위는 본문 첫 화면 stageAnswer 와 같은 기준(stageRank 1위: 초보 단계, 단계 없는 가이드는 종합 1위). 가이드(/g) 제목과 겹치지 않게 '가격 비교'를 앞에 둔다.
+// shoes 는 실험 #70(/c/shoes 첫 화면 여성 줄, 12/20 판정)과 섞이지 않게 그때까지 예전 제목·설명을 둔다.
+const CAT_META_HOLD = new Set(['shoes']);
+// 검색어와 다른 분류명은 제목·설명에서만 검색어를 함께 쓴다(구글 노출 '골프워치 추천' ↔ 분류명 'GPS 시계') — 분류·가이드 쪽 공용이라 여기 둔다
+const SEARCH_WORD = { 'GPS 시계': '골프워치(GPS 시계)' };
+const catWord = (c) => SEARCH_WORD[c?.name] ?? c?.name ?? '';
+function catTop(g) {
+  const ps = rankedPicks(g).filter((pk) => stageRank(g, pk.id)?.r === 1);
+  return ps.find((pk) => pk.skill === '초심자') ?? ps.find((pk) => !pk.skill) ?? null;
+}
+function catMeta(c, items) {
+  const ids = items.filter((e) => sellable(e.p.id)).map((e) => e.p.id);
+  const own = pageGuides.filter((g) => guideCat(g)?.id === c.id);
+  const pr = priceRange(ids);
+  const bm = baseMin(ids);
+  if (CAT_META_HOLD.has(c.id) || !ids.length || !pr) return null;
+  const word = catWord(c);
+  const tops = own.map((g) => ({ g, pk: catTop(g) })).filter((x) => x.pk);
+  const who = (x) => (tops.length > 1 && x.g.gender && x.g.gender !== '공용' ? `${x.g.gender} ` : '');
+  const lv = (x) => (x.pk.skill === '초심자' ? '초보 ' : '');
+  const top = tops.length ? ` ${tops.map((x) => `${who(x)}${lv(x)}1순위는 ${byId[x.pk.id].p.name}`).join(', ')}.` : '';
+  return {
+    title: `${word} 가격 비교 ${CUR_YEAR}: ${ids.length}종 쿠팡 판매가·추천 순위${bm ? ` | ${manwonBand(bm)}부터` : ''}`,
+    desc: `${word} ${ids.length}종 쿠팡 판매가 ${won(pr.min)}~${won(pr.max)}(${dayLabel(pr.d)} 확인).${top} 실력 단계·브랜드별로 비교합니다.`.slice(0, 160),
+  };
+}
 for (const c of cats) {
   const items = entries.filter((e) => e.p.category === c.id && !GONE[e.p.id]);
   const related = guidesFor(c.id);
+  const meta = catMeta(c, items);
   writeText(
     join(OUT, 'c', `${c.id}.html`),
     layout({
-      title: `${c.name} 추천 순위·비교 (2026): 브랜드별 상위 모델 점수·장단점`,
-      desc: `${c.name} ${items.filter((e) => sellable(e.p.id)).length}종을 실력 단계·가격대별로 비교하고 장단점과 주관적 편집 점수, 쿠팡 판매가를 정리했습니다. ${items.slice(0, 6).map((e) => e.p.name).join(', ')} 등.`.slice(0, 160),
+      title: meta?.title ?? `${c.name} 추천 순위·비교 (2026): 브랜드별 상위 모델 점수·장단점`,
+      raw: !!meta,
+      desc: meta?.desc ?? `${c.name} ${items.filter((e) => sellable(e.p.id)).length}종을 실력 단계·가격대별로 비교하고 장단점과 주관적 편집 점수, 쿠팡 판매가를 정리했습니다. ${items.slice(0, 6).map((e) => e.p.name).join(', ')} 등.`.slice(0, 160),
       path: `/c/${c.id}`,
       ld: [crumbLd([['홈', '/'], [c.name, `/c/${c.id}`]]), ...(related[0] ? [listLd(`${c.name} 추천 순위`, rankedPicks(related[0]).slice(0, 30).map((pk) => pk.id))] : [])],
       body: `<nav class="crumb"><a href="/">홈</a> › ${esc(c.name)}</nav>
@@ -1821,9 +1852,7 @@ ${related.map((g) => `<section id="g-${g.slug}" class="cat-cmp">${related.length
 
 // ---------- 비교·추천 가이드 페이지 ----------
 // 제목: "[성별] [아이템] 추천 N종 비교 (연도) | 최저가원부터" — 최저가는 페이지 상품의 쿠팡 판매가에서 계산
-// 검색어와 다른 분류명은 제목·설명에서만 검색어를 함께 쓴다(구글 노출 '골프워치 추천' ↔ 분류명 'GPS 시계')
-const SEARCH_WORD = { 'GPS 시계': '골프워치(GPS 시계)' };
-const catWord = (c) => SEARCH_WORD[c?.name] ?? c?.name ?? '';
+// SEARCH_WORD·catWord 는 분류 페이지 쪽(위)에 있다
 function guideTitle(g, skill) {
   const c = guideCat(g);
   const who = g.gender && g.gender !== '공용' ? `${g.gender} ` : '';
