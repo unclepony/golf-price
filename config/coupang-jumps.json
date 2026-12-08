@@ -1,17 +1,5 @@
 {
   "_설명": "src/prices/coupang-refresh.mjs 가 관리한다. 상품 id → { price: 1.5배 넘게 튄 API 값(반영 보류), held: 그때 유지한 직전 값, first: 처음 본 날, last: 마지막으로 본 날 }. 다음 날 이후 같은 값이 다시 나오면 반영하고 지운다.",
-  "taylormade-tp-flex-glove": {
-    "price": 43700,
-    "held": 21850,
-    "first": "2026-12-06",
-    "last": "2026-12-06"
-  },
-  "under72-impact-sticker": {
-    "price": 8010,
-    "held": 14700,
-    "first": "2026-12-06",
-    "last": "2026-12-06"
-  },
   "zikandi-ball-picker": {
     "price": 6800,
     "held": 11900,
@@ -29,5 +17,23 @@
     "held": 55000,
     "first": "2026-12-07",
     "last": "2026-12-07"
+  },
+  "icheck-stay-tee": {
+    "price": 29600,
+    "held": 15800,
+    "first": "2026-12-08",
+    "last": "2026-12-08"
+  },
+  "saintnine-n-pro-x": {
+    "price": 38400,
+    "held": 67000,
+    "first": "2026-12-08",
+    "last": "2026-12-08"
+  },
+  "ua-phantom-fore-boa-shoes": {
+    "price": 164900,
+    "held": 107900,
+    "first": "2026-12-08",
+    "last": "2026-12-08"
   }
 }
