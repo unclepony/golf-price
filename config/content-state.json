@@ -99,8 +99,8 @@
       "d": "2026-12-03"
     },
     "/p/bushnell-tour-v6-shift": {
-      "h": "8d95b721c8e3e8bf",
-      "d": "2026-12-04"
+      "h": "3053564a70c3faaf",
+      "d": "2026-12-08"
     },
     "/p/footjoy-premiere-packard-shoes": {
       "h": "ca47617497c2da31",
@@ -1075,12 +1075,12 @@
       "d": "2026-12-07"
     },
     "/p/bushnell-a1-slope": {
-      "h": "12fdf26223d37a2b",
-      "d": "2026-12-04"
+      "h": "391cba121bcf76dc",
+      "d": "2026-12-08"
     },
     "/p/golfbuddy-atom": {
-      "h": "c2b4445791465bfe",
-      "d": "2026-11-28"
+      "h": "9d49d0e437c37ff6",
+      "d": "2026-12-08"
     },
     "/p/caddytalk-minion2": {
       "h": "89f731dc413579f6",
@@ -1823,8 +1823,8 @@
       "d": "2026-11-30"
     },
     "/p/r2g-mate-mini": {
-      "h": "06d311e5fc4b2305",
-      "d": "2026-12-04"
+      "h": "a661fa8388ebc4cc",
+      "d": "2026-12-08"
     },
     "/p/r2g-mate-hybrid": {
       "h": "327aa0e6bd53f44f",
@@ -2143,8 +2143,8 @@
       "d": "2026-11-28"
     },
     "/p/mycaddie-ms3-oled": {
-      "h": "5b7ccd4b9c44efdf",
-      "d": "2026-12-04"
+      "h": "04be56267a265787",
+      "d": "2026-12-08"
     },
     "/p/mycaddie-mh3": {
       "h": "5910267c4966cd98",
@@ -2423,8 +2423,8 @@
       "d": "2026-12-01"
     },
     "/p/wellsense-black-eagle-zero": {
-      "h": "8d85f536c2dd4823",
-      "d": "2026-12-04"
+      "h": "99e66cd1a13719ff",
+      "d": "2026-12-08"
     },
     "/p/voicecaddie-l6": {
       "h": "4a157230de8ef1c6",
@@ -2771,7 +2771,7 @@
       "d": "2026-12-08"
     },
     "/p/caddytalk-minion": {
-      "h": "2a149a0cda53e9ca",
+      "h": "f5a41f7e2b935fa2",
       "d": "2026-12-08"
     },
     "/p/voicecaddie-ss10": {
@@ -3479,8 +3479,8 @@
       "d": "2026-11-28"
     },
     "/p/r2g-mate-pro": {
-      "h": "6f368e2dfd871cd5",
-      "d": "2026-11-28"
+      "h": "1f80aa2f44036db5",
+      "d": "2026-12-08"
     },
     "/p/srixon-zxi-ls-driver": {
       "h": "27f359829a8a3e47",
@@ -4582,6 +4582,10 @@
       "h": "7c589a1bea44bd2d",
       "d": "2026-12-08"
     },
+    "/p/finecaddie-upl2000": {
+      "h": "580f447bf56a1ca5",
+      "d": "2026-12-08"
+    },
     "/c/driver": {
       "h": "878a3bdefce7174e",
       "d": "2026-12-08"
@@ -4611,7 +4615,7 @@
       "d": "2026-12-08"
     },
     "/c/rangefinder": {
-      "h": "c03572f45bcb6af9",
+      "h": "8e29a076bb55863b",
       "d": "2026-12-08"
     },
     "/c/gps": {
@@ -4671,8 +4675,8 @@
       "d": "2026-12-08"
     },
     "/g/rangefinder-recommend": {
-      "h": "ecd3ff7f3335b861",
-      "d": "2026-12-06"
+      "h": "c9cda86477392f33",
+      "d": "2026-12-08"
     },
     "/g/womens-driver-recommend": {
       "h": "23cc3472f9643723",
@@ -4847,8 +4851,8 @@
       "d": "2026-12-07"
     },
     "/g/rangefinder-recommend-beginner": {
-      "h": "14ecfbb8d2332d35",
-      "d": "2026-12-04"
+      "h": "a948b0bbc1ae7c62",
+      "d": "2026-12-08"
     },
     "/g/rangefinder-recommend-intermediate": {
       "h": "e5dc3028e4955040",
@@ -4963,7 +4967,7 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "8d365bc195a302e1",
+      "h": "9af7db289bc5d368",
       "d": "2026-12-08"
     },
     "/about": {
@@ -5751,8 +5755,8 @@
       "d": "2026-12-06"
     },
     "/vs/voicecaddie-sl3-vs-bushnell-tour-v6-shift": {
-      "h": "fe8bcc3db1b89ea7",
-      "d": "2026-12-04"
+      "h": "2a6b89909b67bc3f",
+      "d": "2026-12-08"
     },
     "/vs/voicecaddie-t13-pro-vs-garmin-approach-s50": {
       "h": "f27479e4d2edc48e",
@@ -5819,5 +5823,76 @@
       "d": "2026-10-19"
     }
   },
-  "pending": []
+  "pending": [
+    {
+      "url": "/p/bushnell-tour-v6-shift",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/p/bushnell-a1-slope",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/p/golfbuddy-atom",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/p/r2g-mate-mini",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/p/mycaddie-ms3-oled",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/p/wellsense-black-eagle-zero",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/p/caddytalk-minion",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/p/r2g-mate-pro",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/p/finecaddie-upl2000",
+      "kind": "new",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/c/rangefinder",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/g/rangefinder-recommend",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/g/rangefinder-recommend-beginner",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/",
+      "kind": "updated",
+      "d": "2026-12-08"
+    },
+    {
+      "url": "/vs/voicecaddie-sl3-vs-bushnell-tour-v6-shift",
+      "kind": "updated",
+      "d": "2026-12-08"
+    }
+  ]
 }
