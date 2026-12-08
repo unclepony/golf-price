@@ -1806,8 +1806,9 @@ const CAT_META_HOLD = new Set(['shoes']);
 const SEARCH_WORD = { 'GPS 시계': '골프워치(GPS 시계)' };
 const catWord = (c) => SEARCH_WORD[c?.name] ?? c?.name ?? '';
 function catTop(g) {
-  const ps = rankedPicks(g).filter((pk) => stageRank(g, pk.id)?.r === 1);
-  return ps.find((pk) => pk.skill === '초심자') ?? ps.find((pk) => !pk.skill) ?? null;
+  // 본문 첫 화면 결론(stageAnswer → answerTops)의 첫 줄과 같은 모델: 단계 있으면 초보 1위(공용·옵션 확인 필요는 뒤로), 없으면 종합 1위
+  const t = answerTops(g).tops[0];
+  return t ? { ...t.pk, skill: t.pk.skill ?? null } : null;
 }
 function catMeta(c, items) {
   const ids = items.filter((e) => sellable(e.p.id)).map((e) => e.p.id);
@@ -1820,9 +1821,12 @@ function catMeta(c, items) {
   const who = (x) => (tops.length > 1 && x.g.gender && x.g.gender !== '공용' ? `${x.g.gender} ` : '');
   const lv = (x) => (x.pk.skill === '초심자' ? '초보 ' : '');
   const top = tops.length ? ` ${tops.map((x) => `${who(x)}${lv(x)}1순위는 ${byId[x.pk.id].p.name}`).join(', ')}.` : '';
+  // 가이드(/g '○○ 추천 순위: 초보~프로 N종')와 같은 글로 보이지 않게 /c 는 '브랜드별 판매가 비교' 쪽으로 나눈다(sonnet 검토 12/08)
+  const ds = ids.map((id) => freshPrice(id)?.d).filter(Boolean).sort();
+  const dRange = ds[0] === ds.at(-1) ? dayLabel(ds[0]) : `${dayLabel(ds[0])}~${dayLabel(ds.at(-1))}`;
   return {
-    title: `${word} 가격 비교 ${CUR_YEAR}: ${ids.length}종 쿠팡 판매가·추천 순위${bm ? ` | ${manwonBand(bm)}부터` : ''}`,
-    desc: `${word} ${ids.length}종 쿠팡 판매가 ${won(pr.min)}~${won(pr.max)}(${dayLabel(pr.d)} 확인).${top} 실력 단계·브랜드별로 비교합니다.`.slice(0, 160),
+    title: `${word} 브랜드별 가격 비교 ${CUR_YEAR}: ${ids.length}종 쿠팡 판매가${bm ? ` | ${manwonBand(bm)}부터` : ''}`,
+    desc: `${word} 쿠팡 판매가 ${won(pr.min)}~${won(pr.max)}, ${ids.length}종 브랜드별 비교(${dRange} 확인).${top ? `${top.slice(0, -1)}(주관적 편집 점수 기준).` : ''}`.slice(0, 160),
   };
 }
 for (const c of cats) {
