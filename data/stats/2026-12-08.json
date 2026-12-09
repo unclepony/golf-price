@@ -1,148 +1,328 @@
 {
   "date": "2026-12-08",
-  "saved": "2026-12-08T13:11+09:00",
+  "saved": "2026-12-09T10:27+09:00",
   "by": {
+    "act": {
+      "캠페인: chatgpt.com|/c/bag": 1,
+      "캠페인: chatgpt.com|/p/callaway-opti-grip-glove": 1,
+      "캠페인: chatgpt.com|/p/rookierookie-swing-brush": 1
+    },
     "asn": {
       "AS132323 IRINN": 1,
-      "AS38266 Vodafone Idea Ltd": 1
+      "AS18403 FPT Telecom Company": 1,
+      "AS2527 So-net Service": 1,
+      "AS38266 Vodafone Idea Ltd": 1,
+      "AS4766 KT": 1,
+      "AS9318 SK Broadband Co Ltd": 1,
+      "AS9622 Kurashiki Cable TV Corporation": 1,
+      "AS9644 SK Telecom": 2
     },
     "asncamp": {
       "AS132323 IRINN|youtube / video / t-golf-watch-recommend-2|PC": 1,
-      "AS38266 Vodafone Idea Ltd|youtube / video / t-golf-watch-recommend-2|PC": 1
+      "AS18403 FPT Telecom Company|chatgpt.com|모바일": 1,
+      "AS2527 So-net Service|youtube / comment / c-golf-ball-compare-all|PC": 1,
+      "AS38266 Vodafone Idea Ltd|youtube / video / t-golf-watch-recommend-2|PC": 1,
+      "AS4766 KT|chatgpt.com|PC": 1,
+      "AS9318 SK Broadband Co Ltd|chatgpt.com|모바일": 1,
+      "AS9622 Kurashiki Cable TV Corporation|youtube / comment / c-golf-ball-compare-all|PC": 1,
+      "AS9644 SK Telecom|youtube / video / t-golf-bag-recommend-1|PC": 2
     },
     "bot": {
-      "ChatGPT-User|/": 2,
+      "ChatGPT-User|/": 9,
+      "ChatGPT-User|/c/rangefinder": 1,
       "ChatGPT-User|/g/putter-recommend": 1,
+      "ChatGPT-User|/g/rangefinder-recommend": 1,
+      "ChatGPT-User|/p/callaway-opti-grip-glove": 1,
       "ChatGPT-User|/p/garmin-approach-r50": 1,
       "ChatGPT-User|/p/odyssey-trtl-max-s2s-putter": 1,
+      "ChatGPT-User|/p/srixon-zx5mk2-iron": 1,
+      "ChatGPT-User|/p/taylormade-tp5-ball": 1,
       "ChatGPT-User|/qa/golf-ball-recommend": 1,
+      "ChatGPT-User|/vs/garmin-approach-s70-vs-voicecaddie-t13-pro": 1,
       "ChatGPT-User|/vs/odyssey-aione-tripletrack-putter-vs-ping-shea-putter": 1,
       "GPTBot|/sitemap.xml": 1,
-      "Googlebot|/robots.txt": 1,
+      "Googlebot|/robots.txt": 4,
+      "Googlebot|/sitemap.xml": 1,
       "OAI-SearchBot|/": 1,
-      "OAI-SearchBot|/c/bag": 3,
-      "OAI-SearchBot|/c/ball": 5,
-      "OAI-SearchBot|/c/driver": 2,
+      "OAI-SearchBot|/c/bag": 9,
+      "OAI-SearchBot|/c/ball": 6,
+      "OAI-SearchBot|/c/driver": 5,
       "OAI-SearchBot|/c/glove": 1,
       "OAI-SearchBot|/c/gps": 1,
-      "OAI-SearchBot|/c/iron": 3,
-      "OAI-SearchBot|/c/launch": 2,
+      "OAI-SearchBot|/c/iron": 7,
+      "OAI-SearchBot|/c/launch": 5,
       "OAI-SearchBot|/c/practice": 1,
-      "OAI-SearchBot|/c/putter": 3,
-      "OAI-SearchBot|/c/rangefinder": 3,
-      "OAI-SearchBot|/c/shoes": 7,
+      "OAI-SearchBot|/c/putter": 7,
+      "OAI-SearchBot|/c/rangefinder": 6,
+      "OAI-SearchBot|/c/shoes": 14,
+      "OAI-SearchBot|/c/utility": 1,
       "OAI-SearchBot|/c/wedge": 1,
-      "OAI-SearchBot|/g/driver-recommend-2026": 3,
+      "OAI-SearchBot|/c/wood": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 6,
       "OAI-SearchBot|/g/driver-recommend-2026-advanced": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-beginner": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
       "OAI-SearchBot|/g/fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend-advanced": 1,
       "OAI-SearchBot|/g/fairway-wood-recommend-beginner": 1,
-      "OAI-SearchBot|/g/golf-bag-recommend": 2,
-      "OAI-SearchBot|/g/golf-ball-compare": 2,
+      "OAI-SearchBot|/g/golf-bag-recommend": 5,
+      "OAI-SearchBot|/g/golf-ball-compare": 5,
       "OAI-SearchBot|/g/golf-ball-compare-advanced": 1,
       "OAI-SearchBot|/g/golf-ball-compare-beginner": 1,
-      "OAI-SearchBot|/g/golf-gift-guide-2026": 3,
+      "OAI-SearchBot|/g/golf-ball-compare-pro": 1,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 6,
       "OAI-SearchBot|/g/golf-glove-recommend": 1,
       "OAI-SearchBot|/g/golf-shoes-recommend": 2,
       "OAI-SearchBot|/g/golf-watch-recommend": 1,
       "OAI-SearchBot|/g/golf-watch-recommend-beginner": 1,
-      "OAI-SearchBot|/g/iron-recommend": 4,
+      "OAI-SearchBot|/g/golf-watch-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/iron-recommend": 6,
       "OAI-SearchBot|/g/iron-recommend-advanced": 1,
+      "OAI-SearchBot|/g/iron-recommend-beginner": 1,
+      "OAI-SearchBot|/g/iron-recommend-intermediate": 1,
       "OAI-SearchBot|/g/iron-recommend-pro": 1,
-      "OAI-SearchBot|/g/launch-monitor-recommend": 3,
-      "OAI-SearchBot|/g/practice-gear-recommend": 3,
+      "OAI-SearchBot|/g/launch-monitor-recommend": 6,
+      "OAI-SearchBot|/g/launch-monitor-recommend-beginner": 1,
+      "OAI-SearchBot|/g/practice-gear-recommend": 6,
       "OAI-SearchBot|/g/practice-gear-recommend-beginner": 1,
-      "OAI-SearchBot|/g/putter-recommend": 3,
+      "OAI-SearchBot|/g/putter-recommend": 4,
+      "OAI-SearchBot|/g/putter-recommend-advanced": 1,
       "OAI-SearchBot|/g/putter-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend-intermediate": 1,
       "OAI-SearchBot|/g/putter-recommend-pro": 1,
-      "OAI-SearchBot|/g/rangefinder-recommend": 4,
+      "OAI-SearchBot|/g/rangefinder-recommend": 7,
       "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
       "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/utility-recommend": 1,
       "OAI-SearchBot|/g/utility-recommend-beginner": 1,
+      "OAI-SearchBot|/g/wedge-recommend": 1,
+      "OAI-SearchBot|/g/wedge-recommend-advanced": 1,
       "OAI-SearchBot|/g/womens-driver-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-advanced": 1,
       "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-intermediate": 1,
       "OAI-SearchBot|/g/womens-driver-recommend-pro": 1,
       "OAI-SearchBot|/g/womens-fairway-wood-recommend": 1,
       "OAI-SearchBot|/g/womens-fairway-wood-recommend-advanced": 1,
-      "OAI-SearchBot|/g/womens-iron-recommend": 2,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend": 6,
+      "OAI-SearchBot|/g/womens-iron-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend-intermediate": 1,
       "OAI-SearchBot|/g/womens-shoes-recommend": 1,
       "OAI-SearchBot|/g/womens-shoes-recommend-beginner": 1,
       "OAI-SearchBot|/g/womens-utility-recommend": 1,
       "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/p/finecaddie-upl2000": 1,
       "OAI-SearchBot|/p/odyssey-s2s-tri-hot-rossie-sb-putter": 1,
       "OAI-SearchBot|/p/odyssey-trtl-max-s2s-putter": 1,
       "OAI-SearchBot|/p/xxio-prime-re6-women-fairway": 1,
+      "OAI-SearchBot|/qa/golf-bag-stand-vs-caddie": 1,
       "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
       "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
-      "OAI-SearchBot|/robots.txt": 4,
+      "OAI-SearchBot|/qa/golf-swing-analyzer-beginner": 1,
+      "OAI-SearchBot|/qa/laser-rangefinder-slope": 1,
+      "OAI-SearchBot|/robots.txt": 8,
+      "PerplexityBot|/g/rangefinder-recommend": 1,
+      "PerplexityBot|/p/callaway-quantum-max-iron": 1,
+      "PerplexityBot|/robots.txt": 2,
       "Yeti|/": 1,
       "bingbot|/": 1,
+      "bingbot|/c/bag": 1,
+      "bingbot|/c/ball": 2,
       "bingbot|/c/rangefinder": 1,
       "bingbot|/g/rangefinder-recommend": 1,
       "bingbot|/g/womens-driver-recommend-beginner": 1,
+      "bingbot|/g/womens-utility-recommend-advanced": 1,
+      "bingbot|/p/apex-7iron-short-trainer": 1,
       "bingbot|/p/callaway-warbird": 1,
+      "bingbot|/p/cleveland-smartsole-fullface-wedge": 1,
       "bingbot|/p/inbirdie-swing-plus": 1,
+      "bingbot|/p/mizuno-jpx923-forged-iron": 1,
+      "bingbot|/p/mizuno-jpx923-wedge": 1,
+      "bingbot|/p/mizuno-jpx925-forged-iron": 1,
+      "bingbot|/p/orange-whip-trainer": 1,
       "bingbot|/p/pgm-warmup-power-trainer": 1,
       "bingbot|/p/ping-gle4-women-fairway": 1,
+      "bingbot|/p/scotty-cameron-phantom-2026": 2,
       "bingbot|/p/srixon-zforged2-iron": 1,
-      "bingbot|/sitemap-products.xml": 1,
+      "bingbot|/p/xxio-primeroyal6-women-iron": 1,
+      "bingbot|/robots.txt": 2,
+      "bingbot|/sitemap-products.xml": 2,
+      "bingbot|/sitemap.xml": 1,
       "bingbot|/vs/callaway-paradym-driver-vs-ping-g440-driver": 1,
+      "bingbot|/vs/callaway-roguest-women-hybrid-vs-taylormade-qi35maxlite-women-hybrid": 1,
       "bingbot|/vs/mizuno-jpxs40-women-iron-vs-mizuno-jpxq-women-iron": 1,
       "bingbot|/vs/odyssey-ai-one-putter-vs-odyssey-aidual-s2s-putter": 1,
+      "bingbot|/vs/taylormade-sim2max-women-driver-vs-taylormade-qi35-maxlite-women-driver": 1,
       "bingbot|/vs/taylormade-tp5-ball-vs-srixon-z-star": 1
     },
     "cty": {
-      "IN": 2
+      "IN": 2,
+      "JP": 2,
+      "KR": 4,
+      "VN": 1
+    },
+    "depth": {
+      "/c/bag|첫 화면": 1,
+      "/p/callaway-opti-grip-glove|25%": 1,
+      "/p/rookierookie-swing-brush|첫 화면": 1
     },
     "dev": {
-      "PC": 2
+      "PC": 7,
+      "모바일": 2
     },
     "hour": {
+      "14": 1,
+      "15": 3,
+      "18": 2,
+      "23": 1,
       "07": 2
     },
     "landdev": {
-      "/g|PC|외부": 2
+      "/c|모바일|외부": 1,
+      "/g|PC|외부": 6,
+      "/p|PC|외부": 1,
+      "/p|모바일|외부": 1
+    },
+    "out": {
+      "/c/bag|ping-hoofer-stand": 1,
+      "/c/bag|sunmountain-h2no-stand": 1
+    },
+    "outact": {
+      "조작 후|캠페인: chatgpt.com": 2
+    },
+    "outcamp": {
+      "chatgpt.com|ping-hoofer-stand": 1,
+      "chatgpt.com|sunmountain-h2no-stand": 1
+    },
+    "outdev": {
+      "/c|모바일|결론 표": 2
+    },
+    "outdevx": {
+      "/c|모바일|외부": 2
+    },
+    "outref": {
+      "캠페인: chatgpt.com": 2
+    },
+    "pos": {
+      "결론 표": 2
     },
     "pv": {
-      "/g/golf-watch-recommend": 2
+      "/c/bag": 1,
+      "/g/golf-bag-recommend": 2,
+      "/g/golf-ball-compare": 2,
+      "/g/golf-watch-recommend": 2,
+      "/p/callaway-opti-grip-glove": 1,
+      "/p/rookierookie-swing-brush": 1
+    },
+    "pvprice": {
+      "가격 보임|/p/callaway-opti-grip-glove": 1,
+      "가격 보임|/p/rookierookie-swing-brush": 1
     },
     "ref": {
-      "캠페인: youtube": 2
+      "캠페인: chatgpt.com": 3,
+      "캠페인: youtube": 6
     },
     "refland": {
+      "캠페인: chatgpt.com|/c/bag": 1,
+      "캠페인: chatgpt.com|/p/callaway-opti-grip-glove": 1,
+      "캠페인: chatgpt.com|/p/rookierookie-swing-brush": 1,
+      "캠페인: youtube|/g/golf-bag-recommend": 2,
+      "캠페인: youtube|/g/golf-ball-compare": 2,
       "캠페인: youtube|/g/golf-watch-recommend": 2
     },
     "refurl": {
+      "chatgpt.com": 3,
+      "youtube / comment / c-golf-ball-compare-all": 2,
+      "youtube / video / t-golf-bag-recommend-1": 2,
       "youtube / video / t-golf-watch-recommend-2": 2
     },
     "seen": {
-      "/g/golf-watch-recommend": 2
+      "/c/bag": 1,
+      "/g/golf-bag-recommend": 2,
+      "/g/golf-ball-compare": 2,
+      "/g/golf-watch-recommend": 2,
+      "/p/callaway-opti-grip-glove": 1
     },
     "seendev": {
-      "/g|PC": 2
+      "/c|모바일": 1,
+      "/g|PC": 6,
+      "/p|PC": 1
     },
     "seenpos": {
-      "결론 표": 2
+      "결론 표": 7,
+      "상품 페이지": 1
     },
     "seenref": {
-      "캠페인: youtube": 2
+      "캠페인: chatgpt.com": 2,
+      "캠페인: youtube": 6
     },
     "skip": {
       "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 3
     },
+    "stay": {
+      "/c/bag|30초~1분": 1,
+      "/p/callaway-opti-grip-glove|10초 미만": 1,
+      "/p/rookierookie-swing-brush|10초 미만": 1
+    },
+    "stayout": {
+      "/c|모바일|30초~1분|이동함": 1,
+      "/p|PC|10초 미만|이동 없음": 1,
+      "/p|모바일|10초 미만|이동 없음": 1
+    },
     "visit": {
-      "/g/golf-watch-recommend": 2
+      "/c/bag": 1,
+      "/g/golf-bag-recommend": 2,
+      "/g/golf-ball-compare": 2,
+      "/g/golf-watch-recommend": 2,
+      "/p/callaway-opti-grip-glove": 1,
+      "/p/rookierookie-swing-brush": 1
     },
     "xpv": {
-      "/g/golf-watch-recommend": 2
+      "/c/bag": 1,
+      "/g/golf-bag-recommend": 2,
+      "/g/golf-ball-compare": 2,
+      "/g/golf-watch-recommend": 2,
+      "/p/callaway-opti-grip-glove": 1,
+      "/p/rookierookie-swing-brush": 1
     },
     "ytbot": {
+      "youtube / video / t-golf-bag-recommend-1": 2,
       "youtube / video / t-golf-watch-recommend-2": 2
     },
     "ytbotland": {
-      "/g|PC": 2
+      "/g|PC": 4
     }
   },
-  "journey": []
+  "journey": [
+    {
+      "hour": "23",
+      "pid": "sunmountain-h2no-stand",
+      "page": "/c/bag",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/c/bag",
+      "trail": "/c/bag",
+      "steps": 1,
+      "secs": 47,
+      "dev": "모바일",
+      "pos": "결론 표"
+    },
+    {
+      "hour": "23",
+      "pid": "ping-hoofer-stand",
+      "page": "/c/bag",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/c/bag",
+      "trail": "/c/bag",
+      "steps": 1,
+      "secs": 186,
+      "dev": "모바일",
+      "pos": "결론 표"
+    }
+  ]
 }
