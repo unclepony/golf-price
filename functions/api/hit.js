@@ -111,6 +111,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (skip) {
     const sb = await request.json().catch(() => null);
     if (sb?.t === 'pv' && sb.v) waitUntil(env.CLICKS.prepare('INSERT INTO stats (day, kind, k, n) VALUES (?1, ?2, ?3, 1) ON CONFLICT(day, kind, k) DO UPDATE SET n = n + 1').bind(day(), 'skip', skip).run().catch(() => {}));
+    // 2026-12-09 낮 관제탑: 걸러진 방문의 쿠팡 클릭도 이유별 횟수만 센다(skipout). 쿠팡 API 클릭 41 중 사이트 기록 22 — 빠진 몫이 이 필터인지 가리려고. 외부 합계에는 넣지 않는다.
+    else if (sb?.t === 'out') waitUntil(env.CLICKS.prepare('INSERT INTO stats (day, kind, k, n) VALUES (?1, ?2, ?3, 1) ON CONFLICT(day, kind, k) DO UPDATE SET n = n + 1').bind(day(), 'skipout', skip).run().catch(() => {}));
     return done;
   }
   const raw = await request.text();
