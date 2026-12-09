@@ -1,0 +1,27 @@
+[
+ {
+  "id": "pxg-0311xp-gen8-iron",
+  "category": "iron",
+  "name": "PXG 0311XP GEN8 아이언 세트",
+  "query": "PXG 0311XP GEN8 아이언 세트",
+  "must": ["pxg", "0311xp"],
+  "mustAny": ["젠8", "gen8"],
+  "exclude": ["낱개","단품","여성","레이디","중고","병행","헤드만","샤프트만","시타","헤드커버","드라이버","우드","유틸","웨지","퍼터","모음","풀세트","좌타","왼손","젠7","gen7"],
+  "summary": "PXG 8세대(GEN8) 0311 아이언 가운데 비거리·관용성에 맞춘 XP(Extreme Performance) 모델입니다. 국내 공식 수입사 (주)카네가 2026년 1월 출시했고, 0311 GEN8 라인업은 T·P·XP 세 가지입니다. PXG 는 연철(8620) 단조 몸체에 얇은 페이스와 내부 충전재(QuantumCOR)를 쓰고, 헤드 힐·토 쪽에 무게추를 둬 관용성을 높였다고 소개합니다. 연결된 쿠팡 판매글은 블랙 마감 6개 구성입니다.",
+  "points": ["GEN8(2026) 0311 시리즈의 거리·관용성형", "단조 몸체 + 얇은 페이스·내부 충전", "GEN7 0311XP 의 후속"],
+  "guidePick": {
+   "role": "프리미엄 거리형 최신",
+   "forWhom": "단조 손맛에 비거리·관용성을 함께 원하는 중급 골퍼",
+   "short": "GEN8 거리형",
+   "plus": "비거리·관용성",
+   "minus": "가격 높음",
+   "pros": ["GEN8 세 모델 중 헤드가 가장 크고 너그러움", "단조 몸체의 부드러운 타감"],
+   "cons": ["가격대 높음", "6개 구성 — 필요한 번호 확인"],
+   "scores": [4, 4, 3, 2],
+   "specs": ["대형 헤드(내부 충전)", "6개(블랙)", "판매처 확인"],
+   "verdict": "GEN7 0311XP 의 후속. 멀리 가고 너그러운 프리미엄 단조 세트",
+   "skill": "중급"
+  },
+  "sources": ["https://pxg.com/products/gen8-irons", "https://www.pxg.com/blogs/the-range/golf-iron-buying-guide", "https://golfbusinessnews.com/news/new-products/pxg-introduces-0311-gen8-irons/"]
+ }
+]

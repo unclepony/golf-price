@@ -27,7 +27,7 @@
     "ball": "2026-12-08",
     "wood": "2026-12-07",
     "utility": "2026-12-07",
-    "iron": "2026-12-06",
+    "iron": "2026-12-09",
     "putter": "2026-12-08",
     "rangefinder": "2026-12-08",
     "gps": "2026-12-08",
@@ -69,6 +69,8 @@
     "ping-shea-putter": 3,
     "ping-scottsdale-anser4-putter": 3,
     "voicecaddie-sl3": 3,
-    "titleist-gts2-driver": 3
+    "titleist-gts2-driver": 3,
+    "ping-g430-iron": 2,
+    "xxio13-iron": 2
   }
 }
