@@ -3595,8 +3595,8 @@
       "d": "2026-12-04"
     },
     "/p/srixon-zxiu-utility": {
-      "h": "30d4c9878d8f5a6a",
-      "d": "2026-12-04"
+      "h": "b0639b7b617b273d",
+      "d": "2026-12-10"
     },
     "/p/yamaha-drivestar-hybrid": {
       "h": "a29c4a412f863461",
@@ -4631,11 +4631,11 @@
       "d": "2026-12-10"
     },
     "/p/taylormade-qi4d-tour-fairway": {
-      "h": "1d9832094a488975",
+      "h": "2355c81b6d9c8327",
       "d": "2026-12-10"
     },
     "/p/callaway-quantum-ti-fairway": {
-      "h": "32fce022d9c1093d",
+      "h": "0f939d48198764a0",
       "d": "2026-12-10"
     },
     "/c/driver": {
@@ -4647,7 +4647,7 @@
       "d": "2026-12-10"
     },
     "/c/utility": {
-      "h": "3da563f2a0a4fb2b",
+      "h": "63db535843ba039c",
       "d": "2026-12-10"
     },
     "/c/iron": {
@@ -4703,8 +4703,8 @@
       "d": "2026-12-10"
     },
     "/g/utility-recommend": {
-      "h": "c0ca495e83fa3d73",
-      "d": "2026-12-09"
+      "h": "24c51433f1366787",
+      "d": "2026-12-10"
     },
     "/g/womens-fairway-wood-recommend": {
       "h": "78424f15d54c01cc",
@@ -4819,8 +4819,8 @@
       "d": "2026-12-04"
     },
     "/g/utility-recommend-pro": {
-      "h": "6ac7fe81e517647b",
-      "d": "2026-12-07"
+      "h": "af90ed0948dcde3b",
+      "d": "2026-12-10"
     },
     "/g/womens-fairway-wood-recommend-beginner": {
       "h": "7745d1195edb00b0",
@@ -5023,7 +5023,7 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "1e0b1ebc97c25945",
+      "h": "9fa792635eeb3a4a",
       "d": "2026-12-10"
     },
     "/about": {
@@ -6598,11 +6598,6 @@
       "d": "2026-12-09"
     },
     {
-      "url": "/g/utility-recommend",
-      "kind": "updated",
-      "d": "2026-12-09"
-    },
-    {
       "url": "/g/womens-fairway-wood-recommend",
       "kind": "updated",
       "d": "2026-12-09"
@@ -6823,22 +6818,7 @@
       "d": "2026-12-10"
     },
     {
-      "url": "/p/taylormade-qi4d-tour-fairway",
-      "kind": "new",
-      "d": "2026-12-10"
-    },
-    {
-      "url": "/p/callaway-quantum-ti-fairway",
-      "kind": "new",
-      "d": "2026-12-10"
-    },
-    {
       "url": "/c/wood",
-      "kind": "updated",
-      "d": "2026-12-10"
-    },
-    {
-      "url": "/c/utility",
       "kind": "updated",
       "d": "2026-12-10"
     },
@@ -6859,6 +6839,36 @@
     },
     {
       "url": "/g/fairway-wood-recommend-pro",
+      "kind": "updated",
+      "d": "2026-12-10"
+    },
+    {
+      "url": "/p/srixon-zxiu-utility",
+      "kind": "updated",
+      "d": "2026-12-10"
+    },
+    {
+      "url": "/p/taylormade-qi4d-tour-fairway",
+      "kind": "updated",
+      "d": "2026-12-10"
+    },
+    {
+      "url": "/p/callaway-quantum-ti-fairway",
+      "kind": "updated",
+      "d": "2026-12-10"
+    },
+    {
+      "url": "/c/utility",
+      "kind": "updated",
+      "d": "2026-12-10"
+    },
+    {
+      "url": "/g/utility-recommend",
+      "kind": "updated",
+      "d": "2026-12-10"
+    },
+    {
+      "url": "/g/utility-recommend-pro",
       "kind": "updated",
       "d": "2026-12-10"
     },
