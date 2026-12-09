@@ -1,5 +1,0 @@
-[
- {"id":"flightscope-mevo-plus","query":"flightscope mevo plus","must":["mevo"],"mustAny":["플러스","plus","mevo+"],"exclude":["중고","케이스","거치대","파우치","필름","보호","충전기","케이블","리퍼","직구","병행","해외","미국","일본","스탠드","매트","tiga","템플릿","gen2","gen 2","range"]},
- {"id":"flightscope-mevo-gen2","query":"flightscope mevo gen2","must":["mevo"],"mustAny":["gen2","gen 2","젠2"],"exclude":["중고","케이스","거치대","파우치","필름","보호","충전기","케이블","리퍼","직구","병행","해외","미국","일본","스탠드","매트","tiga","템플릿","플러스","plus","mevo+","range"]},
- {"id":"flightscope-mevo-range","query":"flightscope mevo range","must":["mevo","range"],"exclude":["중고","케이스","거치대","파우치","필름","보호","충전기","케이블","리퍼","직구","병행","해외","미국","일본","스탠드","매트","tiga","템플릿"]}
-]
