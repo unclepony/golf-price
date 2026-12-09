@@ -1,6 +1,0 @@
-[
- {"id":"rapsodo-mlm","query":"랩소도 MLM 정품 런치모니터","must":["랩소도","mlm"],"exclude":["mlm2","2pro","중고","케이스","거치대","매트","직구","해외","관세"]},
- {"id":"voicecaddie-sc300i","query":"보이스캐디 SC300i 정품","must":["sc300"],"mustAny":["보이스캐디","스윙캐디","voicecaddie"],"exclude":["sc200","sc4","중고","케이스","거치대","매트","스티커","파우치","필름","충전기","리모컨","직구","병행","해외","일본","정규품","미국"]},
- {"id":"flightscope-mevo-gen2","query":"플라이트스코프 미보 젠2","must":[],"mustAny":["미보","mevo"],"exclude":["스탠드","거치대","케이스","파우치","매트","중고","직구","해외","tiga","플러스","mevo+","plus","range","레인지"]},
- {"id":"flightscope-mevo-plus","query":"플라이트스코프 정품 미보 플러스 런치모니터","must":[],"mustAny":["미보","mevo"],"exclude":["스탠드","거치대","케이스","파우치","매트","중고","직구","해외","tiga","gen2","젠2","range","레인지"]}
-]
