@@ -1,0 +1,44 @@
+[
+ {
+  "id": "callaway-full-toe-sp-wedge",
+  "category": "wedge",
+  "name": "캘러웨이 풀 토우 SP 웨지",
+  "query": "캘러웨이 풀토우 SP 웨지",
+  "must": ["웨지"],
+  "mustAny": ["풀토우", "풀 토우", "풀토", "풀 토", "full toe", "fulltoe"],
+  "exclude": ["중고","병행","직수입","헤드만","샤프트만","시타","헤드커버","커버만","드라이버","우드","유틸","아이언세트","아이언 세트","풀세트","퍼터","좌타","왼손","lefty","그립만","캐디백","골프백","여성","레이디","우먼","ladies","일본","낱개","해외","구매대행","sp+","sp 플러스","sp플러스","플래티넘","platinum","jaws","죠스","하이토","hi-toe","골프공","볼세트"],
+  "summary": "캘러웨이가 2026년 8월 발표하고 9월 4일 출시한 풀 페이스 그루브 웨지로, 오퍼스 SP 계열입니다. 그루브를 힐부터 토까지 넓힌 Spin Gen 2.0 페이스와 캘러웨이 웨지 가운데 가장 높은 무게중심을 내세웠고, 기본 샤프트는 다이나믹 골드 S200입니다(제조사 발표).",
+  "points": [
+   "힐~토 전체에 그루브를 새긴 풀 페이스(Spin Gen 2.0, 제조사 발표)",
+   "캘러웨이 웨지 중 가장 높은 무게중심 — 오퍼스 SP+ 보다 큰 스핀 포켓(제조사 발표)",
+   "기본 샤프트 다이나믹 골드 S200·그립 투어 벨벳(제조사 사양)"
+  ],
+  "guidePick": {
+   "role": "2026 캘러웨이 풀 페이스 웨지",
+   "forWhom": "페이스를 열어 치는 벙커·로브 샷이 많은 상급자",
+   "short": "풀 토우 SP",
+   "plus": "토 쪽까지 그루브",
+   "minus": "높은 가격",
+   "pros": [
+    "토 쪽에 맞아도 그루브가 있는 풀 페이스(제조사 발표)",
+    "높은 무게중심으로 낮은 탄도·스핀 설계(제조사 발표)",
+    "페이스를 여는 벙커·로브 샷에 맞춘 모양"
+   ],
+   "cons": [
+    "샌드·로브 로프트(54~60°) 위주",
+    "큰 헤드 모양이 낯설 수 있음",
+    "연결 상품 로프트는 판매처 확인"
+   ],
+   "scores": [5, 3, 4, 3],
+   "specs": ["TBD", "판매처 확인", "TBD"],
+   "verdict": "페이스를 열어 다양한 어프로치를 치는 상급자에게 맞습니다",
+   "skill": "프로"
+  },
+  "sources": [
+   "https://www.callawaygolf.com/press/callaway-golf-announces-new-full-toe-sp-wedge",
+   "https://www.callawaygolf.com/golf-clubs/wedges/wedges-2026-full-toe-sp-chrome.html",
+   "https://www.golfdigest.com/story/callaway-full-toe-sp-wedges-insights",
+   "https://www.fnnews.com/news/202609040914000097"
+  ]
+ }
+]
