@@ -871,8 +871,8 @@
       "d": "2026-12-08"
     },
     "/p/honma-tw747-putter": {
-      "h": "f1a38ad82744c788",
-      "d": "2026-12-08"
+      "h": "f10bc1ebca501177",
+      "d": "2026-12-11"
     },
     "/p/odyssey-aione-tripletrack-putter": {
       "h": "4fcfb81d58e59560",
@@ -2115,8 +2115,8 @@
       "d": "2026-11-30"
     },
     "/p/odyssey-aione-s2s-putter": {
-      "h": "cbaf271b0e4f3ea9",
-      "d": "2026-12-08"
+      "h": "d86500110e6f5194",
+      "d": "2026-12-11"
     },
     "/p/ping-tomcat14-putter": {
       "h": "992616f08620c594",
@@ -2391,8 +2391,8 @@
       "d": "2026-12-04"
     },
     "/p/odyssey-aidual-7-putter": {
-      "h": "ca1573b2bd3637ee",
-      "d": "2026-12-08"
+      "h": "11391ce8d34dbeea",
+      "d": "2026-12-11"
     },
     "/p/odyssey-aidual-halfball-putter": {
       "h": "cc069e371701c932",
@@ -2735,16 +2735,16 @@
       "d": "2026-12-08"
     },
     "/p/odyssey-aidual-jailbird-mini-putter": {
-      "h": "841f351a60c5361a",
-      "d": "2026-12-08"
+      "h": "d23f2129fc0247e1",
+      "d": "2026-12-11"
     },
     "/p/ping-scottsdale-tec-ketsch-onset-putter": {
       "h": "6211a7cae487200e",
       "d": "2026-12-08"
     },
     "/p/ping-b60-putter": {
-      "h": "2c3772bc52a00c6e",
-      "d": "2026-12-08"
+      "h": "6fd15fb1dfba02d6",
+      "d": "2026-12-11"
     },
     "/p/pxg-battle-ready2-bat-attack-putter": {
       "h": "00b669b7170d9a79",
@@ -3047,7 +3047,7 @@
       "d": "2026-12-11"
     },
     "/p/lab-mezz1-max-putter": {
-      "h": "948adddef9b29788",
+      "h": "00744c3927f894b4",
       "d": "2026-12-11"
     },
     "/p/lab-oz1i-putter": {
@@ -3447,16 +3447,16 @@
       "d": "2026-12-08"
     },
     "/p/odyssey-aione-giraffe-beam-putter": {
-      "h": "6aeff35c0b6498a9",
-      "d": "2026-12-08"
+      "h": "e77349f2d526c4e0",
+      "d": "2026-12-11"
     },
     "/p/odyssey-aione-s2s-max-putter": {
       "h": "767f2f717124dafd",
       "d": "2026-12-05"
     },
     "/p/taylormade-systm2-putter": {
-      "h": "fb4b7a8bab0ffc1d",
-      "d": "2026-12-08"
+      "h": "0784a5df737f8a5c",
+      "d": "2026-12-11"
     },
     "/p/ping-pld-milled-tyne4-putter": {
       "h": "b34f214506a99e67",
@@ -3635,8 +3635,8 @@
       "d": "2026-12-07"
     },
     "/p/cobra-3dp-grandsport35-putter": {
-      "h": "8e8260da95bf1ce0",
-      "d": "2026-12-08"
+      "h": "aeb2cee120135f5d",
+      "d": "2026-12-11"
     },
     "/p/volvik-bellows-candy": {
       "h": "56a0724553e5e776",
@@ -3819,8 +3819,8 @@
       "d": "2026-12-05"
     },
     "/p/odyssey-trtl-ch-putter": {
-      "h": "fa354c329ace481f",
-      "d": "2026-12-08"
+      "h": "a0970ac66194edf0",
+      "d": "2026-12-11"
     },
     "/p/odyssey-trtl-db-putter": {
       "h": "e41623b4c1fdda4d",
@@ -3999,8 +3999,8 @@
       "d": "2026-12-06"
     },
     "/p/odyssey-aidual-dw-putter": {
-      "h": "536804000f491323",
-      "d": "2026-12-08"
+      "h": "abd547d29a178b77",
+      "d": "2026-12-11"
     },
     "/p/taylormade-tp-reserve-b13-putter": {
       "h": "2b845c7a615bdb9c",
@@ -4315,12 +4315,12 @@
       "d": "2026-12-08"
     },
     "/p/ping-scottsdale-prime-tyne-c-putter": {
-      "h": "1a38f814fd74d20a",
-      "d": "2026-12-08"
+      "h": "e202fb5b2a1f989f",
+      "d": "2026-12-11"
     },
     "/p/ping-scottsdale-ds72-putter": {
-      "h": "8f7a08ad78e3ab7f",
-      "d": "2026-12-08"
+      "h": "b13438d944c4bc13",
+      "d": "2026-12-11"
     },
     "/p/taylormade-tp5-2026": {
       "h": "3f319bf58c7bb08b",
@@ -4735,7 +4735,15 @@
       "d": "2026-12-10"
     },
     "/p/callaway-full-toe-sp-wedge": {
-      "h": "2010c374f9a59701",
+      "h": "ba953454350226c0",
+      "d": "2026-12-11"
+    },
+    "/p/mizuno-jpxq2-women-putter": {
+      "h": "cff46710fd155faf",
+      "d": "2026-12-11"
+    },
+    "/p/cobra-3dp-tour-supernova-putter": {
+      "h": "d9137326385ca713",
       "d": "2026-12-11"
     },
     "/c/driver": {
@@ -4759,7 +4767,7 @@
       "d": "2026-12-11"
     },
     "/c/putter": {
-      "h": "62dfadd041e83fb3",
+      "h": "4eae1659dcbd7e54",
       "d": "2026-12-11"
     },
     "/c/ball": {
@@ -4835,8 +4843,8 @@
       "d": "2026-12-10"
     },
     "/g/putter-recommend": {
-      "h": "3e43c5eb1baeb526",
-      "d": "2026-12-09"
+      "h": "9fe101e4e6221193",
+      "d": "2026-12-11"
     },
     "/g/golf-shoes-recommend": {
       "h": "0e71dd64152934e0",
@@ -5039,8 +5047,8 @@
       "d": "2026-12-08"
     },
     "/g/putter-recommend-intermediate": {
-      "h": "5225de335c827a6c",
-      "d": "2026-12-08"
+      "h": "bd330eadd4557fb0",
+      "d": "2026-12-11"
     },
     "/g/putter-recommend-advanced": {
       "h": "be977eff97db559b",
@@ -5123,7 +5131,7 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "dcdb56c21de5ec93",
+      "h": "6efb8a72e59716f0",
       "d": "2026-12-11"
     },
     "/about": {
@@ -7156,11 +7164,6 @@
       "d": "2026-12-11"
     },
     {
-      "url": "/p/lab-mezz1-max-putter",
-      "kind": "updated",
-      "d": "2026-12-11"
-    },
-    {
       "url": "/p/lab-oz1i-putter",
       "kind": "updated",
       "d": "2026-12-11"
@@ -7226,22 +7229,12 @@
       "d": "2026-12-11"
     },
     {
-      "url": "/p/callaway-full-toe-sp-wedge",
-      "kind": "new",
-      "d": "2026-12-11"
-    },
-    {
       "url": "/c/iron",
       "kind": "updated",
       "d": "2026-12-11"
     },
     {
       "url": "/c/wedge",
-      "kind": "updated",
-      "d": "2026-12-11"
-    },
-    {
-      "url": "/c/putter",
       "kind": "updated",
       "d": "2026-12-11"
     },
@@ -7276,17 +7269,112 @@
       "d": "2026-12-11"
     },
     {
-      "url": "/",
-      "kind": "updated",
-      "d": "2026-12-11"
-    },
-    {
       "url": "/vs/fourteen-frz-wedge-vs-fourteen-rm4-wedge",
       "kind": "updated",
       "d": "2026-12-11"
     },
     {
       "url": "/vs/titleist-vokey-sm8-vs-fourteen-frz-wedge",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/honma-tw747-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/odyssey-aione-s2s-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/odyssey-aidual-7-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/odyssey-aidual-jailbird-mini-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/ping-b60-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/lab-mezz1-max-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/odyssey-aione-giraffe-beam-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/taylormade-systm2-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/cobra-3dp-grandsport35-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/odyssey-trtl-ch-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/odyssey-aidual-dw-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/ping-scottsdale-prime-tyne-c-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/ping-scottsdale-ds72-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/callaway-full-toe-sp-wedge",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/mizuno-jpxq2-women-putter",
+      "kind": "new",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/cobra-3dp-tour-supernova-putter",
+      "kind": "new",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/c/putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/g/putter-recommend",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/g/putter-recommend-intermediate",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/",
       "kind": "updated",
       "d": "2026-12-11"
     }
