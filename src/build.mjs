@@ -365,6 +365,9 @@ const listLd = (name, ids) => ({
 // 상품 쪽 구조화 자료(2026-11-22 관제탑): Product + Offer. 평점·리뷰는 넣지 않는다(없는 것을 지어내지 않음).
 // 가격은 화면에 보일 때(판매처 링크가 있고 최근 확인한 가격)만 offers 로 넣는다. <head> 에 들어가므로 콘텐츠 지문(본문 <main>)에는 영향이 없다.
 // 근거: ChatGPT 쇼핑·Bing 이 상품 선택 자료로 가격·설명 구조화 자료를 쓴다고 밝혔는데 상품 쪽에 Product 자료가 없었다.
+// 12/10 실험: 상품 id 글자 코드 합이 짝수인 상품만 구조화 자료에서 offers 를 뺀다(같은 사이트·같은 주 안의 반반 비교, sonnet 검토).
+// 분석 때 같은 식으로 나눈다: [...id].reduce((a, c) => a + c.codePointAt(0), 0) % 2 === 0 → 뺀 쪽. 끝내려면 이 함수가 false 를 돌려주게.
+const noOfferLd = (id) => [...id].reduce((a, c) => a + c.codePointAt(0), 0) % 2 === 0;
 const productLd = (p, hist) => {
   const sp = sellable(p.id) && !GONE[p.id] ? freshPrice(p.id) : null;
   const img = bigImage(imageOf(p.id, hist));
@@ -377,7 +380,11 @@ const productLd = (p, hist) => {
     ...(img ? { image: img } : {}),
     ...(p.summary ? { description: String(p.summary).slice(0, 300) } : {}),
     url: `${SITE_URL}/p/${p.id}`,
-    ...(sp ? { offers: { '@type': 'Offer', price: sp.won, priceCurrency: 'KRW', url: `${SITE_URL}/p/${p.id}`, seller: { '@type': 'Organization', name: '쿠팡' } } } : {}),
+    // 2026-12-10 저녁 관제탑 실험(#86 예정): offers(가격·판매자 '쿠팡')를 뺀다. 11/22 이 자료를 넣은 주부터 ChatGPT 손님의 상품 쪽 착지가
+    // 주 18 → 11 → 5 로 줄었는데 ChatGPT-User 의 상품 쪽 읽기는 16~32 로 그대로였다(홈기어도 13 → 1 → 3, 읽기 19~22).
+    // 가설(11/22 변경 묶음 중 하나 — 가격 상자 위로·고정 버튼과 섞임): 판매자가 쿠팡인 상품 자료가 답변 화면 쇼핑 카드로 쓰여 우리 쪽 링크가 덜 눌림.
+    // 되돌리기: git revert(또는 noOfferLd 가 false 를 돌려주게).
+    ...(sp && !noOfferLd(p.id) ? { offers: { '@type': 'Offer', price: sp.won, priceCurrency: 'KRW', url: `${SITE_URL}/p/${p.id}`, seller: { '@type': 'Organization', name: '쿠팡' } } } : {}),
   };
 };
 const ymd = (d) => (d ? d.replaceAll('-', '.') : '');
