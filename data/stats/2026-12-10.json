@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-10",
+  "saved": "2026-12-10T14:49+09:00",
+  "by": {
+    "act": {
+      "빙|/p/scotty-cameron-phantom-2026": 1,
+      "캠페인: chatgpt.com|/c/bag": 1,
+      "캠페인: chatgpt.com|/p/pikjju-balance-plate": 1,
+      "캠페인: chatgpt.com|/p/pxg-lightweight-carry-stand": 1,
+      "캠페인: chatgpt.com|/p/sunmountain-h2no-stand": 1
+    },
+    "asn": {
+      "AS12252 America Movil Peru S.A.C.": 1,
+      "AS45990 LG Uplus": 1,
+      "AS4766 Korea Telecom": 2,
+      "AS6147 INTEGRATEL PERÚ S.A.A.": 1,
+      "AS9524 Hyundai Autoever Corp.": 1
+    },
+    "asncamp": {
+      "AS12252 America Movil Peru S.A.C.|youtube / video / t-golf-bag-recommend-3|PC": 1,
+      "AS45990 LG Uplus|chatgpt.com|PC": 1,
+      "AS4766 Korea Telecom|chatgpt.com|모바일": 2,
+      "AS6147 INTEGRATEL PERÚ S.A.A.|youtube / video / t-golf-bag-recommend-3|PC": 1
+    },
+    "bot": {
+      "ChatGPT-User|/": 4,
+      "ChatGPT-User|/jp/prgr-super-egg-2026-driver": 1,
+      "ChatGPT-User|/p/bridgestone-v300-iron": 1,
+      "ChatGPT-User|/p/odyssey-tri-hot-5k-putter": 1,
+      "ChatGPT-User|/p/srixon-weatherproof-stand-2026": 1,
+      "GPTBot|/sitemap.xml": 1,
+      "Googlebot|/robots.txt": 1,
+      "OAI-SearchBot|/": 1,
+      "OAI-SearchBot|/c/bag": 4,
+      "OAI-SearchBot|/c/ball": 5,
+      "OAI-SearchBot|/c/driver": 5,
+      "OAI-SearchBot|/c/glove": 1,
+      "OAI-SearchBot|/c/gps": 1,
+      "OAI-SearchBot|/c/iron": 4,
+      "OAI-SearchBot|/c/launch": 4,
+      "OAI-SearchBot|/c/practice": 1,
+      "OAI-SearchBot|/c/putter": 3,
+      "OAI-SearchBot|/c/rangefinder": 4,
+      "OAI-SearchBot|/c/shoes": 6,
+      "OAI-SearchBot|/c/wedge": 1,
+      "OAI-SearchBot|/c/wood": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 4,
+      "OAI-SearchBot|/g/driver-recommend-2026-advanced": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026-beginner": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend-beginner": 1,
+      "OAI-SearchBot|/g/golf-bag-recommend": 3,
+      "OAI-SearchBot|/g/golf-ball-compare": 4,
+      "OAI-SearchBot|/g/golf-ball-compare-advanced": 1,
+      "OAI-SearchBot|/g/golf-ball-compare-beginner": 1,
+      "OAI-SearchBot|/g/golf-ball-compare-pro": 1,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 4,
+      "OAI-SearchBot|/g/golf-glove-recommend": 1,
+      "OAI-SearchBot|/g/golf-shoes-recommend": 1,
+      "OAI-SearchBot|/g/golf-watch-recommend": 1,
+      "OAI-SearchBot|/g/golf-watch-recommend-beginner": 1,
+      "OAI-SearchBot|/g/iron-recommend": 3,
+      "OAI-SearchBot|/g/iron-recommend-advanced": 1,
+      "OAI-SearchBot|/g/iron-recommend-beginner": 1,
+      "OAI-SearchBot|/g/iron-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/iron-recommend-pro": 1,
+      "OAI-SearchBot|/g/launch-monitor-recommend": 2,
+      "OAI-SearchBot|/g/practice-gear-recommend": 3,
+      "OAI-SearchBot|/g/practice-gear-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend": 2,
+      "OAI-SearchBot|/g/putter-recommend-advanced": 1,
+      "OAI-SearchBot|/g/putter-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/putter-recommend-pro": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend": 3,
+      "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/utility-recommend": 1,
+      "OAI-SearchBot|/g/utility-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-advanced": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend-advanced": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend": 4,
+      "OAI-SearchBot|/g/womens-iron-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/womens-shoes-recommend": 1,
+      "OAI-SearchBot|/g/womens-shoes-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-utility-recommend": 1,
+      "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/p/callaway-opti-grip-glove": 1,
+      "OAI-SearchBot|/p/callaway-quantum-ti-fairway": 1,
+      "OAI-SearchBot|/p/taylormade-qi4d-tour-fairway": 1,
+      "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
+      "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
+      "OAI-SearchBot|/qa/golf-swing-analyzer-beginner": 1,
+      "OAI-SearchBot|/qa/senior-golf-clubs-beginner": 1,
+      "OAI-SearchBot|/robots.txt": 4,
+      "PerplexityBot|/c/shoes": 1,
+      "PerplexityBot|/robots.txt": 1,
+      "bingbot|/c/rangefinder": 1,
+      "bingbot|/g/womens-driver-recommend-beginner": 1,
+      "bingbot|/p/callaway-quantum-maxos-hybrid": 1,
+      "bingbot|/p/callaway-warbird": 1,
+      "bingbot|/p/mizuno-mcraft-omoi6-putter": 1,
+      "bingbot|/p/onco-basic-swing-mat": 1,
+      "bingbot|/p/onoff-lp425-women-utility": 1,
+      "bingbot|/p/ping-tyne-h-putter": 1,
+      "bingbot|/p/pxg-mustang-zt-putter": 1,
+      "bingbot|/p/taylormade-gloire-women-rescue": 1,
+      "bingbot|/p/titleist-tsi1-driver": 1,
+      "bingbot|/p/xxio12-fairway": 1,
+      "bingbot|/p/xxio14-driver": 1,
+      "bingbot|/vs/bushnell-pro-x3-vs-nikon-coolshot-pro3": 1,
+      "bingbot|/vs/titleist-t100-iron-vs-titleist-t250-iron": 1
+    },
+    "cty": {
+      "KR": 4,
+      "PE": 2
+    },
+    "depth": {
+      "/c/bag|첫 화면": 1,
+      "/p/pikjju-balance-plate|25%": 1,
+      "/p/pikjju-balance-plate|첫 화면": 1,
+      "/p/pxg-lightweight-carry-stand|25%": 1,
+      "/p/scotty-cameron-phantom-2026|25%": 1,
+      "/p/sunmountain-h2no-stand|25%": 1
+    },
+    "dev": {
+      "PC": 4,
+      "모바일": 2
+    },
+    "hour": {
+      "10": 1,
+      "05": 2,
+      "07": 2,
+      "09": 1
+    },
+    "landdev": {
+      "/c|PC|외부": 1,
+      "/g|PC|외부": 2,
+      "/p|PC|외부": 1,
+      "/p|모바일|외부": 2
+    },
+    "nav": {
+      "/c/bag|/p/pxg-lightweight-carry-stand": 1,
+      "/p/pxg-lightweight-carry-stand|/p/sunmountain-h2no-stand": 1
+    },
+    "navpos": {
+      "본문|/p→/p": 1,
+      "상품 목록|/c→/p": 1
+    },
+    "out": {
+      "/c/bag|sunmountain-h2no-stand": 1,
+      "/p/pikjju-balance-plate|pikjju-balance-plate": 1
+    },
+    "outact": {
+      "조작 후|캠페인: chatgpt.com": 2
+    },
+    "outcamp": {
+      "chatgpt.com|pikjju-balance-plate": 1,
+      "chatgpt.com|sunmountain-h2no-stand": 1
+    },
+    "outdev": {
+      "/c|PC|결론 표": 1,
+      "/p|모바일|상품 페이지": 1
+    },
+    "outdevx": {
+      "/c|PC|외부": 1,
+      "/p|모바일|외부": 1
+    },
+    "outref": {
+      "캠페인: chatgpt.com": 2
+    },
+    "pos": {
+      "결론 표": 1,
+      "상품 페이지": 1
+    },
+    "pv": {
+      "/c/bag": 1,
+      "/g/golf-bag-recommend": 2,
+      "/p/pikjju-balance-plate": 2,
+      "/p/pxg-lightweight-carry-stand": 1,
+      "/p/scotty-cameron-phantom-2026": 1,
+      "/p/sunmountain-h2no-stand": 1
+    },
+    "pvprice": {
+      "가격 보임|/p/pikjju-balance-plate": 2,
+      "가격 보임|/p/pxg-lightweight-carry-stand": 1,
+      "가격 보임|/p/sunmountain-h2no-stand": 1,
+      "링크 없음|/p/scotty-cameron-phantom-2026": 1
+    },
+    "ref": {
+      "빙": 1,
+      "캠페인: chatgpt.com": 3,
+      "캠페인: youtube": 2
+    },
+    "refland": {
+      "빙|/p/scotty-cameron-phantom-2026": 1,
+      "캠페인: chatgpt.com|/c/bag": 1,
+      "캠페인: chatgpt.com|/p/pikjju-balance-plate": 2,
+      "캠페인: youtube|/g/golf-bag-recommend": 2
+    },
+    "refurl": {
+      "chatgpt.com": 3,
+      "youtube / video / t-golf-bag-recommend-3": 2
+    },
+    "seen": {
+      "/c/bag": 1,
+      "/g/golf-bag-recommend": 2,
+      "/p/pikjju-balance-plate": 1,
+      "/p/pxg-lightweight-carry-stand": 1,
+      "/p/scotty-cameron-phantom-2026": 1,
+      "/p/sunmountain-h2no-stand": 1
+    },
+    "seendev": {
+      "/c|PC": 1,
+      "/g|PC": 2,
+      "/p|PC": 3,
+      "/p|모바일": 1
+    },
+    "seenpos": {
+      "결론 표": 3,
+      "상품 페이지": 3,
+      "소모품 상자": 1
+    },
+    "seenref": {
+      "빙": 1,
+      "캠페인: chatgpt.com": 4,
+      "캠페인: youtube": 2
+    },
+    "skip": {
+      "내부(관리자 브라우저)": 2,
+      "데이터센터 AS14618 Amazon Data Services Northern": 2,
+      "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 3,
+      "데이터센터 AS32934 Meta Platforms Ireland Limited": 1
+    },
+    "skipout": {
+      "내부(관리자 브라우저)": 1
+    },
+    "stay": {
+      "/c/bag|10초 미만": 1,
+      "/p/pikjju-balance-plate|10초 미만": 2,
+      "/p/pxg-lightweight-carry-stand|10~30초": 1,
+      "/p/scotty-cameron-phantom-2026|10~30초": 1,
+      "/p/sunmountain-h2no-stand|1~3분": 1
+    },
+    "stayout": {
+      "/c|PC|10초 미만|이동함": 1,
+      "/p|PC|10~30초|이동 없음": 2,
+      "/p|PC|1~3분|이동 없음": 1,
+      "/p|모바일|10초 미만|이동 없음": 1,
+      "/p|모바일|10초 미만|이동함": 1
+    },
+    "visit": {
+      "/c/bag": 1,
+      "/g/golf-bag-recommend": 2,
+      "/p/pikjju-balance-plate": 2,
+      "/p/scotty-cameron-phantom-2026": 1
+    },
+    "xpv": {
+      "/c/bag": 1,
+      "/g/golf-bag-recommend": 2,
+      "/p/pikjju-balance-plate": 2,
+      "/p/pxg-lightweight-carry-stand": 1,
+      "/p/scotty-cameron-phantom-2026": 1,
+      "/p/sunmountain-h2no-stand": 1
+    },
+    "ytbot": {
+      "youtube / video / t-golf-bag-recommend-3": 2
+    },
+    "ytbotland": {
+      "/g|PC": 2
+    }
+  },
+  "journey": [
+    {
+      "hour": "05",
+      "pid": "pikjju-balance-plate",
+      "page": "/p/pikjju-balance-plate",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/p/pikjju-balance-plate",
+      "trail": "/p/pikjju-balance-plate",
+      "steps": 1,
+      "secs": 5,
+      "dev": "모바일",
+      "pos": "상품 페이지"
+    },
+    {
+      "hour": "09",
+      "pid": "sunmountain-h2no-stand",
+      "page": "/c/bag",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/c/bag",
+      "trail": "/c/bag",
+      "steps": 1,
+      "secs": 4,
+      "dev": "PC",
+      "pos": "결론 표"
+    }
+  ]
+}
