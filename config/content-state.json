@@ -447,8 +447,8 @@
       "d": "2026-12-07"
     },
     "/p/ping-i525-iron": {
-      "h": "b5d9207e8b22977b",
-      "d": "2026-12-11"
+      "h": "5b96af5af328cf95",
+      "d": "2026-12-12"
     },
     "/p/srixon-zxi5-iron": {
       "h": "c32d7f88ef1ece6f",
@@ -511,12 +511,12 @@
       "d": "2026-11-22"
     },
     "/p/bridgestone-v300-women-iron": {
-      "h": "db25ac1f75fdf61a",
-      "d": "2026-12-11"
+      "h": "93cf75213c0c2a69",
+      "d": "2026-12-12"
     },
     "/p/honma-aizu-women-iron": {
-      "h": "e8b8b8d91a7ed7f8",
-      "d": "2026-12-11"
+      "h": "bac90f7b8f8c8b09",
+      "d": "2026-12-12"
     },
     "/p/taylormade-p790-women-iron": {
       "h": "1e6a2d383cba87f3",
@@ -1995,8 +1995,8 @@
       "d": "2026-11-28"
     },
     "/p/bridgestone-v300x-women-iron": {
-      "h": "43d8a62f8fbe29a5",
-      "d": "2026-12-11"
+      "h": "0b76f24b68206856",
+      "d": "2026-12-12"
     },
     "/p/prgr-superegg-women-iron": {
       "h": "2af8cbad2609159a",
@@ -2295,8 +2295,8 @@
       "d": "2026-11-30"
     },
     "/p/honma-beres10-women-iron": {
-      "h": "ffbbaa072d4ebbbb",
-      "d": "2026-12-11"
+      "h": "d9f80b510f9d9dbc",
+      "d": "2026-12-12"
     },
     "/p/majesty-prestigio13-women-iron": {
       "h": "1d57e52e959a86de",
@@ -2651,8 +2651,8 @@
       "d": "2026-12-04"
     },
     "/p/honma-beres09-women-iron": {
-      "h": "21a3cf773a71dbc1",
-      "d": "2026-12-11"
+      "h": "10715a9a202057c9",
+      "d": "2026-12-12"
     },
     "/p/honma-twgs-women-iron": {
       "h": "ada5d6cfb3964342",
@@ -4763,8 +4763,8 @@
       "d": "2026-12-10"
     },
     "/c/iron": {
-      "h": "42b8eff05b3ad78c",
-      "d": "2026-12-11"
+      "h": "336eb8eb6d078975",
+      "d": "2026-12-12"
     },
     "/c/wedge": {
       "h": "e186d4906b7a8c25",
@@ -4875,8 +4875,8 @@
       "d": "2026-12-11"
     },
     "/g/womens-iron-recommend": {
-      "h": "f3eda0dd5ace5482",
-      "d": "2026-12-11"
+      "h": "79ab64f99614982e",
+      "d": "2026-12-12"
     },
     "/g/womens-shoes-recommend": {
       "h": "6adead835ac49b9a",
@@ -5119,8 +5119,8 @@
       "d": "2026-12-09"
     },
     "/g/womens-iron-recommend-advanced": {
-      "h": "cafc87ef5e2de8e5",
-      "d": "2026-12-11"
+      "h": "c68c29d6a043bafc",
+      "d": "2026-12-12"
     },
     "/g/womens-iron-recommend-pro": {
       "h": "4ac92869a5904ac2",
@@ -5135,8 +5135,8 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "1c8acc9b61313abb",
-      "d": "2026-12-11"
+      "h": "91cd1cc0a03fcc69",
+      "d": "2026-12-12"
     },
     "/about": {
       "h": "2017092cc610983a",
@@ -5987,5 +5987,56 @@
       "d": "2026-10-19"
     }
   },
-  "pending": []
+  "pending": [
+    {
+      "url": "/p/ping-i525-iron",
+      "kind": "updated",
+      "d": "2026-12-12"
+    },
+    {
+      "url": "/p/bridgestone-v300-women-iron",
+      "kind": "updated",
+      "d": "2026-12-12"
+    },
+    {
+      "url": "/p/honma-aizu-women-iron",
+      "kind": "updated",
+      "d": "2026-12-12"
+    },
+    {
+      "url": "/p/bridgestone-v300x-women-iron",
+      "kind": "updated",
+      "d": "2026-12-12"
+    },
+    {
+      "url": "/p/honma-beres10-women-iron",
+      "kind": "updated",
+      "d": "2026-12-12"
+    },
+    {
+      "url": "/p/honma-beres09-women-iron",
+      "kind": "updated",
+      "d": "2026-12-12"
+    },
+    {
+      "url": "/c/iron",
+      "kind": "updated",
+      "d": "2026-12-12"
+    },
+    {
+      "url": "/g/womens-iron-recommend",
+      "kind": "updated",
+      "d": "2026-12-12"
+    },
+    {
+      "url": "/g/womens-iron-recommend-advanced",
+      "kind": "updated",
+      "d": "2026-12-12"
+    },
+    {
+      "url": "/",
+      "kind": "updated",
+      "d": "2026-12-12"
+    }
+  ]
 }
