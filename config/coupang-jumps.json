@@ -1,15 +1,27 @@
 {
   "_설명": "src/prices/coupang-refresh.mjs 가 관리한다. 상품 id → { price: 1.5배 넘게 튄 API 값(반영 보류), held: 그때 유지한 직전 값, first: 처음 본 날, last: 마지막으로 본 날 }. 다음 날 이후 같은 값이 다시 나오면 반영하고 지운다.",
   "footjoy-tropicool-glove": {
-    "price": 18900,
+    "price": 15650,
     "held": 29550,
-    "first": "2026-12-09",
-    "last": "2026-12-09"
+    "first": "2026-12-11",
+    "last": "2026-12-11"
   },
   "ua-phantom-fore-boa-shoes": {
     "price": 199200,
     "held": 107900,
     "first": "2026-12-10",
     "last": "2026-12-10"
+  },
+  "wixx-magic-swing-trainer": {
+    "price": 29900,
+    "held": 55000,
+    "first": "2026-12-11",
+    "last": "2026-12-11"
+  },
+  "majesty-prestigio14-women-fairway": {
+    "price": 2267040,
+    "held": 1350000,
+    "first": "2026-12-11",
+    "last": "2026-12-11"
   }
 }
