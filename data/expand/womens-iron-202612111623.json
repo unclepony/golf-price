@@ -1,0 +1,88 @@
+[
+ {
+  "id": "cobra-dsadapt-max-women-iron",
+  "category": "iron",
+  "name": "코브라 DS-ADAPT MAX 여성 아이언 (2025)",
+  "query": "코브라 DS-ADAPT MAX 여성 아이언",
+  "must": [
+   "어댑트",
+   "아이언"
+  ],
+  "mustAny": [
+   "여성",
+   "레이디",
+   "우먼",
+   "women",
+   "ladies",
+   "lady",
+   "womens",
+   "레이디스",
+   "여자"
+  ],
+  "exclude": [
+   "중고",
+   "시타",
+   "헤드만",
+   "샤프트만",
+   "헤드커버",
+   "골프백",
+   "캐디백",
+   "남성",
+   "남자",
+   "드라이버",
+   "페어웨이",
+   "유틸",
+   "하이브리드 단품",
+   "우드",
+   "왼손",
+   "좌타",
+   "퍼터",
+   "병행",
+   "직수입",
+   "미국",
+   "해외",
+   "킹맥스",
+   "optm",
+   "웨지세트"
+  ],
+  "summary": "코브라골프가 2025년 DS-ADAPT 라인에 넣은 여성용 MAX 아이언입니다. 제조사는 금속 우드처럼 속이 빈 중공(hollow) 구조에 코브라 아이언 중 가장 큰 SPEEDSHELL 페이스 인서트를 넣고, 속을 부드러운 폼으로 채워 진동을 줄였다고 설명합니다. 표준 DS-ADAPT 보다 헤드가 크고 로프트가 2도 약해 스윙 스피드가 느린 골퍼가 공을 띄우기 쉽게 만든 모델이며, 코브라 한국 공식 사이트에서 단품과 하이브리드 콤보 세트로 판매합니다.",
+  "points": [
+   "2025년 DS-ADAPT 여성 MAX 아이언(직전 모델 다크스피드 여성과 구분)",
+   "중공 구조·SPEEDSHELL 페이스 인서트·속을 채운 폼(제조사 설명)",
+   "표준형보다 큰 헤드, 로프트 2도 약함 — 연결 상품 구성·샤프트는 판매처 확인"
+  ],
+  "guidePick": {
+   "role": "중공 비거리형 최신형",
+   "forWhom": "스윙 스피드가 느려 가볍고 잘 뜨는 최신 아이언으로 거리를 늘리고 싶은 여성 초심자~중급",
+   "short": "코브라 DS-ADAPT MAX 여성",
+   "plus": "큰 헤드·약한 로프트로 잘 뜸",
+   "minus": "구성·샤프트 판매처 확인",
+   "pros": [
+    "중공 구조와 큰 SPEEDSHELL 페이스로 비거리를 노린 설계(제조사 설명)",
+    "표준 DS-ADAPT 보다 헤드가 크고 로프트가 2도 약해 띄우기 쉬움(제조사 설명)"
+   ],
+   "cons": [
+    "로프트가 약한 거리형이라 번호 사이 거리 차가 표준 세트와 다를 수 있음",
+    "판매글마다 세트 구성(하이브리드 포함 여부)·샤프트가 달라 확인 필요"
+   ],
+   "scores": [
+    5,
+    4,
+    5,
+    3
+   ],
+   "specs": [
+    "TBD",
+    "판매처 확인",
+    "TBD"
+   ],
+   "verdict": "최신 코브라 경량 비거리 아이언을 찾는 스윙 스피드 느린 여성 골퍼에게",
+   "skill": "초심자"
+  },
+  "sources": [
+   "https://www.cobragolf.com/ko-kr/products/womens-ds-adapt-max-combo-set",
+   "https://www.cobragolf.com/en-kr/products/womens-ds-adapt-max-single-irons",
+   "https://cobragolf.com/products/womens-ds-adapt-max-irons"
+  ]
+ }
+]
