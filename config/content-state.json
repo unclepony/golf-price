@@ -4739,11 +4739,15 @@
       "d": "2026-12-11"
     },
     "/p/mizuno-jpxq2-women-putter": {
-      "h": "cff46710fd155faf",
+      "h": "d98297333bf06989",
       "d": "2026-12-11"
     },
     "/p/cobra-3dp-tour-supernova-putter": {
-      "h": "d9137326385ca713",
+      "h": "544cf62090918f75",
+      "d": "2026-12-11"
+    },
+    "/p/taylormade-tp5x-2026": {
+      "h": "d1790694e92fe085",
       "d": "2026-12-11"
     },
     "/c/driver": {
@@ -4771,7 +4775,7 @@
       "d": "2026-12-11"
     },
     "/c/ball": {
-      "h": "dcb2cd70ab81c322",
+      "h": "325863f9fd5f8858",
       "d": "2026-12-11"
     },
     "/c/rangefinder": {
@@ -4831,8 +4835,8 @@
       "d": "2026-12-11"
     },
     "/g/golf-ball-compare": {
-      "h": "68e7e808df1873dc",
-      "d": "2026-12-10"
+      "h": "061a5b9931f4072b",
+      "d": "2026-12-11"
     },
     "/g/rangefinder-recommend": {
       "h": "e47643b6bee4bb6a",
@@ -5007,8 +5011,8 @@
       "d": "2026-12-10"
     },
     "/g/golf-ball-compare-pro": {
-      "h": "cb6273e7c8d3f3b4",
-      "d": "2026-12-10"
+      "h": "4d71aec67e1cff47",
+      "d": "2026-12-11"
     },
     "/g/rangefinder-recommend-beginner": {
       "h": "a948b0bbc1ae7c62",
@@ -5131,7 +5135,7 @@
       "d": "2026-11-27"
     },
     "/": {
-      "h": "6efb8a72e59716f0",
+      "h": "f352f36d72d91e0a",
       "d": "2026-12-11"
     },
     "/about": {
@@ -7239,11 +7243,6 @@
       "d": "2026-12-11"
     },
     {
-      "url": "/c/ball",
-      "kind": "updated",
-      "d": "2026-12-11"
-    },
-    {
       "url": "/c/rangefinder",
       "kind": "updated",
       "d": "2026-12-11"
@@ -7349,16 +7348,6 @@
       "d": "2026-12-11"
     },
     {
-      "url": "/p/mizuno-jpxq2-women-putter",
-      "kind": "new",
-      "d": "2026-12-11"
-    },
-    {
-      "url": "/p/cobra-3dp-tour-supernova-putter",
-      "kind": "new",
-      "d": "2026-12-11"
-    },
-    {
       "url": "/c/putter",
       "kind": "updated",
       "d": "2026-12-11"
@@ -7370,6 +7359,36 @@
     },
     {
       "url": "/g/putter-recommend-intermediate",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/mizuno-jpxq2-women-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/cobra-3dp-tour-supernova-putter",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/p/taylormade-tp5x-2026",
+      "kind": "new",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/c/ball",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/g/golf-ball-compare",
+      "kind": "updated",
+      "d": "2026-12-11"
+    },
+    {
+      "url": "/g/golf-ball-compare-pro",
       "kind": "updated",
       "d": "2026-12-11"
     },
