@@ -77,7 +77,7 @@
  "taylormade-sim2max-driver": "55c3d29e9556",
  "taylormade-qi10max-driver": "acd8691c4b95",
  "taylormade-qi35max-driver": "7c143cda09f3",
- "majesty-prestigio13-driver": "0d8712f38bd4",
+ "majesty-prestigio13-driver": "ab1f2efdc278",
  "callaway-paradym-driver": "a319db3571e7",
  "callaway-quantum-tdmax-driver": "a8d9435bd0d2",
  "xxio14plus-driver": "62067225bae7",
@@ -807,7 +807,7 @@
  "cobra-darkspeed-ls-driver": "8fddd628a2f6",
  "srixon-zx7mk2-driver": "17f6240bb6a8",
  "onoff-kuro-2026-driver": "81f3b78c08b4",
- "majesty-prestigio14-driver": "b0c0e11f742a",
+ "majesty-prestigio14-driver": "7c6d6850e497",
  "adidas-codechaos27-boa-shoes": "85fdcf4f04aa",
  "ecco-biom-c5-shoes": "2dd566eaf817",
  "adidas-adipower26-boa-shoes": "78f5338afa4e",
@@ -1185,5 +1185,6 @@
  "callaway-full-toe-sp-wedge": "0a615a6f3b51",
  "mizuno-jpxq2-women-putter": "61978ac54898",
  "cobra-3dp-tour-supernova-putter": "b94ad8f3d03a",
- "taylormade-tp5x-2026": "e9eef57d2637"
+ "taylormade-tp5x-2026": "e9eef57d2637",
+ "onoff-cbt526-driver": "f00a7fc9832d"
 }
