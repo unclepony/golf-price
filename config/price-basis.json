@@ -1726,6 +1726,10 @@
       "won": 716600,
       "d": "2026-11-08"
     },
+    "honma-twgs-fairway": {
+      "won": 141000,
+      "d": "2026-12-13"
+    },
     "honma-twgs-iron": {
       "won": 1760000,
       "d": "2026-11-08"
@@ -2085,6 +2089,10 @@
     "marketplan-pinwheel-trainer": {
       "won": 11400,
       "d": "2026-12-04"
+    },
+    "maruman-shuttle-fairway": {
+      "won": 179100,
+      "d": "2026-12-13"
     },
     "maruman-shuttle-women-fairway": {
       "won": 161200,
@@ -3378,6 +3386,10 @@
       "won": 38150,
       "d": "2026-12-07"
     },
+    "ryoma-f-fairway": {
+      "won": 950000,
+      "d": "2026-12-13"
+    },
     "ryoma-f-women-fairway": {
       "won": 689000,
       "d": "2026-11-22"
@@ -4614,6 +4626,10 @@
       "won": 370000,
       "d": "2026-11-22"
     },
+    "yamaha-drivestar-fairway": {
+      "won": 385000,
+      "d": "2026-12-13"
+    },
     "yamaha-drivestar-hybrid": {
       "won": 450700,
       "d": "2026-11-19"
@@ -4665,6 +4681,10 @@
     "yamaha-rmxvd-hybrid": {
       "won": 390000,
       "d": "2026-12-07"
+    },
+    "yamaha-udplus2-fairway": {
+      "won": 132000,
+      "d": "2026-12-13"
     },
     "yamaha-udplus2-women-driver": {
       "won": 435000,
