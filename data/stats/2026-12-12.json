@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-12",
+  "saved": "2026-12-12T16:50+09:00",
+  "by": {
+    "act": {
+      "캠페인: chatgpt.com|/p/phigolf-2": 1
+    },
+    "asn": {
+      "AS4766 KT": 1,
+      "AS9644 SK Telecom": 2
+    },
+    "asncamp": {
+      "AS4766 KT|chatgpt.com|모바일": 1,
+      "AS9644 SK Telecom|youtube / video / t-womens-iron-recommend-1|PC": 2
+    },
+    "bot": {
+      "ChatGPT-User|/": 4,
+      "ChatGPT-User|/g/putter-recommend": 1,
+      "ChatGPT-User|/g/putter-recommend-pro": 1,
+      "ChatGPT-User|/p/honma-nx-women-driver": 2,
+      "ChatGPT-User|/p/skechers-go-golf-elite-6-shoes": 1,
+      "ChatGPT-User|/p/xxio14-hybrid": 1,
+      "GPTBot|/sitemap.xml": 1,
+      "Googlebot|/robots.txt": 2,
+      "Googlebot|/sitemap.xml": 1,
+      "OAI-SearchBot|/": 1,
+      "OAI-SearchBot|/c/bag": 12,
+      "OAI-SearchBot|/c/ball": 7,
+      "OAI-SearchBot|/c/driver": 17,
+      "OAI-SearchBot|/c/glove": 1,
+      "OAI-SearchBot|/c/gps": 1,
+      "OAI-SearchBot|/c/iron": 7,
+      "OAI-SearchBot|/c/launch": 2,
+      "OAI-SearchBot|/c/practice": 1,
+      "OAI-SearchBot|/c/rangefinder": 5,
+      "OAI-SearchBot|/c/shoes": 8,
+      "OAI-SearchBot|/c/utility": 2,
+      "OAI-SearchBot|/c/wedge": 1,
+      "OAI-SearchBot|/c/wood": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 3,
+      "OAI-SearchBot|/g/driver-recommend-2026-advanced": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026-beginner": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend-beginner": 1,
+      "OAI-SearchBot|/g/golf-bag-recommend": 3,
+      "OAI-SearchBot|/g/golf-ball-compare": 7,
+      "OAI-SearchBot|/g/golf-ball-compare-advanced": 1,
+      "OAI-SearchBot|/g/golf-ball-compare-beginner": 1,
+      "OAI-SearchBot|/g/golf-ball-compare-pro": 1,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 6,
+      "OAI-SearchBot|/g/golf-glove-recommend": 1,
+      "OAI-SearchBot|/g/golf-shoes-recommend": 1,
+      "OAI-SearchBot|/g/golf-watch-recommend": 1,
+      "OAI-SearchBot|/g/golf-watch-recommend-beginner": 1,
+      "OAI-SearchBot|/g/iron-recommend": 4,
+      "OAI-SearchBot|/g/iron-recommend-advanced": 1,
+      "OAI-SearchBot|/g/iron-recommend-beginner": 1,
+      "OAI-SearchBot|/g/iron-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/iron-recommend-pro": 1,
+      "OAI-SearchBot|/g/launch-monitor-recommend": 1,
+      "OAI-SearchBot|/g/practice-gear-recommend": 3,
+      "OAI-SearchBot|/g/putter-recommend": 6,
+      "OAI-SearchBot|/g/putter-recommend-advanced": 1,
+      "OAI-SearchBot|/g/putter-recommend-beginner": 1,
+      "OAI-SearchBot|/g/putter-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/putter-recommend-pro": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend": 4,
+      "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/utility-recommend": 1,
+      "OAI-SearchBot|/g/utility-recommend-advanced": 1,
+      "OAI-SearchBot|/g/utility-recommend-beginner": 1,
+      "OAI-SearchBot|/g/wedge-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-advanced": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend-advanced": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-iron-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/womens-shoes-recommend": 1,
+      "OAI-SearchBot|/g/womens-shoes-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-utility-recommend": 1,
+      "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
+      "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
+      "OAI-SearchBot|/qa/golf-swing-analyzer-beginner": 1,
+      "OAI-SearchBot|/qa/how-many-fairway-woods": 1,
+      "OAI-SearchBot|/qa/light-golf-bag-weight": 1,
+      "OAI-SearchBot|/robots.txt": 5,
+      "PerplexityBot|/c/rangefinder": 1,
+      "PerplexityBot|/robots.txt": 1,
+      "Yeti|/": 1,
+      "Yeti|/robots.txt": 1,
+      "bingbot|/c/rangefinder": 2,
+      "bingbot|/g/golf-shoes-recommend-intermediate": 1,
+      "bingbot|/g/womens-driver-recommend-beginner": 1,
+      "bingbot|/p/adidas-codechaos-shoes": 1,
+      "bingbot|/p/callaway-paradym-aismoke-td-driver": 1,
+      "bingbot|/p/callaway-revarise-women-fairway": 1,
+      "bingbot|/p/callaway-roguest-maxos-iron": 1,
+      "bingbot|/p/evio-grip-trainer-d22": 1,
+      "bingbot|/p/eyeline-shoulder-mirror-large": 1,
+      "bingbot|/p/mycaddie-mh3": 1,
+      "bingbot|/p/mycaddie-mini-mg3": 1,
+      "bingbot|/p/pxg-0311xp-gen7-iron": 1,
+      "bingbot|/p/xxio12-women-iron": 1,
+      "bingbot|/p/yamaha-drivestar-women-utility": 1,
+      "bingbot|/p/yamaha-inpres-drivestar-iron": 1,
+      "bingbot|/robots.txt": 3,
+      "bingbot|/sitemap-products.xml": 1,
+      "bingbot|/sitemap.xml": 1
+    },
+    "cty": {
+      "KR": 3
+    },
+    "depth": {
+      "/p/phigolf-2|75%": 1
+    },
+    "dev": {
+      "PC": 2,
+      "모바일": 1
+    },
+    "hour": {
+      "05": 1,
+      "07": 2
+    },
+    "landdev": {
+      "/g|PC|외부": 2,
+      "/p|모바일|외부": 1
+    },
+    "pv": {
+      "/g/womens-iron-recommend": 2,
+      "/p/phigolf-2": 1
+    },
+    "pvprice": {
+      "가격 보임|/p/phigolf-2": 1
+    },
+    "ref": {
+      "캠페인: chatgpt.com": 1,
+      "캠페인: youtube": 2
+    },
+    "refland": {
+      "캠페인: chatgpt.com|/p/phigolf-2": 1,
+      "캠페인: youtube|/g/womens-iron-recommend": 2
+    },
+    "refurl": {
+      "chatgpt.com": 1,
+      "youtube / video / t-womens-iron-recommend-1": 2
+    },
+    "seen": {
+      "/g/womens-iron-recommend": 2,
+      "/p/phigolf-2": 1
+    },
+    "seendev": {
+      "/g|PC": 2,
+      "/p|모바일": 1
+    },
+    "seenpos": {
+      "결론 표": 2,
+      "상품 페이지": 1
+    },
+    "seenref": {
+      "캠페인: chatgpt.com": 1,
+      "캠페인: youtube": 2
+    },
+    "skip": {
+      "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 2
+    },
+    "stay": {
+      "/p/phigolf-2|10~30초": 1
+    },
+    "stayout": {
+      "/p|모바일|10~30초|이동 없음": 1
+    },
+    "visit": {
+      "/g/womens-iron-recommend": 2,
+      "/p/phigolf-2": 1
+    },
+    "xpv": {
+      "/g/womens-iron-recommend": 2,
+      "/p/phigolf-2": 1
+    },
+    "ytbot": {
+      "youtube / video / t-womens-iron-recommend-1": 2
+    },
+    "ytbotland": {
+      "/g|PC": 2
+    }
+  },
+  "journey": []
+}

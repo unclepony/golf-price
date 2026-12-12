@@ -23,5 +23,17 @@
     "held": 1350000,
     "first": "2026-12-11",
     "last": "2026-12-11"
+  },
+  "yamaha-cs-women-driver": {
+    "price": 265000,
+    "held": 399000,
+    "first": "2026-12-12",
+    "last": "2026-12-12"
+  },
+  "mmc-putting-gate": {
+    "price": 12250,
+    "held": 6800,
+    "first": "2026-12-12",
+    "last": "2026-12-12"
   }
 }
