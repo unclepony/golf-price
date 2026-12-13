@@ -1,0 +1,76 @@
+[
+ {
+  "category": "driver",
+  "id": "cobra-optm-maxk-women-driver",
+  "name": "코브라 OPTM MAX-K 여성용 드라이버",
+  "query": "코브라 OPTM MAX-K 여성 드라이버",
+  "must": [
+   "드라이버",
+   "maxk",
+   "여성"
+  ],
+  "mustAny": [
+   "optm",
+   "옵팀"
+  ],
+  "exclude": [
+   "중고",
+   "헤드만",
+   "헤드커버",
+   "샤프트만",
+   "풀세트",
+   "세트",
+   "남성",
+   "시타",
+   "maxd",
+   "ls",
+   "우드",
+   "페어웨이",
+   "하이브리드",
+   "어댑트",
+   "adapt",
+   "병행",
+   "직수입",
+   "좌타",
+   "왼손"
+  ],
+  "summary": "코브라 OPTM MAX-K 여성용은 코브라가 가장 관용성 높은 드라이버 헤드라고 소개하는 2026년 OPTM 라인의 고관성(MOI) 모델입니다. 뒤쪽 11g 고정 무게로 무게중심을 낮고 깊게 두어 빗맞아도 방향이 덜 흔들리게 했고, 기본 로프트는 12°(±2° 조정)입니다.",
+  "points": [
+   "상품명에 OPTM MAX-K(여성용)이 적혀 있는지 확인(DS-ADAPT MAX-K는 이전 모델, MAX-D는 드로용)",
+   "로프트 12°·여성용(L) 샤프트 확인",
+   "국내 정품 여부 확인"
+  ],
+  "sources": [
+   "https://www.cobragolf.com/ko-kr/products/womens-optm-max-k-driver",
+   "https://www.cobragolf.com/products/womens-optm-max-k-driver"
+  ],
+  "guidePick": {
+   "role": "최대 관용성 최신",
+   "forWhom": "빗맞는 공이 많아 방향이 들쭉날쭉한 초보·중급 여성 골퍼",
+   "short": "코브라 최고 MOI 헤드",
+   "plus": "빗맞아도 곧게",
+   "minus": "최신 모델 가격",
+   "pros": [
+    "뒤쪽 11g 고정 무게로 무게중심이 낮고 깊어 빗맞은 공에도 방향이 안정적",
+    "12° 로프트(±2° 조정)로 공이 쉽게 뜸"
+   ],
+   "cons": [
+    "슬라이스가 심하면 드로용 MAX-D가 더 맞을 수 있음",
+    "신모델이라 가격대가 높은 편"
+   ],
+   "scores": [
+    5,
+    4,
+    4,
+    3
+   ],
+   "specs": [
+    "TBD",
+    "TBD",
+    "11g 뒤쪽 고정 무게(고관성)"
+   ],
+   "verdict": "방향이 들쭉날쭉한 초보·중급 여성 골퍼에게 맞는 2026년 최대 관용성 드라이버",
+   "skill": "초심자"
+  }
+ }
+]
