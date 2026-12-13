@@ -1,73 +1,95 @@
 {
   "date": "2026-12-12",
-  "saved": "2026-12-12T16:50+09:00",
+  "saved": "2026-12-13T14:58+09:00",
   "by": {
     "act": {
-      "캠페인: chatgpt.com|/p/phigolf-2": 1
+      "캠페인: chatgpt.com|/c/rangefinder": 1,
+      "캠페인: chatgpt.com|/p/bushnell-tour-v7-shift": 1,
+      "캠페인: chatgpt.com|/p/phigolf-2": 1,
+      "캠페인: chatgpt.com|/p/taylormade-qi10max-fairway": 1,
+      "캠페인: chatgpt.com|/p/xxio12-fairway": 2,
+      "캠페인: ig|/": 2,
+      "캠페인: ig|/c/iron": 2,
+      "캠페인: ig|/p/callaway-xforged-starplus-iron": 3,
+      "캠페인: ig|/p/pikjju-balance-plate": 1,
+      "캠페인: ig|/p/xxio13-iron": 2
     },
     "asn": {
-      "AS4766 KT": 1,
-      "AS9644 SK Telecom": 2
+      "AS3786 LG POWERCOMM": 2,
+      "AS4766 KT": 2,
+      "AS9318 SK Broadband Co Ltd": 2,
+      "AS9644 SK Telecom": 3
     },
     "asncamp": {
+      "AS3786 LG POWERCOMM|chatgpt.com|모바일": 2,
       "AS4766 KT|chatgpt.com|모바일": 1,
+      "AS4766 KT|ig / social|태블릿": 1,
+      "AS9318 SK Broadband Co Ltd|youtube / video / t-utility-recommend-0|PC": 2,
+      "AS9644 SK Telecom|chatgpt.com|모바일": 1,
       "AS9644 SK Telecom|youtube / video / t-womens-iron-recommend-1|PC": 2
     },
     "bot": {
-      "ChatGPT-User|/": 4,
+      "ChatGPT-User|/": 8,
       "ChatGPT-User|/g/putter-recommend": 1,
       "ChatGPT-User|/g/putter-recommend-pro": 1,
       "ChatGPT-User|/p/honma-nx-women-driver": 2,
       "ChatGPT-User|/p/skechers-go-golf-elite-6-shoes": 1,
       "ChatGPT-User|/p/xxio14-hybrid": 1,
+      "Claude-User|/jp": 1,
+      "Claude-User|/robots.txt": 1,
       "GPTBot|/sitemap.xml": 1,
-      "Googlebot|/robots.txt": 2,
-      "Googlebot|/sitemap.xml": 1,
+      "Googlebot|/robots.txt": 6,
+      "Googlebot|/sitemap.xml": 2,
       "OAI-SearchBot|/": 1,
-      "OAI-SearchBot|/c/bag": 12,
-      "OAI-SearchBot|/c/ball": 7,
-      "OAI-SearchBot|/c/driver": 17,
+      "OAI-SearchBot|/c/bag": 21,
+      "OAI-SearchBot|/c/ball": 8,
+      "OAI-SearchBot|/c/driver": 24,
       "OAI-SearchBot|/c/glove": 1,
       "OAI-SearchBot|/c/gps": 1,
-      "OAI-SearchBot|/c/iron": 7,
+      "OAI-SearchBot|/c/iron": 15,
       "OAI-SearchBot|/c/launch": 2,
       "OAI-SearchBot|/c/practice": 1,
-      "OAI-SearchBot|/c/rangefinder": 5,
-      "OAI-SearchBot|/c/shoes": 8,
-      "OAI-SearchBot|/c/utility": 2,
+      "OAI-SearchBot|/c/putter": 1,
+      "OAI-SearchBot|/c/rangefinder": 9,
+      "OAI-SearchBot|/c/shoes": 11,
+      "OAI-SearchBot|/c/utility": 3,
       "OAI-SearchBot|/c/wedge": 1,
       "OAI-SearchBot|/c/wood": 1,
-      "OAI-SearchBot|/g/driver-recommend-2026": 3,
+      "OAI-SearchBot|/g/driver-recommend-2026": 5,
       "OAI-SearchBot|/g/driver-recommend-2026-advanced": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-beginner": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
       "OAI-SearchBot|/g/fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend-advanced": 1,
       "OAI-SearchBot|/g/fairway-wood-recommend-beginner": 1,
-      "OAI-SearchBot|/g/golf-bag-recommend": 3,
-      "OAI-SearchBot|/g/golf-ball-compare": 7,
+      "OAI-SearchBot|/g/golf-bag-recommend": 5,
+      "OAI-SearchBot|/g/golf-ball-compare": 11,
       "OAI-SearchBot|/g/golf-ball-compare-advanced": 1,
       "OAI-SearchBot|/g/golf-ball-compare-beginner": 1,
       "OAI-SearchBot|/g/golf-ball-compare-pro": 1,
-      "OAI-SearchBot|/g/golf-gift-guide-2026": 6,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 11,
       "OAI-SearchBot|/g/golf-glove-recommend": 1,
       "OAI-SearchBot|/g/golf-shoes-recommend": 1,
       "OAI-SearchBot|/g/golf-watch-recommend": 1,
       "OAI-SearchBot|/g/golf-watch-recommend-beginner": 1,
-      "OAI-SearchBot|/g/iron-recommend": 4,
+      "OAI-SearchBot|/g/golf-watch-recommend-intermediate": 1,
+      "OAI-SearchBot|/g/iron-recommend": 9,
       "OAI-SearchBot|/g/iron-recommend-advanced": 1,
       "OAI-SearchBot|/g/iron-recommend-beginner": 1,
       "OAI-SearchBot|/g/iron-recommend-intermediate": 1,
       "OAI-SearchBot|/g/iron-recommend-pro": 1,
       "OAI-SearchBot|/g/launch-monitor-recommend": 1,
-      "OAI-SearchBot|/g/practice-gear-recommend": 3,
-      "OAI-SearchBot|/g/putter-recommend": 6,
+      "OAI-SearchBot|/g/launch-monitor-recommend-beginner": 1,
+      "OAI-SearchBot|/g/practice-gear-recommend": 6,
+      "OAI-SearchBot|/g/putter-recommend": 10,
       "OAI-SearchBot|/g/putter-recommend-advanced": 1,
       "OAI-SearchBot|/g/putter-recommend-beginner": 1,
       "OAI-SearchBot|/g/putter-recommend-intermediate": 1,
       "OAI-SearchBot|/g/putter-recommend-pro": 1,
-      "OAI-SearchBot|/g/rangefinder-recommend": 4,
+      "OAI-SearchBot|/g/rangefinder-recommend": 10,
       "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
       "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-intermediate": 1,
       "OAI-SearchBot|/g/utility-recommend": 1,
       "OAI-SearchBot|/g/utility-recommend-advanced": 1,
       "OAI-SearchBot|/g/utility-recommend-beginner": 1,
@@ -78,6 +100,7 @@
       "OAI-SearchBot|/g/womens-driver-recommend-intermediate": 1,
       "OAI-SearchBot|/g/womens-fairway-wood-recommend": 1,
       "OAI-SearchBot|/g/womens-fairway-wood-recommend-advanced": 1,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend-beginner": 1,
       "OAI-SearchBot|/g/womens-iron-recommend": 1,
       "OAI-SearchBot|/g/womens-iron-recommend-beginner": 1,
       "OAI-SearchBot|/g/womens-iron-recommend-intermediate": 1,
@@ -85,111 +108,275 @@
       "OAI-SearchBot|/g/womens-shoes-recommend-beginner": 1,
       "OAI-SearchBot|/g/womens-utility-recommend": 1,
       "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/p/adidas-codechaos27-boa-women-shoes": 1,
+      "OAI-SearchBot|/p/callaway-advance-cart-2026": 1,
+      "OAI-SearchBot|/p/onoff-cbt526-driver": 1,
+      "OAI-SearchBot|/p/srixon-zxi5plus-iron": 1,
+      "OAI-SearchBot|/qa/golf-bag-stand-vs-caddie": 1,
       "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
       "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
       "OAI-SearchBot|/qa/golf-swing-analyzer-beginner": 1,
       "OAI-SearchBot|/qa/how-many-fairway-woods": 1,
       "OAI-SearchBot|/qa/light-golf-bag-weight": 1,
-      "OAI-SearchBot|/robots.txt": 5,
+      "OAI-SearchBot|/robots.txt": 8,
       "PerplexityBot|/c/rangefinder": 1,
-      "PerplexityBot|/robots.txt": 1,
+      "PerplexityBot|/g/iron-recommend": 1,
+      "PerplexityBot|/g/rangefinder-recommend": 1,
+      "PerplexityBot|/robots.txt": 2,
       "Yeti|/": 1,
       "Yeti|/robots.txt": 1,
       "bingbot|/c/rangefinder": 2,
       "bingbot|/g/golf-shoes-recommend-intermediate": 1,
       "bingbot|/g/womens-driver-recommend-beginner": 1,
+      "bingbot|/g/womens-utility-recommend-advanced": 1,
       "bingbot|/p/adidas-codechaos-shoes": 1,
       "bingbot|/p/callaway-paradym-aismoke-td-driver": 1,
       "bingbot|/p/callaway-revarise-women-fairway": 1,
       "bingbot|/p/callaway-roguest-maxos-iron": 1,
       "bingbot|/p/evio-grip-trainer-d22": 1,
       "bingbot|/p/eyeline-shoulder-mirror-large": 1,
+      "bingbot|/p/homeswing-package-trainer": 1,
+      "bingbot|/p/honma-twgs-women-iron": 1,
+      "bingbot|/p/maruman-shuttle-women-fairway": 1,
       "bingbot|/p/mycaddie-mh3": 1,
       "bingbot|/p/mycaddie-mini-mg3": 1,
+      "bingbot|/p/ping-pld-milled-oslo3-putter": 1,
       "bingbot|/p/pxg-0311xp-gen7-iron": 1,
       "bingbot|/p/xxio12-women-iron": 1,
       "bingbot|/p/yamaha-drivestar-women-utility": 1,
       "bingbot|/p/yamaha-inpres-drivestar-iron": 1,
+      "bingbot|/p/zikandi-ball-picker": 1,
+      "bingbot|/qa/light-golf-bag-weight": 1,
       "bingbot|/robots.txt": 3,
       "bingbot|/sitemap-products.xml": 1,
       "bingbot|/sitemap.xml": 1
     },
     "cty": {
-      "KR": 3
+      "KR": 9
     },
     "depth": {
-      "/p/phigolf-2|75%": 1
+      "/c/iron|첫 화면": 3,
+      "/c/rangefinder|25%": 1,
+      "/p/bushnell-tour-v7-shift|25%": 1,
+      "/p/callaway-xforged-starplus-iron|25%": 1,
+      "/p/callaway-xforged-starplus-iron|50%": 2,
+      "/p/phigolf-2|75%": 1,
+      "/p/pikjju-balance-plate|첫 화면": 1,
+      "/p/taylormade-qi10max-fairway|75%": 1,
+      "/p/xxio12-fairway|75%": 1,
+      "/p/xxio12-fairway|첫 화면": 1,
+      "/p/xxio13-iron|50%": 1,
+      "/|첫 화면": 3
     },
     "dev": {
-      "PC": 2,
-      "모바일": 1
+      "PC": 4,
+      "모바일": 4,
+      "태블릿": 1
     },
     "hour": {
+      "18": 2,
+      "21": 1,
+      "22": 2,
+      "23": 1,
       "05": 1,
       "07": 2
     },
     "landdev": {
-      "/g|PC|외부": 2,
+      "/c|모바일|외부": 1,
+      "/g|PC|외부": 4,
+      "/p|모바일|외부": 3,
+      "홈|태블릿|외부": 1
+    },
+    "nav": {
+      "/c/iron|/p/callaway-xforged-starplus-iron": 4,
+      "/c/rangefinder|/p/bushnell-tour-v7-shift": 1,
+      "/p/callaway-xforged-starplus-iron|/p/xxio13-iron": 2,
+      "/|/c/iron": 3,
+      "/|/p/pikjju-balance-plate": 1
+    },
+    "navnoref": {
+      "/p/pikjju-balance-plate|/": 1
+    },
+    "navpos": {
+      "같은 비교 다른 상품|/p→/p": 2,
+      "결론 표|/c→/p": 2,
+      "본문|/→/c": 1,
+      "본문|/→/p": 1,
+      "상품 목록|/c→/p": 1
+    },
+    "out": {
+      "/p/xxio12-fairway|xxio12-fairway": 1
+    },
+    "outact": {
+      "조작 후|캠페인: chatgpt.com": 1
+    },
+    "outcamp": {
+      "chatgpt.com|xxio12-fairway": 1
+    },
+    "outdev": {
+      "/p|모바일|상세 끝 구매 상자": 1
+    },
+    "outdevx": {
       "/p|모바일|외부": 1
     },
+    "outref": {
+      "캠페인: chatgpt.com": 1
+    },
+    "pos": {
+      "상세 끝 구매 상자": 1
+    },
     "pv": {
+      "/": 3,
+      "/c/iron": 3,
+      "/c/rangefinder": 1,
+      "/g/utility-recommend": 2,
       "/g/womens-iron-recommend": 2,
-      "/p/phigolf-2": 1
+      "/p/bushnell-tour-v7-shift": 1,
+      "/p/callaway-xforged-starplus-iron": 4,
+      "/p/phigolf-2": 1,
+      "/p/pikjju-balance-plate": 1,
+      "/p/taylormade-qi10max-fairway": 1,
+      "/p/xxio12-fairway": 2,
+      "/p/xxio13-iron": 2
     },
     "pvprice": {
-      "가격 보임|/p/phigolf-2": 1
+      "가격 보임|/p/bushnell-tour-v7-shift": 1,
+      "가격 보임|/p/callaway-xforged-starplus-iron": 4,
+      "가격 보임|/p/phigolf-2": 1,
+      "가격 보임|/p/pikjju-balance-plate": 1,
+      "가격 보임|/p/taylormade-qi10max-fairway": 1,
+      "가격 숨김|/p/xxio12-fairway": 2,
+      "가격 숨김|/p/xxio13-iron": 2
     },
     "ref": {
-      "캠페인: chatgpt.com": 1,
-      "캠페인: youtube": 2
+      "캠페인: chatgpt.com": 4,
+      "캠페인: ig": 1,
+      "캠페인: youtube": 4
     },
     "refland": {
+      "캠페인: chatgpt.com|/c/rangefinder": 1,
       "캠페인: chatgpt.com|/p/phigolf-2": 1,
+      "캠페인: chatgpt.com|/p/xxio12-fairway": 2,
+      "캠페인: ig|/": 1,
+      "캠페인: youtube|/g/utility-recommend": 2,
       "캠페인: youtube|/g/womens-iron-recommend": 2
     },
     "refurl": {
-      "chatgpt.com": 1,
+      "chatgpt.com": 4,
+      "ig / social": 1,
+      "youtube / video / t-utility-recommend-0": 2,
       "youtube / video / t-womens-iron-recommend-1": 2
     },
     "seen": {
+      "/c/iron": 3,
+      "/c/rangefinder": 1,
+      "/g/utility-recommend": 2,
       "/g/womens-iron-recommend": 2,
-      "/p/phigolf-2": 1
+      "/p/bushnell-tour-v7-shift": 1,
+      "/p/callaway-xforged-starplus-iron": 3,
+      "/p/phigolf-2": 1,
+      "/p/pikjju-balance-plate": 1,
+      "/p/taylormade-qi10max-fairway": 1,
+      "/p/xxio12-fairway": 1,
+      "/p/xxio13-iron": 2
     },
     "seendev": {
-      "/g|PC": 2,
-      "/p|모바일": 1
+      "/c|모바일": 1,
+      "/c|태블릿": 3,
+      "/g|PC": 4,
+      "/p|모바일": 4,
+      "/p|태블릿": 6
     },
     "seenpos": {
-      "결론 표": 2,
-      "상품 페이지": 1
+      "결론 표": 8,
+      "상품 페이지": 9,
+      "소모품 상자": 1
     },
     "seenref": {
-      "캠페인: chatgpt.com": 1,
-      "캠페인: youtube": 2
+      "캠페인: chatgpt.com": 5,
+      "캠페인: ig": 9,
+      "캠페인: youtube": 4
     },
     "skip": {
-      "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 2
+      "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 3
     },
     "stay": {
-      "/p/phigolf-2|10~30초": 1
+      "/c/iron|10~30초": 1,
+      "/c/iron|10초 미만": 1,
+      "/c/iron|30초~1분": 1,
+      "/c/rangefinder|1~3분": 1,
+      "/p/bushnell-tour-v7-shift|10초 미만": 1,
+      "/p/callaway-xforged-starplus-iron|10~30초": 1,
+      "/p/callaway-xforged-starplus-iron|10초 미만": 1,
+      "/p/callaway-xforged-starplus-iron|30초~1분": 1,
+      "/p/phigolf-2|10~30초": 1,
+      "/p/pikjju-balance-plate|10~30초": 1,
+      "/p/taylormade-qi10max-fairway|30초~1분": 1,
+      "/p/xxio12-fairway|10~30초": 1,
+      "/p/xxio12-fairway|1~3분": 1,
+      "/p/xxio13-iron|30초~1분": 1,
+      "/|10~30초": 2,
+      "/|10초 미만": 1
     },
     "stayout": {
-      "/p|모바일|10~30초|이동 없음": 1
+      "/c|모바일|1~3분|이동 없음": 1,
+      "/c|태블릿|10~30초|이동 없음": 1,
+      "/c|태블릿|10초 미만|이동 없음": 1,
+      "/c|태블릿|30초~1분|이동 없음": 1,
+      "/p|모바일|10~30초|이동 없음": 2,
+      "/p|모바일|10초 미만|이동 없음": 1,
+      "/p|모바일|1~3분|이동함": 1,
+      "/p|모바일|30초~1분|이동 없음": 1,
+      "/p|태블릿|10~30초|이동 없음": 2,
+      "/p|태블릿|10초 미만|이동 없음": 1,
+      "/p|태블릿|30초~1분|이동 없음": 2,
+      "홈|태블릿|10~30초|이동 없음": 2,
+      "홈|태블릿|10초 미만|이동 없음": 1
     },
     "visit": {
+      "/": 1,
+      "/c/rangefinder": 1,
+      "/g/utility-recommend": 2,
       "/g/womens-iron-recommend": 2,
-      "/p/phigolf-2": 1
+      "/p/phigolf-2": 1,
+      "/p/xxio12-fairway": 2
     },
     "xpv": {
+      "/": 3,
+      "/c/iron": 3,
+      "/c/rangefinder": 1,
+      "/g/utility-recommend": 2,
       "/g/womens-iron-recommend": 2,
-      "/p/phigolf-2": 1
+      "/p/bushnell-tour-v7-shift": 1,
+      "/p/callaway-xforged-starplus-iron": 4,
+      "/p/phigolf-2": 1,
+      "/p/pikjju-balance-plate": 1,
+      "/p/taylormade-qi10max-fairway": 1,
+      "/p/xxio12-fairway": 2,
+      "/p/xxio13-iron": 2
     },
     "ytbot": {
+      "youtube / video / t-utility-recommend-0": 2,
       "youtube / video / t-womens-iron-recommend-1": 2
     },
     "ytbotland": {
-      "/g|PC": 2
+      "/g|PC": 4
     }
   },
-  "journey": []
+  "journey": [
+    {
+      "hour": "22",
+      "pid": "xxio12-fairway",
+      "page": "/p/xxio12-fairway",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/p/xxio12-fairway",
+      "trail": "/p/xxio12-fairway",
+      "steps": 1,
+      "secs": 85,
+      "dev": "모바일",
+      "pos": "상세 끝 구매 상자"
+    }
+  ]
 }
