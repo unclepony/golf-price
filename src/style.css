@@ -1229,3 +1229,14 @@ table.answer-t td a.answer-go:hover { filter: brightness(1.06); text-decoration:
 /* 하단 고정 구매 버튼 내림(2026-11-22 관제탑, 질문함 #69): 쿠팡 파트너스 운영정책 4.1 8) '플로팅 배너 광고 — 스크롤 중 계속 따라다니면서 본문을 가리고 클릭을 유도'에 걸릴 수 있다(제재수준 A).
    최근 한 달 이 버튼의 쿠팡 클릭은 세 사이트 합쳐 1건. 되돌리기: 이 커밋 git revert. 마크업은 다음 지문 판(KEY_V) 올릴 때 같이 지운다(지금 지우면 모든 쪽의 '마지막 업데이트'가 바뀐다). */
 .stickybuy { display: none !important; }
+
+/* 상품 쪽 휴대폰 첫 화면에 구매 버튼(2026-12-14 낮 관제탑, 실험): 390×664 에서 '쿠팡에서 이 가격 보기' 위쪽 끝이 737px 로 첫 화면 밖이었다.
+   ChatGPT 손님 착지 1위가 상품 쪽(12/07~13 21명 중 12)이고 주문은 휴대폰 첫 화면 위쪽 버튼에서 난다(11/22 주문 자료). 사진 칸 200→112px·사진과 정보 사이 여백만 줄인다.
+   썸네일 줄도 칸 40px 로(휴대폰에서 약 63px → 44px). 휴대폰 폭(≤560px)만 — 작은 태블릿은 그대로. 되돌리기: 이 블록 삭제(git revert). */
+@media (max-width: 560px) {
+  .pd { gap: 12px; }
+  .pd .gal:not(.gal-empty) .gal-main { height: 112px; padding: 6px; }
+  .pd .gal:not(.gal-empty) .gal-main img { height: 98px; }
+  .pd .gal-thumbs { grid-template-columns: repeat(6, 40px); gap: 6px; margin-top: 4px; }
+  .pd .bbox { margin-top: 10px; }
+}
