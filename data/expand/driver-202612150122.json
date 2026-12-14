@@ -1,0 +1,84 @@
+[
+ {
+  "id": "srixon-zxi-rkt-max-driver",
+  "category": "driver",
+  "name": "스릭슨 ZXi RKT MAX 드라이버",
+  "query": "스릭슨 ZXi RKT MAX 드라이버 10.5 S",
+  "must": [
+   "zxi",
+   "rkt",
+   "max",
+   "드라이버"
+  ],
+  "exclude": [
+   "ls",
+   "rkttr",
+   "rkt-tr",
+   "tr 드라이버 샤프트",
+   "샤프트만",
+   "헤드만",
+   "헤드커버",
+   "여성",
+   "레이디",
+   "왼손",
+   "좌타",
+   "중고",
+   "병행",
+   "직수입",
+   "직구",
+   "해외",
+   "무게추",
+   "호환",
+   "페어웨이",
+   "우드",
+   "유틸",
+   "하이브리드",
+   "아이언",
+   "드라이빙",
+   "풀세트",
+   "시타",
+   "보호필름",
+   "슬리브",
+   "렌치"
+  ],
+  "summary": "스릭슨 ZXi RKT 시리즈에서 관용성을 가장 높인 모델로, 제조사는 스릭슨 역대 가장 높은 관성 모멘트(MOI) 드라이버라고 설명합니다. 460cc 헤드, 로프트 9·10.5·12도.",
+  "points": [
+   "스릭슨 역대 최고 MOI(제조사 설명)",
+   "로프트 9·10.5·12도",
+   "구질을 직접 맞추려면 기본형, 스핀을 줄이려면 LS 확인"
+  ],
+  "guidePick": {
+   "role": "관용성 우선",
+   "forWhom": "빗맞아도 덜 휘는 스릭슨 최신 드라이버를 원하는 골퍼",
+   "short": "RKT MAX",
+   "plus": "높은 관용성",
+   "minus": "출시 초기",
+   "pros": [
+    "RKT 시리즈 중 관용성이 가장 높음",
+    "12도 로프트까지 있어 탄도 확보가 쉬움"
+   ],
+   "cons": [
+    "2026년 하반기 신제품이라 판매처가 적음",
+    "스핀을 줄이고 싶은 빠른 스윙에는 LS가 맞음"
+   ],
+   "scores": [
+    5,
+    4,
+    4,
+    3
+   ],
+   "specs": [
+    "ZXi RKT·MAX·LS",
+    "2026년",
+    "TBD"
+   ],
+   "verdict": "스릭슨 최신 RKT 페이스에 높은 관용성을 더한, 중급자까지 편하게 쓰는 모델",
+   "skill": "중급",
+   "dist": 7
+  },
+  "sources": [
+   "https://us.dunlopsports.com/srixon/srixon-golf-driver-selector-fitting-2026.html",
+   "https://www.golfmonthly.com/news/why-theres-a-driver-for-everyone-in-the-new-srixon-zxi-rkt-metalwood-range"
+  ]
+ }
+]
