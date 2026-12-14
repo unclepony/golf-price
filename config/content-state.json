@@ -1323,8 +1323,8 @@
       "d": "2026-12-01"
     },
     "/p/callaway-paradym-aismoke-max-fairway": {
-      "h": "b96916c2c9065488",
-      "d": "2026-12-14"
+      "h": "f6f3f0a00470537f",
+      "d": "2026-12-15"
     },
     "/p/xxio13-fairway": {
       "h": "d3c6004d2d6d5eae",
@@ -2031,12 +2031,12 @@
       "d": "2026-12-13"
     },
     "/p/onoff-cbt526-fairway": {
-      "h": "644bf0da783b90f3",
-      "d": "2026-12-14"
+      "h": "180707095c65d2ce",
+      "d": "2026-12-15"
     },
     "/p/honma-beres09-fairway": {
-      "h": "e9761695cdafcfe5",
-      "d": "2026-12-14"
+      "h": "76cbfd1cd79bef71",
+      "d": "2026-12-15"
     },
     "/p/pxg-lightning-fairway": {
       "h": "780d75da1a1daa4a",
@@ -2943,16 +2943,16 @@
       "d": "2026-12-10"
     },
     "/p/honma-beres10-fairway": {
-      "h": "eb317cbe8f709ba8",
-      "d": "2026-12-14"
+      "h": "e538c45f76075a54",
+      "d": "2026-12-15"
     },
     "/p/wilson-dynapower-max-fairway": {
       "h": "cdd3c07c9d5cff1c",
       "d": "2026-12-10"
     },
     "/p/majesty-conquest-fairway": {
-      "h": "ca94ab1dca0525f5",
-      "d": "2026-12-14"
+      "h": "f81c0fd181b7344a",
+      "d": "2026-12-15"
     },
     "/p/cobra-optm-women-fairway": {
       "h": "c6b49a96a7994f91",
@@ -3147,8 +3147,8 @@
       "d": "2026-12-14"
     },
     "/p/yamaha-rmx-vd-fairway": {
-      "h": "3399b2b84ffbef58",
-      "d": "2026-12-14"
+      "h": "65205e22a2d0dda8",
+      "d": "2026-12-15"
     },
     "/p/callaway-gbb23-hybrid": {
       "h": "c5a86f892bc99567",
@@ -3279,16 +3279,16 @@
       "d": "2026-12-13"
     },
     "/p/majesty-prestigio14-fairway": {
-      "h": "f524569eed690249",
-      "d": "2026-12-14"
+      "h": "b15625fcbc8fa5c0",
+      "d": "2026-12-15"
     },
     "/p/honma-beres-aizu-fairway": {
       "h": "5e181f4394c1df4b",
       "d": "2026-12-13"
     },
     "/p/bridgestone-bx2ht-fairway": {
-      "h": "beccabff89cbaf9a",
-      "d": "2026-12-14"
+      "h": "1f19edb2d3b5f599",
+      "d": "2026-12-15"
     },
     "/p/ping-g440hl-hybrid": {
       "h": "866de5abf6190f6f",
@@ -4771,8 +4771,8 @@
       "d": "2026-12-13"
     },
     "/p/ryoma-f-fairway": {
-      "h": "eae0b81bf52545b9",
-      "d": "2026-12-14"
+      "h": "ee51f7b8c75f5bc1",
+      "d": "2026-12-15"
     },
     "/p/yamaha-drivestar-fairway": {
       "h": "88e32f8be99fe69f",
@@ -4827,7 +4827,11 @@
       "d": "2026-12-14"
     },
     "/p/srixon-zxi-rkt-max-driver": {
-      "h": "370ef2a0d1db7cbd",
+      "h": "3244374d6d07094f",
+      "d": "2026-12-15"
+    },
+    "/p/prgr-rs-just-fairway": {
+      "h": "154b5bc090b13a93",
       "d": "2026-12-15"
     },
     "/c/driver": {
@@ -4835,8 +4839,8 @@
       "d": "2026-12-15"
     },
     "/c/wood": {
-      "h": "f41e4dfe03e42b92",
-      "d": "2026-12-14"
+      "h": "96e3eb4291bea391",
+      "d": "2026-12-15"
     },
     "/c/utility": {
       "h": "ba4c8d4fc064bd0e",
@@ -4891,8 +4895,8 @@
       "d": "2026-12-15"
     },
     "/g/fairway-wood-recommend": {
-      "h": "1120831ca19172dd",
-      "d": "2026-12-14"
+      "h": "3f6f42bcc2e6840c",
+      "d": "2026-12-15"
     },
     "/g/utility-recommend": {
       "h": "ccf325d4863868d0",
@@ -4987,8 +4991,8 @@
       "d": "2026-12-14"
     },
     "/g/fairway-wood-recommend-intermediate": {
-      "h": "6253342bc80fddc5",
-      "d": "2026-12-14"
+      "h": "a4c2d7fb4e90825d",
+      "d": "2026-12-15"
     },
     "/g/fairway-wood-recommend-advanced": {
       "h": "610c9b1f1c89b563",
@@ -5215,7 +5219,7 @@
       "d": "2026-12-12"
     },
     "/": {
-      "h": "1b7fcb33c42ff829",
+      "h": "2b26a31ecf281ad1",
       "d": "2026-12-15"
     },
     "/about": {
@@ -6564,11 +6568,6 @@
       "d": "2026-12-15"
     },
     {
-      "url": "/p/srixon-zxi-rkt-max-driver",
-      "kind": "new",
-      "d": "2026-12-15"
-    },
-    {
       "url": "/c/driver",
       "kind": "updated",
       "d": "2026-12-15"
@@ -6599,11 +6598,6 @@
       "d": "2026-12-15"
     },
     {
-      "url": "/",
-      "kind": "updated",
-      "d": "2026-12-15"
-    },
-    {
       "url": "/vs/callaway-elyte-driver-vs-callaway-quantum-tdmax-driver",
       "kind": "updated",
       "d": "2026-12-15"
@@ -6620,6 +6614,81 @@
     },
     {
       "url": "/vs/callaway-quantum-td-driver-vs-callaway-quantum-tdmax-driver",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/callaway-paradym-aismoke-max-fairway",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/onoff-cbt526-fairway",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/honma-beres09-fairway",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/honma-beres10-fairway",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/majesty-conquest-fairway",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/yamaha-rmx-vd-fairway",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/majesty-prestigio14-fairway",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/bridgestone-bx2ht-fairway",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/ryoma-f-fairway",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/srixon-zxi-rkt-max-driver",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/prgr-rs-just-fairway",
+      "kind": "new",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/c/wood",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/g/fairway-wood-recommend",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/g/fairway-wood-recommend-intermediate",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/",
       "kind": "updated",
       "d": "2026-12-15"
     }
