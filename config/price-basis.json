@@ -298,6 +298,10 @@
       "won": 297000,
       "d": "2026-11-08"
     },
+    "bushnell-golf-stand": {
+      "won": 279000,
+      "d": "2026-12-15"
+    },
     "bushnell-pro-x3": {
       "won": 720000,
       "d": "2026-11-08"
@@ -3281,6 +3285,22 @@
     "pxg-0311xp-gen8-iron": {
       "won": 2520000,
       "d": "2026-12-09"
+    },
+    "pxg-85-premium-hybrid-stand": {
+      "won": 981600,
+      "d": "2026-12-15"
+    },
+    "pxg-85-prolite-stand": {
+      "won": 719600,
+      "d": "2026-12-15"
+    },
+    "pxg-85-superlight-cart": {
+      "won": 708700,
+      "d": "2026-12-15"
+    },
+    "pxg-9-molded-mid-tour-cart": {
+      "won": 828800,
+      "d": "2026-12-15"
     },
     "pxg-aluminum-lightweight-stand": {
       "won": 449000,
