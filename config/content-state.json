@@ -1003,8 +1003,8 @@
       "d": "2026-12-14"
     },
     "/p/titleist-t150-iron": {
-      "h": "e5a345dab30a03ad",
-      "d": "2026-12-14"
+      "h": "0415b06ece6cb19c",
+      "d": "2026-12-15"
     },
     "/p/taylormade-p7cb-iron": {
       "h": "b948ccd383479954",
@@ -1375,8 +1375,8 @@
       "d": "2026-11-22"
     },
     "/p/ping-i530-iron": {
-      "h": "e0bb0d617c758d6c",
-      "d": "2026-12-14"
+      "h": "ea3a3a1af276ec40",
+      "d": "2026-12-15"
     },
     "/p/ping-i230-iron": {
       "h": "18fd7bb00d8a598b",
@@ -1395,8 +1395,8 @@
       "d": "2026-12-12"
     },
     "/p/mizuno-pro-245-iron": {
-      "h": "d491dc5a1654f92f",
-      "d": "2026-12-14"
+      "h": "f6c6f15e5e43eea5",
+      "d": "2026-12-15"
     },
     "/p/srixon-zxi4-iron": {
       "h": "8d9d565a8674e3f6",
@@ -1743,8 +1743,8 @@
       "d": "2026-12-12"
     },
     "/p/mizuno-pro-s3-iron": {
-      "h": "e17de84b0c420b3a",
-      "d": "2026-12-14"
+      "h": "ad69a8048edfc607",
+      "d": "2026-12-15"
     },
     "/p/mizuno-jpx923-hotmetal-iron": {
       "h": "0a6c00eb422e24ab",
@@ -2351,16 +2351,16 @@
       "d": "2026-12-12"
     },
     "/p/taylormade-p7mc-iron": {
-      "h": "231867447463ebd4",
-      "d": "2026-12-14"
+      "h": "05fa7c7d86e437bf",
+      "d": "2026-12-15"
     },
     "/p/taylormade-p790-2025-iron": {
       "h": "0cbdef5e1cb31abe",
       "d": "2026-12-12"
     },
     "/p/pxg-0311t-gen8-iron": {
-      "h": "60c6891b253e6d20",
-      "d": "2026-12-14"
+      "h": "670a2778afc7484a",
+      "d": "2026-12-15"
     },
     "/p/cleveland-rtx-fullface2-wedge": {
       "h": "4d328e2eb86cf7c0",
@@ -2695,8 +2695,8 @@
       "d": "2026-12-12"
     },
     "/p/callaway-apex-ai150-iron": {
-      "h": "f2a5306716ef20c1",
-      "d": "2026-12-14"
+      "h": "c3fb061d79b750d3",
+      "d": "2026-12-15"
     },
     "/p/pxg-0311p-gen8-iron": {
       "h": "67a8f21eecb9a9f5",
@@ -4835,7 +4835,11 @@
       "d": "2026-12-15"
     },
     "/p/cobra-dsadapt-max-women-iron": {
-      "h": "2783996cef4d2150",
+      "h": "6248349b4e6a968e",
+      "d": "2026-12-15"
+    },
+    "/p/fourteen-tb5-forged-iron": {
+      "h": "09247f427aa18af0",
       "d": "2026-12-15"
     },
     "/c/driver": {
@@ -4851,7 +4855,7 @@
       "d": "2026-12-14"
     },
     "/c/iron": {
-      "h": "b53e753cd2a96108",
+      "h": "3c9aed325a58b8de",
       "d": "2026-12-15"
     },
     "/c/wedge": {
@@ -4911,8 +4915,8 @@
       "d": "2026-12-13"
     },
     "/g/iron-recommend": {
-      "h": "b4e5d6de2b98260f",
-      "d": "2026-12-14"
+      "h": "efdaef9919614ac4",
+      "d": "2026-12-15"
     },
     "/g/womens-utility-recommend": {
       "h": "0f18aaacbde1ec76",
@@ -5047,8 +5051,8 @@
       "d": "2026-12-14"
     },
     "/g/iron-recommend-advanced": {
-      "h": "184fba5333f3e023",
-      "d": "2026-12-14"
+      "h": "edb5531800db6e8f",
+      "d": "2026-12-15"
     },
     "/g/iron-recommend-pro": {
       "h": "2e11444914956bf8",
@@ -5223,7 +5227,7 @@
       "d": "2026-12-12"
     },
     "/": {
-      "h": "f86943db2f600403",
+      "h": "693c9fdd675452f5",
       "d": "2026-12-15"
     },
     "/about": {
@@ -7072,16 +7076,6 @@
       "d": "2026-12-15"
     },
     {
-      "url": "/p/cobra-dsadapt-max-women-iron",
-      "kind": "new",
-      "d": "2026-12-15"
-    },
-    {
-      "url": "/c/iron",
-      "kind": "updated",
-      "d": "2026-12-15"
-    },
-    {
       "url": "/g/fairway-wood-recommend",
       "kind": "updated",
       "d": "2026-12-15"
@@ -7097,12 +7091,72 @@
       "d": "2026-12-15"
     },
     {
-      "url": "/",
+      "url": "/vs/missile-axg-women-iron-vs-ping-gle4-women-iron",
       "kind": "updated",
       "d": "2026-12-15"
     },
     {
-      "url": "/vs/missile-axg-women-iron-vs-ping-gle4-women-iron",
+      "url": "/p/titleist-t150-iron",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/ping-i530-iron",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/mizuno-pro-245-iron",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/mizuno-pro-s3-iron",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/taylormade-p7mc-iron",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/pxg-0311t-gen8-iron",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/callaway-apex-ai150-iron",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/cobra-dsadapt-max-women-iron",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/p/fourteen-tb5-forged-iron",
+      "kind": "new",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/c/iron",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/g/iron-recommend",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/g/iron-recommend-advanced",
+      "kind": "updated",
+      "d": "2026-12-15"
+    },
+    {
+      "url": "/",
       "kind": "updated",
       "d": "2026-12-15"
     }
