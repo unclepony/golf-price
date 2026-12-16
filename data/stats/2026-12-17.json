@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "saved": "2026-12-17T07:29+09:00",
+  "by": {
+    "bot": {
+      "OAI-SearchBot|/c/ball": 4,
+      "OAI-SearchBot|/c/driver": 7,
+      "OAI-SearchBot|/c/iron": 7,
+      "OAI-SearchBot|/c/rangefinder": 4,
+      "OAI-SearchBot|/c/shoes": 3,
+      "OAI-SearchBot|/g/golf-bag-recommend": 4,
+      "OAI-SearchBot|/g/golf-ball-compare": 3,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 3,
+      "OAI-SearchBot|/g/iron-recommend": 4,
+      "OAI-SearchBot|/g/rangefinder-recommend": 4,
+      "OAI-SearchBot|/robots.txt": 1,
+      "Yeti|/": 1,
+      "Yeti|/robots.txt": 1,
+      "bingbot|/g/golf-ball-compare-pro": 1,
+      "bingbot|/g/golf-watch-recommend-intermediate": 1,
+      "bingbot|/p/cleveland-cgc23078i-cart": 1,
+      "bingbot|/p/srixon-s166-cart": 1,
+      "bingbot|/qa/garmin-r10-vs-voicecaddie-sc4": 1,
+      "bingbot|/robots.txt": 2,
+      "bingbot|/sitemap-products.xml": 1,
+      "bingbot|/sitemap.xml": 2
+    }
+  },
+  "journey": []
+}
