@@ -1,39 +1,33 @@
 {
   "_설명": "src/prices/coupang-refresh.mjs 가 관리한다. 상품 id → { price: 1.5배 넘게 튄 API 값(반영 보류), held: 그때 유지한 직전 값, first: 처음 본 날, last: 마지막으로 본 날 }. 다음 날 이후 같은 값이 다시 나오면 반영하고 지운다.",
-  "ua-phantom-fore-boa-shoes": {
-    "price": 201300,
-    "held": 107900,
-    "first": "2026-12-13",
-    "last": "2026-12-13"
-  },
   "yamaha-cs-women-driver": {
     "price": 265000,
     "held": 399000,
     "first": "2026-12-12",
     "last": "2026-12-12"
   },
-  "honma-d1": {
-    "price": 12000,
-    "held": 22000,
-    "first": "2026-12-14",
-    "last": "2026-12-14"
+  "empire-training-grip-g2681": {
+    "price": 17520,
+    "held": 28200,
+    "first": "2026-12-16",
+    "last": "2026-12-16"
   },
-  "honma-kiwami6-women-fairway": {
-    "price": 425000,
-    "held": 228000,
-    "first": "2026-12-14",
-    "last": "2026-12-14"
+  "honma-beres09-hybrid": {
+    "price": 980000,
+    "held": 523130,
+    "first": "2026-12-16",
+    "last": "2026-12-16"
   },
-  "bridgestone-e12-straight": {
-    "price": 61720,
-    "held": 32960,
-    "first": "2026-12-14",
-    "last": "2026-12-14"
+  "honma-bezeal3-women-fairway": {
+    "price": 209000,
+    "held": 315000,
+    "first": "2026-12-16",
+    "last": "2026-12-16"
   },
-  "icheck-stay-tee": {
-    "price": 29600,
-    "held": 15800,
-    "first": "2026-12-14",
-    "last": "2026-12-14"
+  "mmc-putting-gate": {
+    "price": 12250,
+    "held": 6800,
+    "first": "2026-12-16",
+    "last": "2026-12-16"
   }
 }

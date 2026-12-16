@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "saved": "2026-12-15T21:09+09:00",
+  "saved": "2026-12-16T16:46+09:00",
   "by": {
     "act": {
       "직접·북마크|/": 3,
@@ -27,7 +27,7 @@
       "AS3559 Korea Telecom": 1,
       "AS4766 Korea Telecom": 12,
       "AS9318 SK Broadband Co Ltd": 1,
-      "AS9644 SK Telecom": 4
+      "AS9644 SK Telecom": 6
     },
     "asncamp": {
       "AS10036 DLIVE Cable TV|youtube / video / c-golf-shoes-recommend-all|PC": 1,
@@ -38,13 +38,15 @@
       "AS4766 Korea Telecom|chatgpt.com|모바일": 2,
       "AS9318 SK Broadband Co Ltd|chatgpt.com|모바일": 1,
       "AS9644 SK Telecom|chatgpt.com|모바일": 1,
+      "AS9644 SK Telecom|youtube / comment / c-golf-shoes-recommend-all|PC": 2,
       "AS9644 SK Telecom|youtube / video / c-golf-shoes-recommend-all|PC": 1
     },
     "bot": {
-      "ChatGPT-User|/": 7,
+      "ChatGPT-User|/": 9,
       "ChatGPT-User|/p/blacktee-shot5": 1,
       "ChatGPT-User|/p/caddytalk-minion2": 1,
       "ChatGPT-User|/p/planstick-swing-plate": 1,
+      "ChatGPT-User|/p/sangsang-hip-turner": 1,
       "Claude-User|/": 2,
       "Claude-User|/about": 1,
       "Claude-User|/c/driver": 1,
@@ -58,35 +60,38 @@
       "Claude-User|/robots.txt": 2,
       "Claude-User|/sitemap.xml": 1,
       "Claude-User|/vs/taylormade-qi35-rescue-vs-taylormade-qi10-rescue": 1,
+      "ClaudeBot|/robots.txt": 1,
       "GPTBot|/sitemap.xml": 1,
       "Googlebot|/c/shoes": 2,
       "Googlebot|/g/golf-shoes-recommend": 2,
-      "Googlebot|/robots.txt": 4,
-      "Googlebot|/sitemap.xml": 1,
+      "Googlebot|/robots.txt": 5,
+      "Googlebot|/sitemap.xml": 2,
       "OAI-SearchBot|/": 1,
-      "OAI-SearchBot|/c/bag": 6,
+      "OAI-SearchBot|/c/bag": 7,
       "OAI-SearchBot|/c/ball": 4,
-      "OAI-SearchBot|/c/driver": 14,
+      "OAI-SearchBot|/c/driver": 18,
       "OAI-SearchBot|/c/glove": 1,
-      "OAI-SearchBot|/c/iron": 15,
+      "OAI-SearchBot|/c/iron": 18,
       "OAI-SearchBot|/c/practice": 1,
       "OAI-SearchBot|/c/putter": 1,
-      "OAI-SearchBot|/c/rangefinder": 9,
-      "OAI-SearchBot|/c/shoes": 10,
+      "OAI-SearchBot|/c/rangefinder": 11,
+      "OAI-SearchBot|/c/shoes": 13,
+      "OAI-SearchBot|/c/utility": 1,
       "OAI-SearchBot|/c/wood": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-beginner": 1,
       "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
       "OAI-SearchBot|/g/fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend-advanced": 1,
       "OAI-SearchBot|/g/fairway-wood-recommend-beginner": 1,
-      "OAI-SearchBot|/g/golf-bag-recommend": 10,
-      "OAI-SearchBot|/g/golf-ball-compare": 9,
+      "OAI-SearchBot|/g/golf-bag-recommend": 12,
+      "OAI-SearchBot|/g/golf-ball-compare": 10,
       "OAI-SearchBot|/g/golf-ball-compare-beginner": 1,
       "OAI-SearchBot|/g/golf-ball-compare-pro": 1,
-      "OAI-SearchBot|/g/golf-gift-guide-2026": 8,
+      "OAI-SearchBot|/g/golf-gift-guide-2026": 10,
       "OAI-SearchBot|/g/golf-glove-recommend": 1,
       "OAI-SearchBot|/g/golf-shoes-recommend": 1,
       "OAI-SearchBot|/g/golf-watch-recommend-intermediate": 1,
-      "OAI-SearchBot|/g/iron-recommend": 8,
+      "OAI-SearchBot|/g/iron-recommend": 10,
       "OAI-SearchBot|/g/iron-recommend-advanced": 1,
       "OAI-SearchBot|/g/iron-recommend-beginner": 1,
       "OAI-SearchBot|/g/iron-recommend-intermediate": 1,
@@ -96,7 +101,7 @@
       "OAI-SearchBot|/g/putter-recommend": 1,
       "OAI-SearchBot|/g/putter-recommend-advanced": 1,
       "OAI-SearchBot|/g/putter-recommend-intermediate": 1,
-      "OAI-SearchBot|/g/rangefinder-recommend": 8,
+      "OAI-SearchBot|/g/rangefinder-recommend": 10,
       "OAI-SearchBot|/g/rangefinder-recommend-intermediate": 1,
       "OAI-SearchBot|/g/utility-recommend": 1,
       "OAI-SearchBot|/g/utility-recommend-advanced": 1,
@@ -114,18 +119,26 @@
       "OAI-SearchBot|/g/womens-iron-recommend-intermediate": 1,
       "OAI-SearchBot|/g/womens-shoes-recommend": 1,
       "OAI-SearchBot|/g/womens-shoes-recommend-beginner": 1,
+      "OAI-SearchBot|/p/bushnell-golf-stand": 1,
       "OAI-SearchBot|/p/cobra-dsadapt-max-women-iron": 1,
       "OAI-SearchBot|/p/fourteen-tb5-forged-iron": 1,
       "OAI-SearchBot|/p/ping-g440-hybrid": 1,
       "OAI-SearchBot|/p/prgr-rs-just-fairway": 1,
+      "OAI-SearchBot|/p/pxg-85-premium-hybrid-stand": 1,
+      "OAI-SearchBot|/p/pxg-85-prolite-stand": 1,
+      "OAI-SearchBot|/p/pxg-85-superlight-cart": 1,
+      "OAI-SearchBot|/p/pxg-9-molded-mid-tour-cart": 1,
+      "OAI-SearchBot|/qa/golf-bag-stand-vs-caddie": 1,
       "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
       "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
       "OAI-SearchBot|/qa/golf-swing-analyzer-beginner": 1,
-      "OAI-SearchBot|/robots.txt": 4,
+      "OAI-SearchBot|/robots.txt": 6,
       "PerplexityBot|/c/shoes": 1,
       "PerplexityBot|/g/rangefinder-recommend": 1,
       "PerplexityBot|/p/caddytalk-minion2": 1,
       "PerplexityBot|/robots.txt": 2,
+      "Yeti|/": 1,
+      "Yeti|/robots.txt": 1,
       "bingbot|/c/bag": 1,
       "bingbot|/c/ball": 1,
       "bingbot|/c/rangefinder": 1,
@@ -140,18 +153,21 @@
       "bingbot|/p/ping-scottsdale-tec-ally-blue-onset-putter": 1,
       "bingbot|/p/prgr-crystalegg-women-utility": 1,
       "bingbot|/p/prgr-superegg2026-women-utility": 1,
+      "bingbot|/p/pxg-battle-ready2-bat-attack-putter": 1,
       "bingbot|/p/skechers-go-golf-elite-6-women-shoes": 1,
       "bingbot|/p/srixon-zxiu-utility": 1,
       "bingbot|/p/taylormade-hitoe3-wedge": 1,
+      "bingbot|/p/taylormade-mg3-wedge": 1,
       "bingbot|/p/titleist-t250-iron": 1,
       "bingbot|/p/volvik-condor-s4": 1,
+      "bingbot|/p/winnerspirit-miracle-205": 1,
       "bingbot|/qa/golf-gps-watch-beginner": 1,
       "bingbot|/robots.txt": 2,
       "bingbot|/sitemap-products.xml": 1,
       "bingbot|/sitemap.xml": 1
     },
     "cty": {
-      "KR": 21,
+      "KR": 23,
       "TR": 2
     },
     "depth": {
@@ -173,7 +189,7 @@
       "/|첫 화면": 2
     },
     "dev": {
-      "PC": 15,
+      "PC": 17,
       "모바일": 8
     },
     "hour": {
@@ -185,6 +201,7 @@
       "18": 4,
       "19": 1,
       "20": 1,
+      "23": 2,
       "01": 1,
       "07": 4,
       "09": 1
@@ -194,7 +211,7 @@
       "/c|PC|직접·지인": 2,
       "/c|모바일|외부": 1,
       "/c|모바일|직접·지인": 2,
-      "/g|PC|외부": 7,
+      "/g|PC|외부": 9,
       "/g|PC|직접·지인": 1,
       "/p|모바일|외부": 4,
       "/p|모바일|직접·지인": 1,
@@ -248,7 +265,7 @@
       "/c/shoes": 7,
       "/g/driver-recommend-2026": 1,
       "/g/fairway-wood-recommend": 2,
-      "/g/golf-shoes-recommend": 5,
+      "/g/golf-shoes-recommend": 7,
       "/p/apex-7iron-short-trainer": 1,
       "/p/cleveland-smartsole-chipper": 1,
       "/p/galaxy-watch8-classic-golf": 2,
@@ -271,7 +288,7 @@
       "직접·북마크": 8,
       "카카오톡": 1,
       "캠페인: chatgpt.com": 10,
-      "캠페인: youtube": 4
+      "캠페인: youtube": 6
     },
     "refland": {
       "직접·북마크|/": 2,
@@ -285,10 +302,11 @@
       "캠페인: chatgpt.com|/p/galaxy-watch8-classic-golf": 2,
       "캠페인: chatgpt.com|/p/lag-shot-7iron-trainer": 1,
       "캠페인: youtube|/g/fairway-wood-recommend": 2,
-      "캠페인: youtube|/g/golf-shoes-recommend": 2
+      "캠페인: youtube|/g/golf-shoes-recommend": 4
     },
     "refurl": {
       "chatgpt.com": 10,
+      "youtube / comment / c-golf-shoes-recommend-all": 2,
       "youtube / video / c-golf-shoes-recommend-all": 2,
       "youtube / video / t-fairway-wood-recommend-2": 2
     },
@@ -296,7 +314,7 @@
       "/c/shoes": 5,
       "/g/driver-recommend-2026": 1,
       "/g/fairway-wood-recommend": 2,
-      "/g/golf-shoes-recommend": 5,
+      "/g/golf-shoes-recommend": 7,
       "/p/apex-7iron-short-trainer": 1,
       "/p/cleveland-smartsole-chipper": 1,
       "/p/honma-beres-aizu-iron": 2,
@@ -307,12 +325,12 @@
     "seendev": {
       "/c|PC": 4,
       "/c|모바일": 1,
-      "/g|PC": 8,
+      "/g|PC": 10,
       "/p|PC": 6,
       "/p|모바일": 3
     },
     "seenpos": {
-      "결론 표": 13,
+      "결론 표": 15,
       "상세 끝 구매 상자": 1,
       "상품 페이지": 8
     },
@@ -320,7 +338,7 @@
       "직접·북마크": 9,
       "카카오톡": 1,
       "캠페인: chatgpt.com": 8,
-      "캠페인: youtube": 4
+      "캠페인: youtube": 6
     },
     "skip": {
       "데이터센터 AS16509 AWS Asia Pacific (Seoul) Regio": 3
@@ -372,7 +390,7 @@
       "/c/shoes": 7,
       "/g/driver-recommend-2026": 1,
       "/g/fairway-wood-recommend": 2,
-      "/g/golf-shoes-recommend": 5,
+      "/g/golf-shoes-recommend": 7,
       "/p/apex-7iron-short-trainer": 1,
       "/p/cleveland-smartsole-chipper": 1,
       "/p/galaxy-watch8-classic-golf": 2,
@@ -383,7 +401,7 @@
       "/": 1,
       "/c/shoes": 3,
       "/g/fairway-wood-recommend": 2,
-      "/g/golf-shoes-recommend": 5,
+      "/g/golf-shoes-recommend": 7,
       "/p/cleveland-smartsole-chipper": 1,
       "/p/galaxy-watch8-classic-golf": 2,
       "/p/lag-shot-7iron-trainer": 1,
