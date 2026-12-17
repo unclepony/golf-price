@@ -1,0 +1,42 @@
+{
+ "golfbuddy-atom": {
+  "none": "검색 8개 중 조건 맞는 상품 없음",
+  "seen": [
+   "골프버디 보이스 AI 터치 거리측정기 SMART Rangefinder, 블랙, VOICE AI",
+   "제로피터 골프클럽 자동 스펙 측정기 1대, 매장용 장비, 상담 후 방문 설치, 100개, 실버(스테인레스)",
+   "NICESUN 초경량 초고속 고정밀 미니 골프 거리측정기 휴대용 골프 거리측정기, 블랙, GF08",
+   "보이스캐디 골프거리측정기 LASER FIT 2, LASER FIT 2, 미스트 그레이",
+   "GOLF BUDDY 골프버디 보이스3S+ 음성형 GPS 골프거리측정기 국내배송(시계밴드포함) 블루/사은품 볼빅골프마블세트, BLUE, VOICE 3S+"
+  ]
+ },
+ "garmin-approach-z82": {
+  "link": "https://link.coupang.com/re/AFFSDP?lptag=AF1139540&pageKey=9873586750&itemId=29579405507&vendorItemId=96483753915&traceid=V0-153-18b4f900f440a7a9&requestid=20261217132319600124442275&token=31850C%7CMIXED&pt=0&slot=9",
+  "title": "Garmin Approach S70 골프 GPS Z82 Rangefinder - 1.2 AMOLED 터치스크린 디스플레이 43K 코스 최대 450야드 범위 풍속 토너먼트 모드",
+  "rocket": false,
+  "productId": "9873586750",
+  "price": 2067200,
+  "image": "https://ads-partners.coupang.com/image1/y_KS0FUX19L9rLw2ywvhOaF1WFlswkF1j2R-XSz_xlL1Mlia0VMsB6NTiwpRwvw_cSPH5WKN7ukncK1gUVSdZw_a3eLkup_s9tFNSP_VAFgrrXDgYkWkLcd7eWsP8lWl4W8vq1Pp2FT3_BvkO7OtEzrk95nVSHlex6qazMzgzI1HwaIKA820Y57IPeFaKGI0oFhDPKqBLxIKcNgqNY0yzErkqPNI87pSr_o6lfDkW4VZtM0UzjYLHKQ7aKTYfSQWCnYXkaBnT3dyyzvZcUOKPq9yjyxIX9fAP2wu0PlXtWKKzFuoncCbOlaxjZYLlJK34pP2f0lHlZvvLA0wBSy5wnOR_b1DxLS_tcYWNwn38N36lNGENlvtEeE6mx2Hh5VSbJVmjNrucJQ6agtgev44B_5u0aF6xxclvOJ3yPp7ooG7J5scbbk88MPgf-285laKvyLvMqJDcIpMBHIKJlaUDPKmPGc8_1C8OXZkJ0OLWTBqUwOxtl8KLTqavKUSOTfn_kpCXzhc-1mA0REUEvJthF9QouQ4JNs-8vofI_-V9ez26IJeEwLE1CYgW1llkWkix0a2PL1eoe0lZMCn-IwXnM4mIXk=",
+  "checked": "2026-12-17",
+  "cands": 10
+ },
+ "voicecaddie-el3": {
+  "none": "검색 10개 중 조건 맞는 상품 없음",
+  "seen": [
+   "보이스캐디 SL mini SL 미니 LASER형 거리측정기 The Black Edition, 화이트, SL mini",
+   "보이스캐디 레이저 핏 골프 거리 측정기, Laser FIT, 메탈 베이지",
+   "보이스캐디 L6 플러스 레이저 거리측정기, L6 PLUS, 베이지",
+   "인피테 캐리뷰 미니 레이저 골프 거리측정기 삼각측정 와이드 디스플레이 + 자석파우치, 오프화이트, IXG3000",
+   "이누어 미니 초경량 레이저 골프 거리측정기 7배율 23mm U1, 화이트, U1"
+  ]
+ },
+ "golfbuddy-voice-ai-hd": {
+  "none": "검색 5개 중 조건 맞는 상품 없음",
+  "seen": [
+   "골프버디 보이스 AI 터치 거리측정기 SMART Rangefinder, 블랙, VOICE AI",
+   "GOLF BUDDY 골프버디 보이스 3S+ 음성형 GPS 골프거리측정기 국내배송(시계밴드 화이트,블랙 2개 포함), 블루, 3S+",
+   "GOLF BUDDY 골프버디 보이스3S+ 음성형 GPS 골프거리측정기 국내배송(시계밴드포함) 블루/사은품 볼빅골프마블세트, BLUE, VOICE 3S+",
+   "GOLF BUDDY 골프버디 보이스 3S+ 음성형 GPS 골프거리측정기 국내배송(시계밴드 화이트,블랙 중1개)+골프마스크증정, 블루, 3S+",
+   "GOLF BUDDY 골프버디 보이스 3S+ 음성형 GPS 골프거리측정기 국내배송(시계밴드 화이트,블랙 중1개 증정)+볼빅마블세트, 블랙, 3S+"
+  ]
+ }
+}
