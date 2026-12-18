@@ -1078,13 +1078,13 @@ ${card(hard || ei < 0 ? '성능 기준 추천' : '쉬움 기준 추천', man.eas
 </div></section>`;
 }
 // 모바일 하단 고정: 1위 상품 가격 보기
-function stickyBuy(pk, label = '1위', btnText = '1위 상품 가격 보기') {
+function stickyBuy(pk, label = '1위', btnText = '1위 상품 가격 보기', aria = '1위 상품 바로가기') {
   if (!pk) return '';
   const p = byId[pk.id].p;
   const sp = freshPrice(p.id);
   // 2026-11-19 셀프 개선: 상품 이름을 상품 상세(/p/) 링크로 — 10-20~11-18 고정 버튼 쿠팡 클릭 0건(가이드 페이지뷰 217), 쿠팡 클릭은 상품 페이지에서 가장 많이 남.
   // .sb-t 는 통째로 콘텐츠 지문에서 빠지므로(contentKey) '마지막 업데이트'·IndexNow 는 바뀌지 않는다
-  return `<div class="stickybuy" role="complementary" aria-label="1위 상품 바로가기"><span class="sb-t"><b>${esc(label)}</b> <a class="sb-p" href="/p/${p.id}">${esc(p.name)}</a>${sp ? ` · ${won(sp.won)}` : ''}</span>${buyBtn(p.id, 'btn sm', btnText)}</div>`;
+  return `<div class="stickybuy" role="complementary" aria-label="${esc(aria)}"><span class="sb-t"><b>${esc(label)}</b> <a class="sb-p" href="/p/${p.id}">${esc(p.name)}</a>${sp ? ` · ${won(sp.won)}` : ''}</span>${buyBtn(p.id, 'btn sm', btnText)}</div>`;
 }
 // 구형 모델이 실력별 1위일 때 이유와 최신 모델 1위
 function oldModelNote(g, reps) {
@@ -2000,6 +2000,18 @@ ${g ? `<a class="more-link" href="/g/${g.slug}">${esc(guideName(g))}에서 비�
   };
   const related = [...new Set(gp.items.map((it) => guideOfItem(it)).filter(Boolean))];
   const path = `/g/${gp.slug}`;
+  // 2026-12-18 저녁 관제탑: 첫 화면 '예산별 대표 선물' 표 + 바로 답 한 줄 + 휴대폰 하단 고정 버튼.
+  // 14일(12/04~17) 사람 방문 0 · ChatGPT-User 읽기 0 인데 OAI-SearchBot 은 하루 5→14 로 늘었다. 10/23 'AI 답변에 잘 나오게' 형식
+  // (첫 화면 결론 표·바로 답)이 이 쪽에만 없었다. 구간마다 config/gifts.json items 순서에서 가장 앞의 판매가 확인 상품. 대표가 가격 확인 여부로 바뀌므로
+  // 바로 답 문장도 지문에서 뺀다(sonnet 검토). 제목의 '크리스마스'는 1월 첫 주에 되돌릴 것.
+  const repOf = (x) => [...x.items].sort((a, b) => gp.items.indexOf(a) - gp.items.indexOf(b)).map((it) => it.id).find((id) => !GONE[id] && outHref(id) && freshPrice(id));
+  const reps = groups.map((x) => [x, repOf(x)]).filter(([, id]) => id);
+  const bandWord = (x) => x.b.h.split(':')[0].trim();
+  const giftTop = reps.length >= 2
+    ? `<section class="answer budget" aria-label="예산별 대표 선물"><!--phist--><p class="answer-lead"><b>바로 답:</b> ${reps.map(([x, id]) => `${esc(bandWord(x))}이면 <a href="/p/${id}">${esc(byId[id].p.name)}</a>`).join(', ')}부터 보세요. 사이즈·사양을 골라야 하는 클럽은 뺐습니다.</p><!--/phist--><h2 class="budget-h">예산별 대표 선물</h2><!--phist--><table class="answer-t"><thead><tr><th>예산</th><th>선물 · 종류</th><th>쿠팡 판매가</th></tr></thead><tbody>${reps
+        .map(([x, id]) => { const sp = freshPrice(id); return `<tr><td class="ar"><b>${esc(bandWord(x))}</b><small>${x.items.length}가지 중</small></td><td><a href="/p/${id}">${esc(byId[id].p.name)}</a><small>${esc(catName[byId[id].p.category] ?? '')}</small></td><td class="aw">${won(sp.won)}<small>${+sp.d.slice(5, 7)}.${+sp.d.slice(8, 10)} 확인</small><a class="answer-go" href="${esc(outHref(id))}" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a></td></tr>`; })
+        .join('')}</tbody></table><p class="note">예산 구간은 확인한 날짜의 쿠팡 판매가로 나눴고, 구간마다 판매가가 확인된 상품 가운데 이 목록 설정 순서에서 가장 앞의 상품입니다. 가격은 현재와 다를 수 있습니다. 표의 쿠팡 버튼은 쿠팡 파트너스 링크입니다.</p><!--/phist--></section>`
+    : '';
   writeText(
     join(OUT, 'g', `${gp.slug}.html`),
     layout({
@@ -2011,13 +2023,15 @@ ${g ? `<a class="more-link" href="/g/${g.slug}">${esc(guideName(g))}에서 비�
       body: `<nav class="crumb"><a href="/">홈</a> › ${esc(gp.h1)}</nav>
 <h1>${esc(gp.title)}</h1>
 ${updatedTag(gp.updated)}
+${giftTop}
 <section class="prose">${gp.intro.map((t) => `<p>${esc(t)}</p>`).join('')}</section>
 <nav class="toc">${groups.map((x) => `<a href="#budget-${x.i + 1}">${esc(x.b.h.split(':')[0])}</a>`).join('')}<a href="#tips">고르는 법</a><a href="#faq">자주 묻는 질문</a></nav>
 <p class="note">예산 구간은 확인한 날짜의 쿠팡 판매가로 나눴습니다. 가격은 옵션과 시점에 따라 달라질 수 있으니 구매 전 판매 페이지에서 확인하세요. 실력 단계와 가격대 표시는 각 상품을 비교한 가이드 기준입니다.</p>
 ${groups.map((x) => `<section id="budget-${x.i + 1}"><h2>${esc(x.b.h)}</h2><p>${esc(x.b.p)}</p>${x.items.map(itemHtml).join('')}</section>`).join('\n')}
 <section id="tips" class="prose"><h2>골프 선물 고르는 법</h2>${gp.tips.map((t) => `<h3>${esc(t.h)}</h3><p>${esc(t.p)}</p>`).join('')}</section>
 <section id="faq" class="prose"><h2>자주 묻는 질문</h2>${gp.faq.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</section>
-<section><h2>관련 비교 가이드</h2>${guideGrid(related)}</section>`,
+<section><h2>관련 비교 가이드</h2>${guideGrid(related)}</section>
+${reps.length ? stickyBuy({ id: reps[0][1] }, `${bandWord(reps[0][0])} 대표`, '가격 보기', '예산별 대표 선물 바로가기') : ''}`,
     }),
   );
 }
