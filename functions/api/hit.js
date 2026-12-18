@@ -146,6 +146,9 @@ export async function onRequestPost({ request, env, waitUntil }) {
     if (path.startsWith('/p/') && ['가격 보임', '가격 숨김', '링크 없음'].includes(b.ps)) rows.push(['pvprice', `${b.ps}|${path}`]);
     if (b.v) {
       rows.push(['visit', path], ['ref', src], ['refland', `${src}|${path}`], ['dev', device(ua)], ['landdev', `${pageKind(path)}|${device(ua)}|${ext ? '외부' : '직접·지인'}`], ['cty', String(request.cf?.country ?? '??').slice(0, 4)]);
+      // 가이드 쪽 하나하나의 바깥 착지 기기(2026-12-19 담당 에이전트) — 키 '가이드 주소|기기'. landdev 는 쪽 종류(/g)까지만이라
+      // 실험 판정 때 특정 가이드(예: 선물 가이드)의 휴대폰 착지를 빼거나 가이드별 휴대폰 이동률(journey 의 page·dev 와 견줌)을 낼 수 없었다
+      if (ext && path.startsWith('/g/')) rows.push(['landgdev', `${path}|${device(ua)}`]);
       // 통과한 방문의 네트워크(ASN)·시간대 — 유튜브 링크마다 하루 2번씩 들어오는 방문이 사람인지 검사기인지 망으로 가린다(2026-10-23 관제탑, youtubeking 과 같은 형식, 개인 식별 정보 아님)
       if (request.cf?.asn) rows.push(['asn', `AS${request.cf.asn} ${String(request.cf?.asOrganization ?? '').slice(0, 30)}`.trim()]);
       // 캠페인(utm) 방문의 망|캠페인|기기(2026-10-29, techprice 6c3978a 와 같은 형식) — 영상 링크마다 2번씩 오는 방문이 같은 망·PC·공개 직후인지 가린다
