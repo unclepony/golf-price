@@ -1,26 +1,8 @@
 {
   "_설명": "src/prices/coupang-refresh.mjs 가 관리한다. 상품 id → { price: 1.5배 넘게 튄 API 값(반영 보류), held: 그때 유지한 직전 값, first: 처음 본 날, last: 마지막으로 본 날 }. 다음 날 이후 같은 값이 다시 나오면 반영하고 지운다.",
-  "empire-training-grip-g2681": {
-    "price": 17520,
-    "held": 28200,
-    "first": "2026-12-16",
-    "last": "2026-12-16"
-  },
   "honma-beres09-hybrid": {
     "price": 980000,
     "held": 523130,
-    "first": "2026-12-16",
-    "last": "2026-12-16"
-  },
-  "honma-bezeal3-women-fairway": {
-    "price": 209000,
-    "held": 315000,
-    "first": "2026-12-16",
-    "last": "2026-12-16"
-  },
-  "mmc-putting-gate": {
-    "price": 12250,
-    "held": 6800,
     "first": "2026-12-16",
     "last": "2026-12-16"
   },
@@ -41,5 +23,35 @@
     "held": 350550,
     "first": "2026-12-18",
     "last": "2026-12-18"
+  },
+  "footjoy-spectrum-women-glove": {
+    "price": 36900,
+    "held": 21000,
+    "first": "2026-12-19",
+    "last": "2026-12-19"
+  },
+  "minyu-tent-practice-net": {
+    "price": 28900,
+    "held": 46900,
+    "first": "2026-12-19",
+    "last": "2026-12-19"
+  },
+  "taylormade-tp-genuine-leather-glove": {
+    "price": 22700,
+    "held": 42000,
+    "first": "2026-12-19",
+    "last": "2026-12-19"
+  },
+  "techskin-elite-fit-women-pair-glove": {
+    "price": 35000,
+    "held": 18720,
+    "first": "2026-12-19",
+    "last": "2026-12-19"
+  },
+  "ua-charged-breathe-2-sl-women-shoes": {
+    "price": 35600,
+    "held": 54100,
+    "first": "2026-12-19",
+    "last": "2026-12-19"
   }
 }
