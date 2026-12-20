@@ -575,19 +575,19 @@
       "d": "2026-12-18"
     },
     "/p/ping-g430lst-fairway": {
-      "h": "f759690246b596b0",
+      "h": "f6aeaae576cac8a2",
       "d": "2026-12-21"
     },
     "/p/honma-tw757-fairway": {
-      "h": "7a98c87425c93f12",
+      "h": "485d11f5e9cd28ec",
       "d": "2026-12-21"
     },
     "/p/srixon-zxmk2-fairway": {
-      "h": "5a6abc475a419bd2",
+      "h": "5a1305b549b57f9b",
       "d": "2026-12-21"
     },
     "/p/mizuno-stz230-fairway": {
-      "h": "49030991f16f68d7",
+      "h": "eed213a605dcb578",
       "d": "2026-12-21"
     },
     "/p/callaway-roguest-hybrid": {
@@ -971,7 +971,7 @@
       "d": "2026-12-17"
     },
     "/p/callaway-quantum-td-fairway": {
-      "h": "aafa097050e67853",
+      "h": "7a8f497346db8977",
       "d": "2026-12-21"
     },
     "/p/callaway-quantum-max-iron": {
@@ -2323,7 +2323,7 @@
       "d": "2026-12-17"
     },
     "/p/callaway-elyte-td-fairway": {
-      "h": "20713c2bd1b47c93",
+      "h": "512326d371ff4283",
       "d": "2026-12-21"
     },
     "/p/ping-g430max-fairway": {
@@ -4631,7 +4631,7 @@
       "d": "2026-12-18"
     },
     "/p/taylormade-qi4d-tour-fairway": {
-      "h": "d4856f9295186170",
+      "h": "747814cc59cbf1cd",
       "d": "2026-12-21"
     },
     "/p/callaway-quantum-ti-fairway": {
@@ -5003,7 +5003,7 @@
       "d": "2026-12-21"
     },
     "/c/wood": {
-      "h": "e48ca7b088395090",
+      "h": "0eecbf2ec43fd6d5",
       "d": "2026-12-21"
     },
     "/c/utility": {
@@ -5059,7 +5059,7 @@
       "d": "2026-12-21"
     },
     "/g/fairway-wood-recommend": {
-      "h": "5cd72af963d91562",
+      "h": "cbf87681ca7bc754",
       "d": "2026-12-21"
     },
     "/g/utility-recommend": {
@@ -5163,7 +5163,7 @@
       "d": "2026-12-21"
     },
     "/g/fairway-wood-recommend-pro": {
-      "h": "83ac1a26051ec23b",
+      "h": "66740ba135ed877b",
       "d": "2026-12-21"
     },
     "/g/utility-recommend-beginner": {
@@ -5383,7 +5383,7 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "5196b865c86bdfb9",
+      "h": "f22c01683977745f",
       "d": "2026-12-21"
     },
     "/about": {
@@ -5571,7 +5571,7 @@
       "d": "2026-11-15"
     },
     "/vs/callaway-elyte-td-fairway-vs-callaway-roguest-fairway": {
-      "h": "a8f160198c997b47",
+      "h": "f2c95b8e8ce1fefe",
       "d": "2026-12-21"
     },
     "/vs/callaway-elyte-tdmax-driver-vs-callaway-elyte-x-driver": {
@@ -5635,7 +5635,7 @@
       "d": "2026-12-21"
     },
     "/vs/callaway-quantum-td-fairway-vs-callaway-roguest-fairway": {
-      "h": "b89fa33a8159000d",
+      "h": "33dc4527d8568b44",
       "d": "2026-12-21"
     },
     "/vs/callaway-quantum-women-hybrid-vs-callaway-elyte-women-hybrid": {
@@ -5847,7 +5847,7 @@
       "d": "2026-12-16"
     },
     "/vs/mizuno-stz230-fairway-vs-callaway-quantum-td-fairway": {
-      "h": "c5b505dbcdc2b34e",
+      "h": "b1c371b1972d9620",
       "d": "2026-12-21"
     },
     "/vs/mizuno-stz230-fairway-vs-ping-g430lst-fairway": {
@@ -6219,5 +6219,76 @@
       "d": "2026-10-19"
     }
   },
-  "pending": []
+  "pending": [
+    {
+      "url": "/p/ping-g430lst-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/honma-tw757-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/srixon-zxmk2-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/mizuno-stz230-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-quantum-td-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-elyte-td-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/taylormade-qi4d-tour-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/c/wood",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/g/fairway-wood-recommend",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/g/fairway-wood-recommend-pro",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/vs/callaway-elyte-td-fairway-vs-callaway-roguest-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/vs/callaway-quantum-td-fairway-vs-callaway-roguest-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/vs/mizuno-stz230-fairway-vs-callaway-quantum-td-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    }
+  ]
 }
