@@ -2206,7 +2206,7 @@ const HOME_BEGIN = (() => {
     const pk = g && stageTop(g, '초심자');
     return pk && stageRank(g, pk.id)?.r && byId[pk.id] && !GONE[pk.id] ? `<a href="/g/${slug}">${esc(label)}</a> <a href="/p/${pk.id}"><b>${esc(byId[pk.id].p.name)}</b></a>` : '';
   }).filter(Boolean);
-  return items.length >= 5 ? `<p class="answer-lead"><b>분야별 초보 1위:</b> ${items.join(' · ')} (각 비교 가이드 결론 표 기준, 주관적 편집 점수)</p>` : '';
+  return items.length >= 5 ? `<p class="answer-lead home-begin"><b>분야별 초보 1위:</b> ${items.join(' · ')} (각 비교 가이드 결론 표 기준, 주관적 편집 점수)</p>` : '';
 })();
 // 최근 가격 하락: API 기록이 7일 이상 쌓인 상품 중 7일 전보다 3% 이상 내린 것
 const drops = tracked

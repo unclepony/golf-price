@@ -57,7 +57,8 @@
   const nr = !fresh && !prev ? (!same && jr.tr.length > 1 ? jr.tr[jr.tr.length - 2] : location.pathname) : '';
   beacon({ t: 'pv', v: fresh ? 1 : 0, ...(prev && { f: prev }), ...(nr && { nr }), ...(ps && { ps }), ...(nw && { nw }) });
   const navWhere = (a) =>
-    a.closest('.stickybuy') ? '하단 고정 바' // 2026-11-19: 고정 바의 1위 상품 이름 → 상품 상세
+    a.closest('.home-begin') ? '홈 초보 1위' // 2026-12-21 아침 관제탑: #72 판정 때 홈→/g·/p 이동 6이 이 줄에서 났는지 '본문'과 가를 수 없었음
+    : a.closest('.stickybuy') ? '하단 고정 바' // 2026-11-19: 고정 바의 1위 상품 이름 → 상품 상세
     : a.closest('.pd-peer') ? '같은 비교 다른 상품'
     : a.closest('.pd-alt') ? '대체 상품'
     : a.closest('.answer') ? '결론 표'
