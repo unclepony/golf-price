@@ -700,6 +700,36 @@ const stageTop = (g, skill) => {
   const ps = rankedPicks(g).filter((pk) => pk.skill === skill);
   return ps.find((pk) => !pk.unisex && !warned(g, pk)) ?? ps.find((pk) => !warned(g, pk)) ?? ps[0];
 };
+// 같은 가이드 안 '종류 묶음'(2026-12-20 낮 관제탑): 연습용품 가이드는 스윙 연습기·퍼팅 연습기·네트·매트를 한 순위(실력 단계)에 섞는다.
+// 그래서 스윙 트레이너 상품 쪽의 '같은 단계 1위'·'예산을 줄이고 싶다면'·'비슷한 상품과 차이'·비교표가 퍼팅 연습볼·손목 아대를 권했다.
+// 14일(12/06~19) ChatGPT 손님 /p 착지 25 중 10 이 연습용품 쪽인데 쿠팡 이동은 1. 가이드 '종류' 칸 값을 묶어 같은 종류를 먼저 고른다.
+// 같은 종류가 없으면 예전처럼 고른다. 다른 가이드는 KIND_FAMILY 에 없으므로 바뀌지 않는다.
+const KIND_FAMILY = {
+  'practice-gear-recommend': [
+    [/퍼팅|퍼트|홀컵/, '퍼팅 연습용품'],
+    [/네트|연습망|치핑|칩핑|어프로치|벙커|임팩트 백/, '네트·타격 연습용품'],
+    [/매트|티|공|볼 픽업|바구니|회수기|공급기|라인 마킹|타겟/, '매트·공·티 연습용품'],
+    [/./, '스윙·자세 연습용품'],
+  ],
+};
+function kindOf(g, id) {
+  const fam = KIND_FAMILY[g.slug];
+  if (!fam) return null;
+  const i = (g.specRows ?? []).findIndex((r) => /^(종류|유형)$/.test(r));
+  const v = String(g.picks.find((x) => x.id === id)?.specs?.[i] ?? '');
+  if (i < 0 || !v || v === '-') return null;
+  return fam.find(([re]) => re.test(v))?.[1] ?? null;
+}
+// 목록에서 pk 와 같은 종류를 앞으로(종류 묶음이 없는 가이드는 그대로)
+const kindFirst = (g, pk, list) => {
+  const k = kindOf(g, pk.id);
+  return k ? [...list.filter((x) => kindOf(g, x.id) === k), ...list.filter((x) => kindOf(g, x.id) !== k)] : list;
+};
+// 같은 종류만(종류 묶음이 없는 가이드는 그대로)
+const kindOnly = (g, pk, list) => {
+  const k = kindOf(g, pk.id);
+  return k ? list.filter((x) => kindOf(g, x.id) === k) : list;
+};
 // 쿠팡 판매처가 없는 참고 모델
 const offerless = (g) => g.picks.filter((pk) => byId[pk.id] && !sellable(pk.id));
 // 가격대: 가이드 안에서 가장 싼 상품 대비 상대 비교 (2026-10 쿠팡 판매가 기준)
@@ -714,7 +744,13 @@ function priceTier(g, id) {
 function infographic(g, highlight, opts = {}) {
   // 비교 대상이 많으면(8종 초과) 전체 표 대신 실력 단계별 1위(대표 모델)만 보여 주고, 전체는 수준별 탭·실력별 페이지에서 본다
   const hlSkill = highlight && g.picks.length > 8 ? g.picks.find((pk) => pk.id === highlight)?.skill : null;
-  if (hlSkill && !opts.ids) opts = { ...opts, ids: g.picks.filter((pk) => pk.skill === hlSkill).map((pk) => pk.id), title: `${hlSkill} ${shortTitle(g.title)}` };
+  if (hlSkill && !opts.ids) {
+    const hk = kindOf(g, highlight);
+    const kIds = hk ? rankedPicks(g).filter((pk) => pk.skill === hlSkill && kindOf(g, pk.id) === hk).map((pk) => pk.id) : [];
+    opts = kIds.length >= 2
+      ? { ...opts, ids: kIds, title: `${hlSkill} ${hk}`, kindRank: kIds }
+      : { ...opts, ids: g.picks.filter((pk) => pk.skill === hlSkill).map((pk) => pk.id), title: `${hlSkill} ${shortTitle(g.title)}` };
+  }
   const many = !opts.ids && g.picks.length > 8 && g.picks.some((pk) => pk.skill);
   const reps = many ? SKILLS.map((s) => stageTop(g, s)).filter(Boolean) : null;
   if (many) opts = { ...opts, title: opts.title ?? `${shortTitle(g.title)} · 실력별 대표 모델` };
@@ -731,7 +767,7 @@ function infographic(g, highlight, opts = {}) {
   const col = (pk, i) => {
     const { p, hist } = byId[pk.id];
     const image = imageOf(p.id, hist);
-    return `<th class="c${i + 1}${pk.id === highlight ? ' hl' : ''}"><a href="/p/${p.id}">${image ? `<img src="${esc(image)}" alt="${esc(p.name)}" loading="lazy" decoding="async" width="212" height="212">` : `<span class="noimg">${esc(catName[p.category] ?? '')}<small>${esc(extOf(p.id)?.store ?? '')}</small></span>`}<span class="ig-rank">${esc(stageRank(g, pk.id)?.label ?? '')}</span><b>${esc(p.name)}</b><span class="ig-role">${esc(pk.role)}</span>${unisexBadge(pk)}</a></th>`;
+    return `<th class="c${i + 1}${pk.id === highlight ? ' hl' : ''}"><a href="/p/${p.id}">${image ? `<img src="${esc(image)}" alt="${esc(p.name)}" loading="lazy" decoding="async" width="212" height="212">` : `<span class="noimg">${esc(catName[p.category] ?? '')}<small>${esc(extOf(p.id)?.store ?? '')}</small></span>`}<span class="ig-rank">${esc(opts.kindRank && !warned(g, pk) ? `${pk.skill} ${opts.title.slice(pk.skill.length + 1)} ${opts.kindRank.indexOf(pk.id) + 1}위` : stageRank(g, pk.id)?.label ?? '')}</span><b>${esc(p.name)}</b><span class="ig-role">${esc(pk.role)}</span>${unisexBadge(pk)}</a></th>`;
   };
   const row = (icon, label, cell, cls = '') =>
     `<tr class="${cls}"><th scope="row">${label}</th>${ps.map((pk, i) => `<td class="c${i + 1}${pk.id === highlight ? ' hl' : ''}">${cell(pk)}</td>`).join('')}</tr>`;
@@ -1166,7 +1202,7 @@ function analysis(p) {
       return `<section class="ana">
 <div class="ana-head">
 <div class="ana-score"><b>${total ? total.toFixed(1) : '-'}</b><small>/ 5</small><span>편집 점수</span></div>
-<div><p class="ana-kicker">${esc(guideName(g))}${unisexBadge(pk)}</p><h2>${sr ? `<em>${esc(sr.label)}</em>${sr.warn ? ' <small>(연결 상품 옵션이 초보 기준과 맞지 않아 순위 제외)</small>' : sr.skill ? ` <small>(${esc(sr.skill)} ${sr.n}종 중)</small>` : ''}` : '<em>순위 제외</em> <small>(쿠팡 판매처 없음)</small>'} · ${esc(pk.role)}</h2>
+<div><p class="ana-kicker">${esc(guideName(g))}${unisexBadge(pk)}</p><h2>${sr ? `<em>${esc(sr.label)}</em>${sr.warn ? ' <small>(연결 상품 옵션이 초보 기준과 맞지 않아 순위 제외)</small>' : sr.skill ? ` <small>(${esc(sr.skill)} ${sr.n}종 중${(() => { const k = kindOf(g, p.id); if (!k || sr.warn) return ''; const kl = rankedPicks(g).filter((x) => (x.skill ?? null) === sr.skill && !warned(g, x) && kindOf(g, x.id) === k); const kr = kl.findIndex((x) => x.id === p.id) + 1; return kr && kl.length >= 2 ? ` · ${esc(k)} ${kr}위` : ''; })()})</small>` : ''}` : '<em>순위 제외</em> <small>(쿠팡 판매처 없음)</small>'} · ${esc(pk.role)}</h2>
 ${pk.verdict ? `<p class="ana-verdict">“${esc(pk.verdict)}”</p>` : ''}</div>
 </div>
 <div class="ana-grid">
@@ -1260,10 +1296,12 @@ function peerBox(p) {
   if (!sellable(p.id)) return '';
   const mp = mainPick(p.id);
   if (!mp?.pk) return '';
-  const pool = rankedPicks(mp.g).filter((x) => x.id !== p.id && !warned(mp.g, x));
+  const pool = kindFirst(mp.g, mp.pk, rankedPicks(mp.g).filter((x) => x.id !== p.id && !warned(mp.g, x)));
   const sk = mp.pk.skill ?? null;
   const near = (a, b) => Math.abs(totalScore(a) - totalScore(mp.pk)) - Math.abs(totalScore(b) - totalScore(mp.pk));
-  const list = [...pool.filter((x) => (x.skill ?? null) === sk).sort(near), ...pool.filter((x) => (x.skill ?? null) !== sk)].slice(0, 3);
+  const kd = kindOf(mp.g, mp.pk.id);
+  const sameK = (x) => !kd || kindOf(mp.g, x.id) === kd;
+  const list = [...pool.filter((x) => (x.skill ?? null) === sk && sameK(x)).sort(near), ...pool.filter((x) => sameK(x) && (x.skill ?? null) !== sk), ...pool.filter((x) => !sameK(x) && (x.skill ?? null) === sk).sort(near), ...pool.filter((x) => !sameK(x) && (x.skill ?? null) !== sk)].slice(0, 3);
   if (!list.length) return '';
   return `<!--phist--><div class="pd-alt pd-peer"><p class="pd-alt-k">같은 비교의 다른 상품${sk && list.some((x) => (x.skill ?? null) === sk) ? ` (${esc(sk)} 먼저)` : ''}</p><ul>${list.map((x) => `<li><a href="/p/${x.id}">${esc(byId[x.id].p.name)}${x.skill ? ` <small>${esc(x.skill)}</small>` : ''} ›</a></li>`).join('')}</ul></div><!--/phist-->`;
 }
@@ -1287,6 +1325,12 @@ function productDesc(p) {
 // 같은 실력 단계의 비교 상품(순위에 든 상품 중 점수가 가까운 순)
 function peersOf(g, pk, n = 2) {
   const near = (list) => list.sort((x, y) => Math.abs(totalScore(x) - totalScore(pk)) - Math.abs(totalScore(y) - totalScore(pk))).slice(0, n);
+  if (kindOf(g, pk.id)) {
+    const kin = kindOnly(g, pk, rankedPicks(g).filter((x) => x.id !== pk.id && !warned(g, x)));
+    const kSame = near(kin.filter((x) => (x.skill ?? null) === (pk.skill ?? null)));
+    if (kSame.length) return kSame;
+    if (kin.length) return near(kin);
+  }
   const same = near(rankedPicks(g).filter((x) => x.id !== pk.id && (x.skill ?? null) === (pk.skill ?? null) && !warned(g, x)));
   if (same.length) return same;
   // 같은 단계에 다른 모델이 없으면(가이드에서 그 단계 1종뿐) 다른 단계에서 점수가 가까운 모델과 비교 — 2026-11-25 '비슷한 모델 차이'가 빠진 상품 쪽 3곳
@@ -1307,13 +1351,13 @@ function productStory(p) {
   const others = [];
   if (iss.length) others.push(`연결된 쿠팡 상품은 ${esc(iss.map((x) => x.msg.split(' · ')[0].replace('연결 상품 ', '')).join(', '))} 옵션이라 초보 기준과 맞지 않습니다. 같은 모델의 ${esc(variantsNeed(p.id) || '권장 옵션')}을 고르세요.`);
   if (pk.cons?.length) others.push(`감안할 점: ${pk.cons.map((t) => esc(t.replace(/[.。]\s*$/, ''))).join(' · ')}. 이 점이 마음에 걸린다면 다른 모델을 함께 보세요.`);
-  const cheaper = rankedPicks(g)
+  const cheaper = kindOnly(g, pk, rankedPicks(g))
     .filter((x) => x.id !== pk.id && (x.skill ?? null) === (pk.skill ?? null) && !warned(g, x) && pickPrice(x.id) && pickPrice(pk.id) && priceLevel(x.id)?.n < priceLevel(pk.id)?.n)
     .sort((x, y) => totalScore(y) - totalScore(x))[0];
   if (cheaper) others.push(pdep(`예산을 줄이고 싶다면 같은 단계의 ${link(cheaper.id)}(${esc(priceLevel(cheaper.id).label)})가 있습니다.`));
   const si = pk.skill ? SKILLS.indexOf(pk.skill) : -1;
   if (si > 0) {
-    const easier = rankedPicks(g).find((x) => x.skill === SKILLS[si - 1] && !warned(g, x));
+    const easier = kindOnly(g, pk, rankedPicks(g)).find((x) => x.skill === SKILLS[si - 1] && !warned(g, x));
     if (easier) others.push(`더 쉽게 다룰 모델을 원하면 ${esc(SKILL_WORD[SKILLS[si - 1]])} 단계 1위 ${link(easier.id)}를 보세요.`);
   }
   const alt = others.length ? `<p>${others.join(' ')}</p>` : '';
@@ -1344,11 +1388,14 @@ function productAnswer(p) {
   const nm = p.name;
   const sp = freshPrice(p.id);
   const sr = stageRank(g, p.id);
-  const top = pk.skill ? stageTop(g, pk.skill) : rankedPicks(g)[0];
   const stage = pk.skill ? `${SKILL_WORD[pk.skill]} 단계` : '';
+  const kd = kindOf(g, p.id);
+  const kTop = kd ? kindOnly(g, pk, rankedPicks(g)).find((x) => (x.skill ?? null) === (pk.skill ?? null) && !warned(g, x)) : null;
+  const top = kTop ?? (pk.skill ? stageTop(g, pk.skill) : rankedPicks(g)[0]);
+  const scope = `${stage ? `${stage} ` : ''}${kTop ? `${kd} ` : ''}`;
   const rankTxt = top && top.id === p.id && sr && !sr.warn
-    ? ` ${esc(guideName(g))}에서 ${stage ? `${esc(stage)} ` : ''}1위 모델입니다.`
-    : top && top.id !== p.id ? ` 같은 ${stage ? esc(stage) : '비교'} 1위는 <a href="/p/${top.id}">${esc(byId[top.id].p.name)}</a>입니다.` : '';
+    ? ` ${esc(guideName(g))}에서 ${esc(scope)}1위 모델입니다.`
+    : top && top.id !== p.id ? ` 같은 ${scope ? esc(scope.trim()) : '비교'} 1위는 <a href="/p/${top.id}">${esc(byId[top.id].p.name)}</a>입니다.` : '';
   return `<p class="answer-lead pd-answer"><b>결론:</b> ${esc(nm)}${hasBatchim(nm) ? '은' : '는'} ${pk.skill ? `${esc(SKILL_WORD[pk.skill])}용으로 ` : ''}${esc(pk.forWhom)}께 맞는 모델입니다.${pk.cons?.[0] ? ` 감안할 점: ${esc(pk.cons[0].replace(/[.。]$/, ''))}.` : ''}${sp ? phist(` 쿠팡 판매가 ${won(sp.won)}(${dayLabel(sp.d)} 확인, 현재 가격과 다를 수 있음).`) : ''}${rankTxt}</p>`;
 }
 // 상품 FAQ '비슷한 모델과 차이'(2026-10-28 관제탑: ChatGPT 에 'A vs B'·'○○ 어때?'로 묻는다). 같은 단계 비교 상품 1~2개, 편집 점수·가격대·판매가만
