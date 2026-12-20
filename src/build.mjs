@@ -57,7 +57,9 @@ const SEEDING = !prevState; // 처음 만들 때는 기존 updated 값을 씨앗
 // v5(2026-11-03 셀프 개선): 상품 정보 표의 같은 이름 줄(브랜드 두 번)을 합친 표(<!--tbl5-->). v4 이하로 계산할 때는 <!--tbl4:…--> 의 예전 표로 바꿔 넣는다
 // v6(2026-11-03 관제탑 낮): 상세 첫 화면 구매 상자 버튼(bbox-btn)도 '현재 가격 보기'↔'이 가격 보기'를 같은 것으로 본다.
 // 판매가 14일 숨김이 풀리거나 걸릴 때 이 버튼 글자만 바뀌어 11/03 매일 갱신(b8e8c78) /p 85쪽 날짜가 바뀌었다(ebuy-btn 은 v1부터 맞춰 둠)
-const KEY_V = 6;
+// v7(2026-12-21 site-golf-price): 상품 카드·상세의 'NEW' 표시(<span class="new-mark">)도 뺀다. 들어온 지 30일(NEW_DAYS)이 지나
+// 표시만 사라질 때 본문은 그대로인데 '마지막 업데이트'가 바뀌었다(1/1 빌드 시험: 12/31→1/1 지문 바뀐 30쪽 중 /p 16쪽이 이것뿐)
+const KEY_V = 7;
 const pdep = (t) => (t ? `<!--pdep-->${t}<!--/pdep-->` : '');
 const pdep4 = (t) => (t ? `<!--pdep4-->${t}<!--/pdep4-->` : '');
 const PREV_KEY_V = prevState?.keyV ?? 1;
@@ -99,6 +101,7 @@ function contentKey(html, v = KEY_V) {
     // 상세 끝 구매 상자 버튼은 가격이 숨겨지면 '현재 가격 보기'로 바뀐다 — 예전 글자로 맞춰 지문이 바뀌지 않게
     .replace(/(class="btn ebuy-btn"[^>]*>)쿠팡에서 현재 가격 보기/g, '$1쿠팡에서 이 가격 보기');
   if (v >= 6) main = main.replace(/(class="btn bbox-btn"[^>]*>)쿠팡에서 현재 가격 보기/g, '$1쿠팡에서 이 가격 보기');
+  if (v >= 7) main = main.replace(/<span class="new-mark">NEW<\/span>/g, '');
   // v4 표시(<!--pdep4-->)·환율은 v3 이하로 계산할 때 표시만 지운다(판 바뀐 첫 빌드에서 예전 지문과 같게)
   main =
     v >= 4
