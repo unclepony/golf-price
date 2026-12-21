@@ -149,6 +149,9 @@ export async function onRequestPost({ request, env, waitUntil }) {
       // 가이드 쪽 하나하나의 바깥 착지 기기(2026-12-19 담당 에이전트) — 키 '가이드 주소|기기'. landdev 는 쪽 종류(/g)까지만이라
       // 실험 판정 때 특정 가이드(예: 선물 가이드)의 휴대폰 착지를 빼거나 가이드별 휴대폰 이동률(journey 의 page·dev 와 견줌)을 낼 수 없었다
       if (ext && path.startsWith('/g/')) rows.push(['landgdev', `${path}|${device(ua)}`]);
+      // 바깥 착지의 유입 경로×쪽 종류×기기(2026-12-22 담당 에이전트, gp-1222-2) — 키 '유입 경로|쪽 종류|기기'. refland 에는 기기가, landdev 에는 유입 경로가 없어
+      // 'ChatGPT 휴대폰 손님이 어느 쪽 종류에서 빠졌나'를 가를 수 없었다. 바깥 손님만(지인·직접 뺌), 개인 정보 없음
+      if (ext) rows.push(['landref', `${src}|${pageKind(path)}|${device(ua)}`.slice(0, 120)]);
       // 통과한 방문의 네트워크(ASN)·시간대 — 유튜브 링크마다 하루 2번씩 들어오는 방문이 사람인지 검사기인지 망으로 가린다(2026-10-23 관제탑, youtubeking 과 같은 형식, 개인 식별 정보 아님)
       if (request.cf?.asn) rows.push(['asn', `AS${request.cf.asn} ${String(request.cf?.asOrganization ?? '').slice(0, 30)}`.trim()]);
       // 캠페인(utm) 방문의 망|캠페인|기기(2026-10-29, techprice 6c3978a 와 같은 형식) — 영상 링크마다 2번씩 오는 방문이 같은 망·PC·공개 직후인지 가린다
