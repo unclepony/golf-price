@@ -1547,8 +1547,8 @@
       "d": "2026-12-14"
     },
     "/p/majesty-royale-women-hybrid": {
-      "h": "df9a633642c9b0f0",
-      "d": "2026-12-21"
+      "h": "482d1466c58a2a1f",
+      "d": "2026-12-22"
     },
     "/p/cobra-darkspeed-women-hybrid": {
       "h": "db1ffc1209b753df",
@@ -2287,8 +2287,8 @@
       "d": "2026-11-30"
     },
     "/p/onoff-lp425-women-utility": {
-      "h": "ef0f2949957ef4c2",
-      "d": "2026-12-21"
+      "h": "f4e45d80b5a12ed6",
+      "d": "2026-12-22"
     },
     "/p/xxio13-women-iron": {
       "h": "00ca82ef96f9f6a9",
@@ -2599,12 +2599,12 @@
       "d": "2026-12-03"
     },
     "/p/jestime-ponytail-women-hybrid": {
-      "h": "0167e878f169ba09",
-      "d": "2026-12-21"
+      "h": "842c559bcec9ec23",
+      "d": "2026-12-22"
     },
     "/p/majesty-prestigio13-women-utility": {
-      "h": "aeacae90d163d8d2",
-      "d": "2026-12-21"
+      "h": "120a3069e8b032f2",
+      "d": "2026-12-22"
     },
     "/p/callaway-elyte-maxfast-driver": {
       "h": "a14d7bc5a024d7d7",
@@ -2979,8 +2979,8 @@
       "d": "2026-12-10"
     },
     "/p/elord-dynas9-women-utility": {
-      "h": "545165e7df593d11",
-      "d": "2026-12-21"
+      "h": "194f6caa204bca88",
+      "d": "2026-12-22"
     },
     "/p/prgr-sweep-women-utility": {
       "h": "381036b67a01ac1f",
@@ -3379,8 +3379,8 @@
       "d": "2026-12-16"
     },
     "/p/prgr-superegg2026-women-utility": {
-      "h": "6d03b569ac07410c",
-      "d": "2026-12-21"
+      "h": "e9c63e8d47e4ce3d",
+      "d": "2026-12-22"
     },
     "/p/cobra-dsadapt-women-hybrid": {
       "h": "cc1b364868c4ecba",
@@ -3395,8 +3395,8 @@
       "d": "2026-12-16"
     },
     "/p/bridgestone-bld-women-hybrid": {
-      "h": "6764b389a8787399",
-      "d": "2026-12-21"
+      "h": "b6a0e532b76f5991",
+      "d": "2026-12-22"
     },
     "/p/cobra-airx2-women-hybrid": {
       "h": "71e1a4ed090681c8",
@@ -4951,8 +4951,8 @@
       "d": "2026-12-17"
     },
     "/p/honma-bezeal4-women-hybrid": {
-      "h": "343df7d71008218c",
-      "d": "2026-12-21"
+      "h": "4ca8ad0ad4834888",
+      "d": "2026-12-22"
     },
     "/p/callaway-quantum-mini-spinner-fairway": {
       "h": "9e7c6318a0d50417",
@@ -5035,8 +5035,8 @@
       "d": "2026-12-21"
     },
     "/c/utility": {
-      "h": "6236a8846a9ebeea",
-      "d": "2026-12-21"
+      "h": "102c25b35b7e567a",
+      "d": "2026-12-22"
     },
     "/c/iron": {
       "h": "d1d9cff562803d04",
@@ -5103,8 +5103,8 @@
       "d": "2026-12-21"
     },
     "/g/womens-utility-recommend": {
-      "h": "17cb33c78b9a3c99",
-      "d": "2026-12-21"
+      "h": "8340db035fa96fff",
+      "d": "2026-12-22"
     },
     "/g/wedge-recommend": {
       "h": "e1bbc35b188c461d",
@@ -5247,12 +5247,12 @@
       "d": "2026-11-28"
     },
     "/g/womens-utility-recommend-intermediate": {
-      "h": "a1e2c103f04040e6",
-      "d": "2026-12-21"
+      "h": "4d3be9ca6d528d7a",
+      "d": "2026-12-22"
     },
     "/g/womens-utility-recommend-advanced": {
-      "h": "b61053224c58eaf3",
-      "d": "2026-12-21"
+      "h": "a5e77b29b42259c4",
+      "d": "2026-12-22"
     },
     "/g/womens-utility-recommend-pro": {
       "h": "3236c2ec1c115f7b",
@@ -5411,8 +5411,8 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "5c5cde3532b7747f",
-      "d": "2026-12-21"
+      "h": "77832bdffa56e1c9",
+      "d": "2026-12-22"
     },
     "/about": {
       "h": "2017092cc610983a",
@@ -5817,6 +5817,10 @@
     "/vs/honma-nx-women-fairway-vs-xxio13-women-fairway": {
       "h": "10f37feb9af54521",
       "d": "2026-12-10"
+    },
+    "/vs/majesty-prestigio13-women-utility-vs-majesty-royale-women-hybrid": {
+      "h": "8f6337a3dee04182",
+      "d": "2026-12-22"
     },
     "/vs/missile-axg-women-iron-vs-ping-gle4-women-iron": {
       "h": "b4772957eba8431c",
@@ -6889,11 +6893,6 @@
       "d": "2026-12-21"
     },
     {
-      "url": "/g/womens-utility-recommend",
-      "kind": "updated",
-      "d": "2026-12-21"
-    },
-    {
       "url": "/g/wedge-recommend",
       "kind": "updated",
       "d": "2026-12-21"
@@ -7584,14 +7583,79 @@
       "d": "2026-12-21"
     },
     {
-      "url": "/",
+      "url": "/vs/missile-axg-women-iron-vs-ping-gle4-women-iron",
       "kind": "updated",
       "d": "2026-12-21"
     },
     {
-      "url": "/vs/missile-axg-women-iron-vs-ping-gle4-women-iron",
+      "url": "/p/majesty-royale-women-hybrid",
       "kind": "updated",
-      "d": "2026-12-21"
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/p/onoff-lp425-women-utility",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/p/jestime-ponytail-women-hybrid",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/p/majesty-prestigio13-women-utility",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/p/elord-dynas9-women-utility",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/p/prgr-superegg2026-women-utility",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/p/bridgestone-bld-women-hybrid",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/p/honma-bezeal4-women-hybrid",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/c/utility",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/g/womens-utility-recommend",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/g/womens-utility-recommend-intermediate",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/g/womens-utility-recommend-advanced",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/",
+      "kind": "updated",
+      "d": "2026-12-22"
+    },
+    {
+      "url": "/vs/majesty-prestigio13-women-utility-vs-majesty-royale-women-hybrid",
+      "kind": "new",
+      "d": "2026-12-22"
     }
   ]
 }
