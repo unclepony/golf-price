@@ -158,8 +158,8 @@
   },
   "mizuno-pro-225-iron": {
     "since": "2026-12-01",
-    "days": 10,
-    "last": "2026-12-19",
+    "days": 11,
+    "last": "2026-12-22",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "lab-mezz1-putter": {
@@ -170,9 +170,9 @@
   },
   "mizuno-pro-camo-stand": {
     "since": "2026-12-02",
-    "days": 9,
-    "last": "2026-12-19",
-    "why": "검색 결과 5건에 상품 번호 없음"
+    "days": 10,
+    "last": "2026-12-22",
+    "why": "검색 결과 10건에 상품 번호 없음"
   },
   "srixon-z-star-diamond-2025": {
     "since": "2026-12-02",
@@ -206,8 +206,8 @@
   },
   "odyssey-aidual-7-putter": {
     "since": "2026-12-05",
-    "days": 7,
-    "last": "2026-12-19",
+    "days": 8,
+    "last": "2026-12-22",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "yamaha-rmxvd-hybrid": {
@@ -218,8 +218,8 @@
   },
   "odyssey-aidual-dw-putter": {
     "since": "2026-12-07",
-    "days": 6,
-    "last": "2026-12-19",
+    "days": 7,
+    "last": "2026-12-22",
     "why": "검색 결과 1건에 상품 번호 없음"
   },
   "pgm-putting-mat-3m": {
@@ -254,8 +254,8 @@
   },
   "odyssey-aidual-s2s-putter": {
     "since": "2026-12-10",
-    "days": 5,
-    "last": "2026-12-19",
+    "days": 6,
+    "last": "2026-12-22",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "prgr-crystalegg-women-fairway": {
@@ -344,8 +344,8 @@
   },
   "mizuno-pro-s1-iron": {
     "since": "2026-12-11",
-    "days": 4,
-    "last": "2026-12-19",
+    "days": 5,
+    "last": "2026-12-22",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "xxio13-women-driver": {
@@ -374,8 +374,8 @@
   },
   "odyssey-aidual-cruiser-7-putter": {
     "since": "2026-12-12",
-    "days": 4,
-    "last": "2026-12-19",
+    "days": 5,
+    "last": "2026-12-22",
     "why": "검색 결과 1건에 상품 번호 없음"
   },
   "odyssey-aione-jailbird-mini-putter": {
@@ -548,14 +548,14 @@
   },
   "mizuno-pro-241-iron": {
     "since": "2026-12-14",
-    "days": 3,
-    "last": "2026-12-19",
-    "why": "검색 결과 10건에 상품 번호 없음"
+    "days": 4,
+    "last": "2026-12-22",
+    "why": "검색 결과 7건에 상품 번호 없음"
   },
   "nike-air-max-90-g-women-shoes": {
     "since": "2026-12-14",
-    "days": 3,
-    "last": "2026-12-19",
+    "days": 4,
+    "last": "2026-12-22",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "ping-tyne-h-putter": {
@@ -776,9 +776,9 @@
   },
   "mycaddie-mini-mg3": {
     "since": "2026-12-19",
-    "days": 1,
-    "last": "2026-12-19",
-    "why": "검색 결과 3건에 상품 번호 없음"
+    "days": 2,
+    "last": "2026-12-22",
+    "why": "검색 결과 2건에 상품 번호 없음"
   },
   "titleist-elite-lite5-stadry-cart": {
     "since": "2026-12-19",
@@ -1000,6 +1000,24 @@
     "since": "2026-12-21",
     "days": 1,
     "last": "2026-12-21",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "mizuno-neo-impact-shoes": {
+    "since": "2026-12-22",
+    "days": 1,
+    "last": "2026-12-22",
+    "why": "검색 결과 7건에 상품 번호 없음"
+  },
+  "mizuno-rb-hybrid2-cart": {
+    "since": "2026-12-22",
+    "days": 1,
+    "last": "2026-12-22",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "nike-victory-pro-3-shoes": {
+    "since": "2026-12-22",
+    "days": 1,
+    "last": "2026-12-22",
     "why": "검색 결과 10건에 상품 번호 없음"
   }
 }

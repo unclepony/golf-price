@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-22",
+  "saved": "2026-12-22T07:05+09:00",
+  "by": {
+    "bot": {
+      "ChatGPT-User|/": 1,
+      "ChatGPT-User|/g/golf-shoes-recommend": 1,
+      "ChatGPT-User|/g/rangefinder-recommend": 1,
+      "ChatGPT-User|/p/adidas-s2g-shoes": 1,
+      "ChatGPT-User|/p/nike-infinity-g-nn-shoes": 1,
+      "OAI-SearchBot|/": 1,
+      "OAI-SearchBot|/c/bag": 1,
+      "OAI-SearchBot|/c/ball": 7,
+      "OAI-SearchBot|/c/driver": 5,
+      "OAI-SearchBot|/c/gps": 1,
+      "OAI-SearchBot|/c/iron": 3,
+      "OAI-SearchBot|/c/launch": 1,
+      "OAI-SearchBot|/c/rangefinder": 4,
+      "OAI-SearchBot|/c/shoes": 6,
+      "OAI-SearchBot|/c/wedge": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 1,
+      "OAI-SearchBot|/g/golf-bag-recommend": 1,
+      "OAI-SearchBot|/g/golf-watch-recommend": 1,
+      "OAI-SearchBot|/g/putter-recommend-beginner": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-advanced": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-utility-recommend": 1,
+      "OAI-SearchBot|/g/womens-utility-recommend-beginner": 1,
+      "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/qa/winter-indoor-golf-practice": 1,
+      "OAI-SearchBot|/robots.txt": 2,
+      "Yeti|/g/iron-recommend-pro": 1,
+      "Yeti|/robots.txt": 1,
+      "bingbot|/c/rangefinder": 1,
+      "bingbot|/p/caddytalk-mini-pro": 1,
+      "bingbot|/p/jestime-ponytail-women-hybrid": 1,
+      "bingbot|/p/mizuno-nx3-cart": 1,
+      "bingbot|/p/xxio14plus-driver": 1,
+      "bingbot|/p/yamaha-inpres-drivestar-women-driver": 1,
+      "bingbot|/robots.txt": 2,
+      "bingbot|/sitemap.xml": 1
+    },
+    "skip": {
+      "내부(관리자 브라우저)": 1,
+      "데이터센터 AS32934 Meta Platforms Ireland Limited": 2
+    },
+    "skipout": {
+      "내부(관리자 브라우저)": 1
+    }
+  },
+  "journey": []
+}
