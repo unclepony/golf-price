@@ -1,6 +1,6 @@
 {
   "_설명": "build.mjs 가 관리한다. pages: 주소별 본문 지문(h)과 콘텐츠 업데이트일(d). pending: IndexNow 로 보낼 주소(콘텐츠가 바뀐·새로 생긴·삭제된 페이지). 직접 고치지 않는다.",
-  "keyV": 6,
+  "keyV": 7,
   "pages": {
     "/p/taylormade-qi35-driver": {
       "h": "5881429576f91704",
@@ -651,71 +651,71 @@
       "d": "2026-12-18"
     },
     "/p/mizuno-jpxq-women-fairway": {
-      "h": "418bb1b6e9c61d28",
+      "h": "36051f50b3aaef09",
       "d": "2026-12-21"
     },
     "/p/taylormade-sim2maxd-women-fairway": {
-      "h": "e96f91bd241b9112",
+      "h": "9d229b81db225684",
       "d": "2026-12-21"
     },
     "/p/callaway-roguest-women-fairway": {
-      "h": "fe29a1bfa5cb94ff",
+      "h": "5b7a77784c206fec",
       "d": "2026-12-21"
     },
     "/p/xxio13-women-fairway": {
-      "h": "b8c2fe187f9e2ac3",
+      "h": "7148f5bf1bd71c24",
       "d": "2026-12-21"
     },
     "/p/majesty-royal-women-fairway": {
-      "h": "cebffb446ef92924",
+      "h": "08eb5d6746ce4294",
       "d": "2026-12-21"
     },
     "/p/honma-nx-women-fairway": {
-      "h": "c56a78f6ab999725",
+      "h": "9ef75df2a9f33ec8",
       "d": "2026-12-21"
     },
     "/p/taylormade-qi35maxlite-women-fairway": {
-      "h": "111b3c8e62934bd9",
+      "h": "50486caaca44cd16",
       "d": "2026-12-21"
     },
     "/p/callaway-elyte-women-fairway": {
-      "h": "69fd7b39aee299d8",
+      "h": "96e9997106e85983",
       "d": "2026-12-21"
     },
     "/p/honma-aizu-women-fairway": {
-      "h": "4a4c377469ac6711",
+      "h": "b8816a148d68ec6c",
       "d": "2026-12-21"
     },
     "/p/ping-gle3-women-fairway": {
-      "h": "f12c43450bf409ba",
+      "h": "d870992f90bddf5f",
       "d": "2026-12-21"
     },
     "/p/honma-kiwami6-women-fairway": {
-      "h": "c05eb0533172b0a9",
+      "h": "2668268f27d5671a",
       "d": "2026-12-21"
     },
     "/p/ping-gle4-women-fairway": {
-      "h": "c16ab35a8e97c720",
+      "h": "c3c90d1abee46965",
       "d": "2026-12-21"
     },
     "/p/mizuno-jpxq2-women-fairway": {
-      "h": "6a740e6ae195f745",
+      "h": "6339aaeef07ed662",
       "d": "2026-12-21"
     },
     "/p/xxio14-women-fairway": {
-      "h": "ac9fb27b48efc3f2",
+      "h": "6b9452f7047aed21",
       "d": "2026-12-21"
     },
     "/p/onoff-lp423-women-fairway": {
-      "h": "fcc82e7e09bc8e91",
+      "h": "93d2fce81a4a88fe",
       "d": "2026-12-21"
     },
     "/p/taylormade-qi4d-women-fairway": {
-      "h": "a6d28e19e9c20d05",
+      "h": "fbd2379bc014486e",
       "d": "2026-12-21"
     },
     "/p/callaway-gbb-women-fairway": {
-      "h": "ec842a0bdfda4025",
+      "h": "8dec4b9567e70718",
       "d": "2026-12-21"
     },
     "/p/missile-axg-women-hybrid": {
@@ -983,12 +983,12 @@
       "d": "2026-12-20"
     },
     "/p/xxio14-iron": {
-      "h": "849a1e10d98ad99c",
-      "d": "2026-12-18"
+      "h": "0f98d7131768c98b",
+      "d": "2026-12-21"
     },
     "/p/titleist-t350-iron": {
-      "h": "7f055f27f6f306f6",
-      "d": "2026-12-18"
+      "h": "649a5c0f4e019c4a",
+      "d": "2026-12-21"
     },
     "/p/taylormade-p8cb-iron": {
       "h": "293d0eab554bc62e",
@@ -1375,7 +1375,7 @@
       "d": "2026-12-18"
     },
     "/p/ping-i530-iron": {
-      "h": "c92895a636172513",
+      "h": "4f9211b4a3ccb380",
       "d": "2026-12-21"
     },
     "/p/ping-i230-iron": {
@@ -1395,7 +1395,7 @@
       "d": "2026-12-18"
     },
     "/p/mizuno-pro-245-iron": {
-      "h": "545f1b8cb2776717",
+      "h": "cce9e565541b754e",
       "d": "2026-12-21"
     },
     "/p/srixon-zxi4-iron": {
@@ -1411,8 +1411,8 @@
       "d": "2026-12-18"
     },
     "/p/honma-beres09-iron": {
-      "h": "92b62535c99aa344",
-      "d": "2026-12-18"
+      "h": "621cb0dcbe98d506",
+      "d": "2026-12-21"
     },
     "/p/taylormade-spider-zt-putter": {
       "h": "8ca70a0c9985a963",
@@ -1523,23 +1523,23 @@
       "d": "2026-12-21"
     },
     "/p/callaway-quantummaxfast-women-fairway": {
-      "h": "cad69f475bc26165",
+      "h": "4554808eae203c0a",
       "d": "2026-12-21"
     },
     "/p/callaway-quantummax-women-fairway": {
-      "h": "b9cd73a836a6d416",
+      "h": "018e0cfd877ee6bf",
       "d": "2026-12-21"
     },
     "/p/cobra-dsadaptmax-women-fairway": {
-      "h": "d703aad166db518b",
+      "h": "a59f37ccb5af1bf6",
       "d": "2026-12-21"
     },
     "/p/cobra-darkspeedmax-women-fairway": {
-      "h": "f0adf4e55c2eb76e",
+      "h": "4f6581befae5e2a2",
       "d": "2026-12-21"
     },
     "/p/prgr-superegg-women-fairway": {
-      "h": "05c6a06740fbc3e2",
+      "h": "f7d9c4250a4653bb",
       "d": "2026-12-21"
     },
     "/p/prgr-superegg-women-utility": {
@@ -1743,7 +1743,7 @@
       "d": "2026-12-18"
     },
     "/p/mizuno-pro-s3-iron": {
-      "h": "243386d8efd0aebd",
+      "h": "39a63e26ddd73d96",
       "d": "2026-12-21"
     },
     "/p/mizuno-jpx923-hotmetal-iron": {
@@ -1763,8 +1763,8 @@
       "d": "2026-12-18"
     },
     "/p/pxg-0311xp-gen7-iron": {
-      "h": "1606fc5bb122268c",
-      "d": "2026-12-18"
+      "h": "2e91c3b918694994",
+      "d": "2026-12-21"
     },
     "/p/cleveland-launcher-xlhalo-iron": {
       "h": "0dff2cf3ccb81281",
@@ -1971,23 +1971,23 @@
       "d": "2026-12-20"
     },
     "/p/xxio-prime-women-fairway": {
-      "h": "49e6293de4379ed5",
+      "h": "67462e0b42303486",
       "d": "2026-12-21"
     },
     "/p/yonex-ezonegt3-women-fairway": {
-      "h": "d64ef2f88d407bbd",
+      "h": "8083cc1a52c01664",
       "d": "2026-12-21"
     },
     "/p/bridgestone-blady-women-fairway": {
-      "h": "d1f72a23c8eb9f99",
+      "h": "4c335cc056a4a9f9",
       "d": "2026-12-21"
     },
     "/p/majesty-prestigio13-women-fairway": {
-      "h": "3bdbd1da443dd2df",
+      "h": "20b31e6956e1998e",
       "d": "2026-12-21"
     },
     "/p/majesty-sublime-women-fairway": {
-      "h": "a4a6700a507ab66c",
+      "h": "01ed543dc321bbdb",
       "d": "2026-12-21"
     },
     "/p/yamaha-cs-hmplus-women-hybrid": {
@@ -2259,23 +2259,23 @@
       "d": "2026-12-20"
     },
     "/p/honma-beres09-women-fairway": {
-      "h": "b57aeb675e0abc7c",
+      "h": "369111f59c2ff04a",
       "d": "2026-12-21"
     },
     "/p/callaway-revarise-women-fairway": {
-      "h": "f0a4ce5c4b7d7e01",
+      "h": "c4839e07f866c1b2",
       "d": "2026-12-21"
     },
     "/p/onoff-lp425-women-fairway": {
-      "h": "226e821b22ba1d9b",
+      "h": "743368b43ddc2543",
       "d": "2026-12-21"
     },
     "/p/majesty-sterna-women-fairway": {
-      "h": "78f82d07e2db3f29",
+      "h": "cca8e360c810413f",
       "d": "2026-12-21"
     },
     "/p/honma-beres10-women-fairway": {
-      "h": "c564e0e962d70ceb",
+      "h": "e36f57b1e5c36fd5",
       "d": "2026-12-21"
     },
     "/p/honma-beres09-women-hybrid": {
@@ -2351,7 +2351,7 @@
       "d": "2026-12-18"
     },
     "/p/taylormade-p7mc-iron": {
-      "h": "b1b4ee71b581a729",
+      "h": "a079c7a792ac0d40",
       "d": "2026-12-21"
     },
     "/p/taylormade-p790-2025-iron": {
@@ -2359,7 +2359,7 @@
       "d": "2026-12-18"
     },
     "/p/pxg-0311t-gen8-iron": {
-      "h": "ad92ed5cefe06e4a",
+      "h": "7e483c4f7b3be347",
       "d": "2026-12-21"
     },
     "/p/cleveland-rtx-fullface2-wedge": {
@@ -2583,15 +2583,15 @@
       "d": "2026-12-20"
     },
     "/p/callaway-aismokemaxfast-women-fairway": {
-      "h": "088b5c330a4847fc",
+      "h": "be4d7076fa465da3",
       "d": "2026-12-21"
     },
     "/p/jestime-ponytail-women-fairway": {
-      "h": "38c0a5bb7e127c6e",
+      "h": "e1fa776bacee41fd",
       "d": "2026-12-21"
     },
     "/p/mutsumihonma-mh622-women-fairway": {
-      "h": "c46930e7b4d42141",
+      "h": "75e5b84f4c934c60",
       "d": "2026-12-21"
     },
     "/p/ping-gle3-women-hybrid": {
@@ -2695,7 +2695,7 @@
       "d": "2026-12-18"
     },
     "/p/callaway-apex-ai150-iron": {
-      "h": "274cf655e29af68a",
+      "h": "709388e50e20d3d3",
       "d": "2026-12-21"
     },
     "/p/pxg-0311p-gen8-iron": {
@@ -2955,19 +2955,19 @@
       "d": "2026-12-18"
     },
     "/p/cobra-optm-women-fairway": {
-      "h": "401fcd2f5e17817c",
+      "h": "14105a526ea15743",
       "d": "2026-12-21"
     },
     "/p/yamaha-drivestar-women-fairway": {
-      "h": "9cb5d60b45239092",
+      "h": "408f8f689b82cc6b",
       "d": "2026-12-21"
     },
     "/p/maruman-shuttle-women-fairway": {
-      "h": "ece53f799b2efc36",
+      "h": "a45df583b5afe9a8",
       "d": "2026-12-21"
     },
     "/p/elord-dynas9-women-fairway": {
-      "h": "b6445c34b2f504cf",
+      "h": "01a4fc7b7cc6051b",
       "d": "2026-12-21"
     },
     "/p/cobra-optm-women-hybrid": {
@@ -3163,7 +3163,7 @@
       "d": "2026-12-19"
     },
     "/p/honma-bezeal3-women-fairway": {
-      "h": "8e5c8d1b4ba8d859",
+      "h": "659a5884fcc128cc",
       "d": "2026-12-21"
     },
     "/p/xxio12-women-iron": {
@@ -3355,23 +3355,23 @@
       "d": "2026-12-21"
     },
     "/p/pxg-lightning-women-fairway": {
-      "h": "64e6efaa771695ca",
+      "h": "a6ffe1bed8edbd04",
       "d": "2026-12-21"
     },
     "/p/prgr-crystalegg-women-fairway": {
-      "h": "896a89d2b7e8a66f",
+      "h": "e011432c341d5d2a",
       "d": "2026-12-21"
     },
     "/p/prgr-superegg-hexa-women-fairway": {
-      "h": "8a0550f31b3f9c23",
+      "h": "6400c471342c64be",
       "d": "2026-12-21"
     },
     "/p/taylormade-glory27-women-fairway": {
-      "h": "b255c4736dd41efd",
+      "h": "6db51acbc453edbf",
       "d": "2026-12-21"
     },
     "/p/ping-g440hl-women-fairway": {
-      "h": "55dcb1e30bde6ae4",
+      "h": "6b5ec9b5e094de19",
       "d": "2026-12-21"
     },
     "/p/prgr-crystalegg-women-utility": {
@@ -3427,8 +3427,8 @@
       "d": "2026-12-18"
     },
     "/p/xxio14plus-iron": {
-      "h": "c1c464879b7c2ce9",
-      "d": "2026-12-18"
+      "h": "dfaa5dd3298ea784",
+      "d": "2026-12-21"
     },
     "/p/mizuno-t22-wedge": {
       "h": "f6fc13f14f20bbe7",
@@ -3603,15 +3603,15 @@
       "d": "2026-12-19"
     },
     "/p/honma-twgs-women-fairway": {
-      "h": "2f0a6b6980999788",
+      "h": "ddd3bfdcfda19345",
       "d": "2026-12-21"
     },
     "/p/yamaha-udplus2-women-fairway": {
-      "h": "7b5dd1ceb4f38a0e",
+      "h": "3c9bce6107e61f4a",
       "d": "2026-12-21"
     },
     "/p/callaway-roguestfast-women-fairway": {
-      "h": "3edc610e7874543e",
+      "h": "2cff564391da0de7",
       "d": "2026-12-21"
     },
     "/p/cobra-kingmax-women-iron": {
@@ -3619,8 +3619,8 @@
       "d": "2026-12-20"
     },
     "/p/wilson-staffmodel-xb-iron": {
-      "h": "f3db18419cfc3aaf",
-      "d": "2026-12-20"
+      "h": "6706040dd75c484c",
+      "d": "2026-12-21"
     },
     "/p/yamaha-rmx-vdx-iron": {
       "h": "1b0fc8bfe7731a72",
@@ -3727,1307 +3727,1315 @@
       "d": "2026-12-21"
     },
     "/p/pgm-swing-track-trainer": {
-      "h": "eab2af73566b4b8a",
+      "h": "7acebc3d46109c16",
       "d": "2026-12-21"
     },
     "/p/pgm-thick-practice-mat-150": {
-      "h": "998ee280a9a2726f",
+      "h": "ac719cbcba366693",
       "d": "2026-12-21"
     },
     "/p/baro-putting-gate": {
-      "h": "8fa29f2182efbcba",
+      "h": "33b88ef49b34799d",
       "d": "2026-12-21"
     },
     "/p/joygolf-swing-training-band": {
-      "h": "b324b3424a5c50b4",
+      "h": "a32f6d3f888349ae",
       "d": "2026-12-21"
     },
     "/p/paso-swing-band": {
-      "h": "62685bacfc930930",
+      "h": "488658fc2091b0e9",
       "d": "2026-12-21"
     },
     "/p/mggolf-swing-spring": {
-      "h": "4b659fb1a4d246ee",
+      "h": "102f141dc33b2882",
       "d": "2026-12-21"
     },
     "/p/swingclassic-wrist-trainer": {
-      "h": "317ca1acb6e0516c",
+      "h": "6ad08ea322d633e9",
       "d": "2026-12-20"
     },
     "/p/swingclassic-elbow-trainer": {
-      "h": "e336a4698259914e",
+      "h": "82af73ac0081d095",
       "d": "2026-12-21"
     },
     "/p/fzcspeed-sound-swing-stick": {
-      "h": "b9a951eb337e0a15",
+      "h": "3cdc251d91f17aec",
       "d": "2026-12-20"
     },
     "/p/develop-swing-trainer": {
-      "h": "f8f16751ed4bc825",
+      "h": "285550ea629c06fb",
       "d": "2026-12-21"
     },
     "/p/jama-carpet-putting-mat": {
-      "h": "55c6b1ebdb14bb72",
+      "h": "db5d849d1fb02031",
       "d": "2026-12-21"
     },
     "/p/twogreenhole-tgh-504": {
-      "h": "66f7a43f2c27caa1",
+      "h": "49d3825634aa3559",
       "d": "2026-12-21"
     },
     "/p/callaway-portable-putting-cup": {
-      "h": "6c8a32f8bd423746",
+      "h": "f9c3bd3bbabddfb4",
       "d": "2026-12-21"
     },
     "/p/tmax-impact-mat": {
-      "h": "242f1089b09452b3",
+      "h": "8a7905a955ef1ab3",
       "d": "2026-12-21"
     },
     "/p/ping-g440k-women-driver": {
-      "h": "dafb33c294e4a0ab",
+      "h": "529e5bbe83b4c790",
       "d": "2026-12-20"
     },
     "/p/callaway-elyte-x-women-driver": {
-      "h": "ee44d78f942ec01d",
+      "h": "6554ab9c6feb9252",
       "d": "2026-12-20"
     },
     "/p/taylormade-pudi-utility": {
-      "h": "a4b5b00de4050039",
+      "h": "6323dd55a5a0211a",
       "d": "2026-12-21"
     },
     "/p/mizuno-profli-hi-utility": {
-      "h": "ff4472487515599d",
+      "h": "9f75321fb4c5af6e",
       "d": "2026-12-18"
     },
     "/p/srixon-zxumk2-utility": {
-      "h": "6dd86c9f49e1b4fa",
+      "h": "e66529df54693171",
       "d": "2026-12-21"
     },
     "/p/cobra-kingtec-utility": {
-      "h": "1bb974608456f042",
+      "h": "177de58a04123f40",
       "d": "2026-12-19"
     },
     "/p/majesty-prestigio14-women-fairway": {
-      "h": "04a56b67818ada5b",
+      "h": "0936236e52db6723",
       "d": "2026-12-21"
     },
     "/p/ryoma-f-women-fairway": {
-      "h": "4c9a30f34b4d052a",
+      "h": "ad5b1166c4333af3",
       "d": "2026-12-21"
     },
     "/p/yamaha-cs2025-women-utility": {
-      "h": "558cc73e08a1160a",
+      "h": "899caff73db98681",
       "d": "2026-12-05"
     },
     "/p/odyssey-trtl-ch-putter": {
-      "h": "238a491613c8a28b",
+      "h": "ef4cf641893063b0",
       "d": "2026-12-16"
     },
     "/p/odyssey-trtl-db-putter": {
-      "h": "213edcf3c5f2e378",
+      "h": "0fe1610319dbec63",
       "d": "2026-12-21"
     },
     "/p/odyssey-trtl-s-putter": {
-      "h": "938b3e82669857b4",
+      "h": "2d8fc99b718c5878",
       "d": "2026-12-21"
     },
     "/p/mizuno-mcraft-kyoto-putter": {
-      "h": "5295252f061b8ead",
+      "h": "3419a7ecedcbb509",
       "d": "2026-12-08"
     },
     "/p/callaway-quantum-maxfast-driver": {
-      "h": "29f12e164cea489a",
+      "h": "1fc34e4fbbb13f36",
       "d": "2026-12-20"
     },
     "/p/ping-g425-max-driver": {
-      "h": "ea935d371092e5b8",
+      "h": "a0eb2976105362ab",
       "d": "2026-12-20"
     },
     "/p/callaway-roguest-pro-iron": {
-      "h": "ad37084c7bb4fdde",
+      "h": "aa3302327caca33a",
       "d": "2026-12-21"
     },
     "/p/callaway-roguest-maxos-iron": {
-      "h": "ce76b6cb85fbb94e",
+      "h": "051cc8aba8c1d0a5",
       "d": "2026-12-20"
     },
     "/p/callaway-paradym-x-iron": {
-      "h": "dd8bb87dda4234bc",
+      "h": "5f87912dba331347",
       "d": "2026-12-20"
     },
     "/p/mizuno-jpxs40-forged-iron": {
-      "h": "e5a96eaf8e9ba6bd",
+      "h": "bef8b32ae3156ea1",
       "d": "2026-12-18"
     },
     "/p/mizuno-pro-225-iron": {
-      "h": "52305ae5e852ee23",
+      "h": "045a5d4d8243f58e",
       "d": "2026-12-18"
     },
     "/p/nike-air-max-1-86-og-g-shoes": {
-      "h": "6b73516820a02b4d",
+      "h": "e51c5c2800ff00d0",
       "d": "2026-12-20"
     },
     "/p/adidas-samba-golf-shoes": {
-      "h": "7b49a0d9d490f1bd",
+      "h": "31d6f7e7f9cf09b1",
       "d": "2026-12-15"
     },
     "/p/skechers-go-golf-elite-6-women-shoes": {
-      "h": "ef6da4331fccc27a",
+      "h": "9a8d52dcbc831cf8",
       "d": "2026-12-21"
     },
     "/p/footjoy-hyperflex-boa-women-shoes": {
-      "h": "d942d1ca451f3754",
+      "h": "09dc7fb3daf31e1e",
       "d": "2026-12-16"
     },
     "/p/titleist-performance-half-stand": {
-      "h": "1e68e13962ca0108",
+      "h": "42a49e6d92c57cba",
       "d": "2026-12-18"
     },
     "/p/ogio-woode-hybrid-stand": {
-      "h": "b824917b6b9d0ba9",
+      "h": "b352d4d19012aa77",
       "d": "2026-12-18"
     },
     "/p/malbon-basic-performance-stand": {
-      "h": "e6586dfa74fdeab2",
+      "h": "848b40d10e67115b",
       "d": "2026-12-18"
     },
     "/p/descente-sheepskin-glove": {
-      "h": "39d55430c0d1d6aa",
+      "h": "38bf7b150dbe0f5d",
       "d": "2026-12-21"
     },
     "/p/volvik-vbeb-glove": {
-      "h": "ab0b9499a105fb8b",
+      "h": "02234e9b9d9fc91a",
       "d": "2026-12-21"
     },
     "/p/volvik-vbdb-glove": {
-      "h": "d20bff1f8d6e9057",
+      "h": "a52bd6a2f984eccf",
       "d": "2026-12-10"
     },
     "/p/minit-swing-band": {
-      "h": "c8494062f19aad8b",
+      "h": "05c5dfe66f5c2653",
       "d": "2026-12-21"
     },
     "/p/zikandi-swing-arm-band": {
-      "h": "d3b8c61ccf5fb858",
+      "h": "c0fbaf244e665bd6",
       "d": "2026-12-20"
     },
     "/p/pgm-ball-retriever": {
-      "h": "924c1c0d0f108eb2",
+      "h": "b3cc38ba9cc4a83a",
       "d": "2026-12-21"
     },
     "/p/kukmin-control-tee": {
-      "h": "139e43a42534daac",
+      "h": "65fa1405dbf44f0c",
       "d": "2026-12-21"
     },
     "/p/homeswing-package-trainer": {
-      "h": "2888739c43c32b50",
+      "h": "7f00ed396005d04a",
       "d": "2026-12-21"
     },
     "/p/pgm-swing-angle-plate": {
-      "h": "50177763be0d0edb",
+      "h": "7fc23cf4af50eafc",
       "d": "2026-12-21"
     },
     "/p/obino-swing-trainer-20a228": {
-      "h": "657c47431cab26d0",
+      "h": "6a2bdebc7bf18f67",
       "d": "2026-12-20"
     },
     "/p/kaxiya-elbow-trainer": {
-      "h": "b1fe1256b0b53dea",
+      "h": "46428e290d95cf2a",
       "d": "2026-12-20"
     },
     "/p/zikandi-ball-picker": {
-      "h": "e564b2b6ddfeec70",
+      "h": "1bdbfd55afa99698",
       "d": "2026-12-21"
     },
     "/p/zikandi-divot-check-mat": {
-      "h": "e5e9f3dadce07975",
+      "h": "cb1a6e808136567e",
       "d": "2026-12-20"
     },
     "/p/fzcspeed-body-turn-trainer": {
-      "h": "2ba4439f16a1f4b7",
+      "h": "9d771ee5a166d21b",
       "d": "2026-12-20"
     },
     "/p/wixx-single-swing-trainer": {
-      "h": "b2b35e5bf274d287",
+      "h": "056d8cc85326cc8b",
       "d": "2026-12-21"
     },
     "/p/pgm-pinwheel-speed-trainer": {
-      "h": "97005513504e797c",
+      "h": "064a5e4a8ef195b3",
       "d": "2026-12-21"
     },
     "/p/jogeuman-figure8-body-swing": {
-      "h": "b4e7b59dd09d43ce",
+      "h": "57647f6879c0e763",
       "d": "2026-12-20"
     },
     "/p/evio-grip-trainer-d22": {
-      "h": "424b774bf37d8036",
+      "h": "28ef874f9c7480ef",
       "d": "2026-12-21"
     },
     "/p/honma-beres10-women-driver": {
-      "h": "f9c5149f58689482",
+      "h": "3effd211b73ce489",
       "d": "2026-12-07"
     },
     "/p/majesty-prestigio14-women-driver": {
-      "h": "981fc8d0141aa4a6",
+      "h": "7e1621b4aade9e8f",
       "d": "2026-12-07"
     },
     "/p/cobra-darkspeed-x-fairway": {
-      "h": "cd89cbc12e495450",
+      "h": "dee5c58745e0c8cd",
       "d": "2026-12-18"
     },
     "/p/ping-g440-max-hl-fairway": {
-      "h": "f6640a88ed01d3a2",
+      "h": "bb65f6de42ae2c23",
       "d": "2026-12-17"
     },
     "/p/callaway-quantum-maxos-hybrid": {
-      "h": "9f8a82924af7a6f6",
+      "h": "14a799e9d06e633b",
       "d": "2026-12-21"
     },
     "/p/callaway-quantum-maxfast-hybrid": {
-      "h": "a6764508abfc88d5",
+      "h": "5c2d806d596d8063",
       "d": "2026-12-18"
     },
     "/p/yamaha-cs-women-fairway": {
-      "h": "46291750cd922ab7",
+      "h": "4459f51935e7e825",
       "d": "2026-12-21"
     },
     "/p/callaway-x-forged-26-wedge": {
-      "h": "92b9a15023193a89",
+      "h": "0be1e9268a3a711b",
       "d": "2026-12-13"
     },
     "/p/callaway-opus-sp-plus-wedge": {
-      "h": "d2bad5fa5e700cfc",
+      "h": "8953634b87eb5bfe",
       "d": "2026-12-13"
     },
     "/p/odyssey-aidual-dw-putter": {
-      "h": "319c4f6e9e674218",
+      "h": "b8fb56d620f67261",
       "d": "2026-12-16"
     },
     "/p/taylormade-tp-reserve-b13-putter": {
-      "h": "2b845c7a615bdb9c",
+      "h": "9eb89041fc75a467",
       "d": "2026-12-04"
     },
     "/p/pxg-hot-rod-zt-putter": {
-      "h": "fd73676828e09b69",
+      "h": "a044b3b688d465b3",
       "d": "2026-12-08"
     },
     "/p/bridgestone-tour-b-x-2026": {
-      "h": "7b0f824cb2f1ad88",
+      "h": "0d3275465fb60dc9",
       "d": "2026-12-21"
     },
     "/p/srixon-z-star-diamond-2025": {
-      "h": "1103bddd0ab982ee",
+      "h": "38e0b7157863280f",
       "d": "2026-12-15"
     },
     "/p/vice-drive": {
-      "h": "1c3a723a827930c9",
+      "h": "3648fc54a17a039a",
       "d": "2026-12-11"
     },
     "/p/voicecaddie-el3": {
-      "h": "450b526454d511ac",
+      "h": "3212810752f02d5e",
       "d": "2026-12-04"
     },
     "/p/taylormade-gloire27-women-iron": {
-      "h": "263ace468804391a",
+      "h": "539c5c1edba1fa90",
       "d": "2026-12-13"
     },
     "/p/taylormade-gloire2025-women-iron": {
-      "h": "6169d286a49d287d",
+      "h": "4d44221d3ae8b178",
       "d": "2026-12-20"
     },
     "/p/yamaha-rmx-vdm-iron": {
-      "h": "561703a3803f5ba3",
+      "h": "184c832c2892fc01",
       "d": "2026-12-21"
     },
     "/p/adidas-tour360-24-boa-shoes": {
-      "h": "9eb1996df788d801",
+      "h": "226d5e7b22e6d1bd",
       "d": "2026-12-19"
     },
     "/p/puma-ignite-elevate-x-shoes": {
-      "h": "deeb95aac297af60",
+      "h": "c1319a3044cbd224",
       "d": "2026-12-15"
     },
     "/p/footjoy-fuel-boa-shoes": {
-      "h": "6c0048352e3a1ea6",
+      "h": "8a9380c5c977d605",
       "d": "2026-12-15"
     },
     "/p/gfore-mg4-plus-o2-shoes": {
-      "h": "6480dc1f7f99bfb3",
+      "h": "31a34438a4f2cfb1",
       "d": "2026-12-19"
     },
     "/p/footjoy-fuel-boa-women-shoes": {
-      "h": "572119448129160d",
+      "h": "1f2109f4692f4f57",
       "d": "2026-12-21"
     },
     "/p/adidas-codechaos25-boa-women-shoes": {
-      "h": "83675f4da4830a48",
+      "h": "0d2a850756e6f392",
       "d": "2026-12-16"
     },
     "/p/callaway-aismoke-maxd-fairway": {
-      "h": "dd4babf1c04bf157",
+      "h": "f6df34ae5dc0f382",
       "d": "2026-12-18"
     },
     "/p/ping-g430-sft-fairway": {
-      "h": "6ae25d19b050c06a",
+      "h": "4978c81d53aabd94",
       "d": "2026-12-17"
     },
     "/p/callaway-paradym-hybrid": {
-      "h": "0d69bbbc23857dc3",
+      "h": "f2b2f574b178a10c",
       "d": "2026-12-18"
     },
     "/p/honma-tworld-gs-hybrid": {
-      "h": "520d1966e0b56ae5",
+      "h": "55ac4817118a9714",
       "d": "2026-12-19"
     },
     "/p/elord-dynas9-hybrid": {
-      "h": "cf53de037f3aa91f",
+      "h": "8eeebfccd5d7ea30",
       "d": "2026-12-19"
     },
     "/p/prgr-rsjust-hybrid": {
-      "h": "bcf910a772c7e540",
+      "h": "2cff9c8114242a46",
       "d": "2026-12-18"
     },
     "/p/esnbro-backswing-tempo-trainer": {
-      "h": "337220bebaa1aa59",
+      "h": "cbb5c4a19cabee74",
       "d": "2026-12-21"
     },
     "/p/winnersgolf-auto-return-putting-mat": {
-      "h": "62480f55c65ddd83",
+      "h": "0bbd06d46e1c9c26",
       "d": "2026-12-21"
     },
     "/p/nuber-putting-trainer": {
-      "h": "dc6c32b6495222a4",
+      "h": "d92389a25726d453",
       "d": "2026-12-21"
     },
     "/p/gil-bounce-guard-putting-trainer": {
-      "h": "2ff83e3c28443bc1",
+      "h": "39a19dfd2d501ba3",
       "d": "2026-12-21"
     },
     "/p/kaxiya-straight-putting-mirror": {
-      "h": "b145bb8bd4ccc4ae",
+      "h": "65f28ad350fe62c1",
       "d": "2026-12-21"
     },
     "/p/planstick-swing-plate": {
-      "h": "a2102a7b35236ef4",
+      "h": "d02d482700b1a11f",
       "d": "2026-12-21"
     },
     "/p/popnine-chipping-net": {
-      "h": "d6dc7a572db64e2e",
+      "h": "a8b1351d1b6615ec",
       "d": "2026-12-20"
     },
     "/p/anychip-chipping-net": {
-      "h": "62721206fb77592d",
+      "h": "650a0dcbe9893926",
       "d": "2026-12-21"
     },
     "/p/sharon-tent-practice-net": {
-      "h": "0bf3a1d03d96a20a",
+      "h": "b77f7bbf7510e2e6",
       "d": "2026-12-21"
     },
     "/p/zikandi-wrist-brace-trainer": {
-      "h": "a56f3b56d75fdd72",
+      "h": "7e3c287978d27468",
       "d": "2026-12-20"
     },
     "/p/jama-wrist-brace-trainer": {
-      "h": "27f40e7bceba613e",
+      "h": "8be5ecef50ee4b4d",
       "d": "2026-12-20"
     },
     "/p/sklz-grip-trainer": {
-      "h": "5dbbc42ce33fc6b1",
+      "h": "58558e7623731af7",
       "d": "2026-12-20"
     },
     "/p/mizuno-jpxq2-women-driver": {
-      "h": "f4a8ebad0944ce29",
+      "h": "71a1b53d94631736",
       "d": "2026-12-21"
     },
     "/p/mizuno-jpxq-women-driver": {
-      "h": "265c8adf09967f80",
+      "h": "1c2f32dfe2795b02",
       "d": "2026-12-21"
     },
     "/p/majesty-sublime-women-driver": {
-      "h": "5626dc96e3e2133a",
+      "h": "22c754527ffdacfc",
       "d": "2026-12-07"
     },
     "/p/yamaha-cs-women-driver": {
-      "h": "396bae1cee9e8284",
+      "h": "fef22b44fc720408",
       "d": "2026-12-19"
     },
     "/p/taylormade-qi4dmaxlite-women-rescue": {
-      "h": "39623d9fdeb85418",
+      "h": "c0e5dd30cdc3f030",
       "d": "2026-11-29"
     },
     "/p/ping-scottsdale-oslo3-putter": {
-      "h": "2f44625ff3339306",
+      "h": "420929d7cd12d9f1",
       "d": "2026-12-08"
     },
     "/p/ping-scottsdale-crazye-putter": {
-      "h": "2715c0c0da43b450",
+      "h": "36698a6df01befa6",
       "d": "2026-12-20"
     },
     "/p/ping-scottsdale-tec-ally-blue-h-putter": {
-      "h": "f7091c252da2c414",
+      "h": "f173f0e04f46e09b",
       "d": "2026-12-17"
     },
     "/p/pxg-battle-ready2-brandon-putter": {
-      "h": "563b41a9e32cc6a6",
+      "h": "c54e16614bcd8e67",
       "d": "2026-12-20"
     },
     "/p/titleist-tour-soft-2026": {
-      "h": "81d20402e70f78ec",
+      "h": "db558e59c48b21e4",
       "d": "2026-12-21"
     },
     "/p/titleist-velocity-2026": {
-      "h": "853ddf927b5de659",
+      "h": "ef0bd57ff90aa552",
       "d": "2026-12-11"
     },
     "/p/callaway-reva-rise-women-iron": {
-      "h": "aaee17a19104f8da",
+      "h": "3947978f5caef4e3",
       "d": "2026-12-21"
     },
     "/p/cobra-darkspeed-women-iron": {
-      "h": "ad4c4330654f7475",
+      "h": "98eeef853985bd4a",
       "d": "2026-12-13"
     },
     "/p/mizuno-jpxone-max-driver": {
-      "h": "97774a8f33e6bfbc",
+      "h": "5cdef6b1db49d333",
       "d": "2026-12-21"
     },
     "/p/ping-g440-maxhl-driver": {
-      "h": "496d6fc127eca8bd",
+      "h": "b64dc94616a41353",
       "d": "2026-12-21"
     },
     "/p/ping-g440-sfthl-driver": {
-      "h": "56d8a963f90f9a14",
+      "h": "4e9b810ed1146003",
       "d": "2026-12-20"
     },
     "/p/footjoy-tour-alpha-boa-shoes": {
-      "h": "190a638bae677b77",
+      "h": "fb9229981be1d9db",
       "d": "2026-12-19"
     },
     "/p/jordan-adg-5-shoes": {
-      "h": "9c8ca0bb785dbb3e",
+      "h": "186ae1d0b6b6e94c",
       "d": "2026-12-20"
     },
     "/p/ping-sc-oj-cart": {
-      "h": "424846c706491810",
+      "h": "7f4fcfafa4f9617c",
       "d": "2026-12-18"
     },
     "/p/ping-sc-nx2-cart": {
-      "h": "725af505943f9a96",
+      "h": "6c4000b7f64e0e4c",
       "d": "2026-12-21"
     },
     "/p/honma-cb12506-stand": {
-      "h": "135adf41f89c0e7b",
+      "h": "2ecdcecf299fe6b8",
       "d": "2026-12-18"
     },
     "/p/taylormade-tp-flex-glove": {
-      "h": "782b421ae1a3dc51",
+      "h": "f51187ac8c7db54b",
       "d": "2026-12-16"
     },
     "/p/taylormade-synfit-glove": {
-      "h": "2f038bf2ee8538f4",
+      "h": "eecb09f5f065e58f",
       "d": "2026-12-09"
     },
     "/p/footjoy-stacooler-women-pair-glove": {
-      "h": "6c9a9765f2de2484",
+      "h": "e1fd341d261c391f",
       "d": "2026-12-09"
     },
     "/p/callaway-paradym-fairway": {
-      "h": "62a02b84b735b12f",
+      "h": "8214719494a240e2",
       "d": "2026-12-18"
     },
     "/p/ping-g425-max-fairway": {
-      "h": "5d4681e1a38ed7f5",
+      "h": "28039ce69c003dc0",
       "d": "2026-12-17"
     },
     "/p/callaway-apex26-ut-utility": {
-      "h": "1a9dfb436cc8bf57",
+      "h": "1b010784e0c69f4f",
       "d": "2026-12-21"
     },
     "/p/callaway-apex26-uw-utility": {
-      "h": "6f32b72988f5f607",
+      "h": "612316705252a2df",
       "d": "2026-12-18"
     },
     "/p/majesty-prestigio14-hybrid": {
-      "h": "eac4169753ac5312",
+      "h": "b8097a8867b304cd",
       "d": "2026-12-18"
     },
     "/p/goodprep-alignment-stick": {
-      "h": "310d99466f1d5a59",
+      "h": "3be8debe602a380d",
       "d": "2026-12-21"
     },
     "/p/golfit-g269-weight-ring": {
-      "h": "0acbc6af1e4653a8",
+      "h": "e7e5c708a233087f",
       "d": "2026-12-20"
     },
     "/p/saiveina-large-swing-mat": {
-      "h": "b695eb1faa7bc9d8",
+      "h": "fe980bcdd11eb044",
       "d": "2026-12-21"
     },
     "/p/layerlab-xputt": {
-      "h": "c86739a145e26b1a",
+      "h": "866da13291c4ac20",
       "d": "2026-12-20"
     },
     "/p/pgm-l-shape-bodyturn-trainer": {
-      "h": "fc81ab6719aef6e2",
+      "h": "9b8ecf0fb7082cf5",
       "d": "2026-12-20"
     },
     "/p/birdiemaker-divot-hacker": {
-      "h": "7744b7b66786f6b7",
+      "h": "cb59282d9d1352e8",
       "d": "2026-12-20"
     },
     "/p/swingmaker-head-weight-trainer": {
-      "h": "ae9b468df12f371b",
+      "h": "2eedddbb320fbf7d",
       "d": "2026-12-20"
     },
     "/p/h1-hinge-stick": {
-      "h": "f2d377fb540ac5ea",
+      "h": "ca4e401d1aa32306",
       "d": "2026-12-20"
     },
     "/p/amareo-swing-plane-trainer": {
-      "h": "52cf77fd9d688d46",
+      "h": "eb747848ca4e8f4b",
       "d": "2026-12-20"
     },
     "/p/swingclassic-bodyturn-sickle": {
-      "h": "acaec7a538a76f8a",
+      "h": "66bfed9c8271ac79",
       "d": "2026-12-20"
     },
     "/p/majesty-prestigio14-women-utility": {
-      "h": "86c96ba3121381f4",
+      "h": "be3421e923bafe83",
       "d": "2026-12-14"
     },
     "/p/honma-tw-w21-wedge": {
-      "h": "b21c1a4db79dab75",
+      "h": "ef255bb38b6ae3cc",
       "d": "2026-12-13"
     },
     "/p/ping-scottsdale-tec-hayden-putter": {
-      "h": "1c0498b369c5e77c",
+      "h": "db890776d0476f57",
       "d": "2026-12-17"
     },
     "/p/ping-scottsdale-tec-ketsch4-putter": {
-      "h": "74fbff743b8d71a3",
+      "h": "f8a8d18cefe11987",
       "d": "2026-12-08"
     },
     "/p/ping-scottsdale-anser2d-putter": {
-      "h": "336e6ee128ab3cf1",
+      "h": "206f03dc6ce945ae",
       "d": "2026-12-17"
     },
     "/p/ping-scottsdale-b63-putter": {
-      "h": "1f4e83454cc712b0",
+      "h": "59c3c6e4bd1a8e6f",
       "d": "2026-12-08"
     },
     "/p/ping-scottsdale-prime-tyne-c-putter": {
-      "h": "71ba29520e92af7a",
+      "h": "48cae4ea1b708785",
       "d": "2026-12-17"
     },
     "/p/ping-scottsdale-ds72-putter": {
-      "h": "b04970d78a77c6b7",
+      "h": "f4b3849b59a5191e",
       "d": "2026-12-17"
     },
     "/p/taylormade-tp5-2026": {
-      "h": "bcc4485c906e11be",
+      "h": "d7eca20a6b3d585b",
       "d": "2026-12-20"
     },
     "/p/callaway-chrome-soft-2026": {
-      "h": "949f7ed1646a03c1",
+      "h": "9ad019b1b5462ff4",
       "d": "2026-12-20"
     },
     "/p/bridgestone-tour-b-xs-2026": {
-      "h": "a26de3b9c8c8d641",
+      "h": "328d7818df5ee099",
       "d": "2026-12-21"
     },
     "/p/pxg-xtreme-tour": {
-      "h": "bc8a9b15c7c8d2a1",
+      "h": "50da27c8cb3ff5d9",
       "d": "2026-12-20"
     },
     "/p/pxg-xtreme-tour-x": {
-      "h": "36a403d4de4ffce6",
+      "h": "a439a2a8a73dfc52",
       "d": "2026-12-21"
     },
     "/p/bushnell-pro-xm": {
-      "h": "b44f64689f747dee",
+      "h": "578b38b7dced68a8",
       "d": "2026-12-19"
     },
     "/p/majesty-sublime-women-iron": {
-      "h": "baec51a5caa184fe",
+      "h": "1497c10a403d2595",
       "d": "2026-12-13"
     },
     "/p/bridgestone-blady-women-iron": {
-      "h": "6d9df876ae207ac4",
+      "h": "320cc76e55aae0f0",
       "d": "2026-12-13"
     },
     "/p/yamaha-inpres-udplus2-women-iron": {
-      "h": "26526a197b8138f5",
+      "h": "2b655e48bf4811f2",
       "d": "2026-12-13"
     },
     "/p/prgr-ls-2025-driver": {
-      "h": "093f89d340d5ded9",
+      "h": "f672b069472609a5",
       "d": "2026-12-21"
     },
     "/p/taylormade-lumina-fit-glove": {
-      "h": "ea38415dc358e8fa",
+      "h": "bb19c26138ed84c6",
       "d": "2026-12-09"
     },
     "/p/taylormade-boa-fleece-women-pair-glove": {
-      "h": "f6d0f712c0ceaee6",
+      "h": "361c5ff5d75b6500",
       "d": "2026-12-09"
     },
     "/p/titleist-professional-tech-glove": {
-      "h": "eeda743023609ace",
+      "h": "2c343328734ed1fb",
       "d": "2026-12-09"
     },
     "/p/ping-g425-lst-fairway": {
-      "h": "3d020f643e773255",
+      "h": "16a20a6a99b0142c",
       "d": "2026-12-17"
     },
     "/p/ping-g430-hl-fairway": {
-      "h": "3fa43ca3d3f387a5",
+      "h": "2f290b830987a7d4",
       "d": "2026-12-17"
     },
     "/p/taylormade-sim2-titanium-fairway": {
-      "h": "0f232243557f96e9",
+      "h": "25c03395c4de7e5d",
       "d": "2026-12-17"
     },
     "/p/callaway-roguest-ls-fairway": {
-      "h": "7dd7b368d53d8b3e",
+      "h": "395b614a9f754a4e",
       "d": "2026-12-17"
     },
     "/p/layerlab-hexball": {
-      "h": "ff46823d715005a3",
+      "h": "adbc2f11934ac8be",
       "d": "2026-12-21"
     },
     "/p/hoongolf-honeycomb-board": {
-      "h": "210a77b8d469d7dd",
+      "h": "0c21248c8d3572bc",
       "d": "2026-12-20"
     },
     "/p/andora-swing-board": {
-      "h": "411b1c5147f98337",
+      "h": "482cdd83218f5156",
       "d": "2026-12-20"
     },
     "/p/fzcspeed-swing-plane-plate": {
-      "h": "14325142c3aca909",
+      "h": "8d9da4a31752e188",
       "d": "2026-12-21"
     },
     "/p/ecobell-mirror-putter-trainer": {
-      "h": "c6cd96c7ce3cf68a",
+      "h": "abb01b1101d03b21",
       "d": "2026-12-21"
     },
     "/p/snbro-camo-putting-mat-rail": {
-      "h": "04254963f6586eed",
+      "h": "6288bf2cbaea8789",
       "d": "2026-12-21"
     },
     "/p/mmc-putting-gate": {
-      "h": "e968b09ff8f9c85e",
+      "h": "ae1e38f7de0be490",
       "d": "2026-12-21"
     },
     "/p/launcher-basic-putting-mat-cup": {
-      "h": "7f9e7013e2355274",
+      "h": "4e6f8fb2afc24faf",
       "d": "2026-12-21"
     },
     "/p/icheck-stay-tee": {
-      "h": "1a718a695ff9ca67",
+      "h": "f71210b2130ab330",
       "d": "2026-12-21"
     },
     "/p/marketplan-pinwheel-trainer": {
-      "h": "c91b2603474fdbc0",
+      "h": "582251049d5dc3ec",
       "d": "2026-12-21"
     },
     "/p/alpha-power-trainer": {
-      "h": "59f7d0c25b6e5d92",
+      "h": "39ae7f987e6c05dd",
       "d": "2026-12-21"
     },
     "/p/wangyeosa-balance-board": {
-      "h": "78aff6136ab4c16e",
+      "h": "383c0a1294bd7067",
       "d": "2026-12-20"
     },
     "/p/callaway-aismoke-maxfast-women-driver": {
-      "h": "feaa76346aedace4",
+      "h": "85163ae542da6d50",
       "d": "2026-12-21"
     },
     "/p/bridgestone-blady-women-driver": {
-      "h": "a7a3c5bff7b6c886",
+      "h": "9ef46bafcdfcfed4",
       "d": "2026-12-21"
     },
     "/p/yamaha-udplus2-women-driver": {
-      "h": "e6f4d117cc3e7758",
+      "h": "03e379502c1427d8",
       "d": "2026-12-20"
     },
     "/p/yonex-ezonegt3-women-driver": {
-      "h": "4211ff166e08cd53",
+      "h": "b4f97bfc006ce231",
       "d": "2026-12-21"
     },
     "/p/yamaha-udplus2-women-utility": {
-      "h": "720f1510a52b8974",
+      "h": "18a3eef07bc764fa",
       "d": "2026-12-05"
     },
     "/p/honma-beres10-women-utility": {
-      "h": "a4d7013d887ba9f9",
+      "h": "520b8d04b0af4467",
       "d": "2026-12-14"
     },
     "/p/majesty-sublime-women-utility": {
-      "h": "c1d7c270557ed85e",
+      "h": "19929741f3fa3150",
       "d": "2026-12-14"
     },
     "/p/bettinardi-antidote-sb3-putter": {
-      "h": "1cdbd7628bcff750",
+      "h": "4a38e48b91ae5104",
       "d": "2026-12-07"
     },
     "/p/odyssey-dfx-rossie-putter": {
-      "h": "81256bd964a92a85",
+      "h": "993fc9612ef6a72f",
       "d": "2026-12-20"
     },
     "/p/odyssey-aidual-cruiser-7-putter": {
-      "h": "b92f0f8d08d4cc42",
+      "h": "2a736514bcde6b56",
       "d": "2026-12-17"
     },
     "/p/callaway-quantum-mini-driver": {
-      "h": "e095efc3468284e9",
+      "h": "dc2d46eaf2ed0f17",
       "d": "2026-12-21"
     },
     "/p/puma-fusion-grip-shoes": {
-      "h": "215962eccee66263",
+      "h": "763714f6830ce187",
       "d": "2026-12-15"
     },
     "/p/puma-fusion-pro-shoes": {
-      "h": "3963db7933560726",
+      "h": "4d9059cb3c22f33f",
       "d": "2026-12-19"
     },
     "/p/wideangle-cloudium-nova-shoes": {
-      "h": "be92fce8b62ff9d6",
+      "h": "d5f43781844bbb08",
       "d": "2026-12-15"
     },
     "/p/callaway-greatbigbertha-fairway": {
-      "h": "be33ddb74216a930",
+      "h": "b462ba6a30fb9dfa",
       "d": "2026-12-21"
     },
     "/p/klife-autoreturn-putting-trainer": {
-      "h": "2161eedf19ed390d",
+      "h": "25b63aa4d7ba918a",
       "d": "2026-12-21"
     },
     "/p/seyoung-digital-360-putting": {
-      "h": "95285dfb6c99c259",
+      "h": "004a8e5882b638d8",
       "d": "2026-12-21"
     },
     "/p/macgolf-swing-trainer": {
-      "h": "3c0512bb9ed8a0d6",
+      "h": "2328ed2d9f63ba26",
       "d": "2026-12-21"
     },
     "/p/zion-training-grip": {
-      "h": "df97d4a219e57a62",
+      "h": "434576a4f36db5e1",
       "d": "2026-12-20"
     },
     "/p/swingcraft-swing-trainer": {
-      "h": "f63e121c8b44960a",
+      "h": "70af3357f634caeb",
       "d": "2026-12-21"
     },
     "/p/empire-training-grip-g2681": {
-      "h": "8a3a2a30e785ef96",
+      "h": "1659c3d3ec07389b",
       "d": "2026-12-21"
     },
     "/p/kaxiya-sponge-ball-6p": {
-      "h": "6f833a2261d1f20f",
+      "h": "a03e410813a67cea",
       "d": "2026-12-20"
     },
     "/p/rocketswing-rocketputt-mirror": {
-      "h": "b53d1d06c7db1428",
+      "h": "1c1467c28dfce9cf",
       "d": "2026-12-21"
     },
     "/p/fzcspeed-triangle-trainer": {
-      "h": "cd0a9e3cc7d58eb3",
+      "h": "c664dbaa729bf2fc",
       "d": "2026-12-21"
     },
     "/p/upset-elbow-trainer": {
-      "h": "e33c8148f2f70e30",
+      "h": "2364494594b0b9d8",
       "d": "2026-12-20"
     },
     "/p/upset-cocking-guide": {
-      "h": "b2624362a2bdf451",
+      "h": "f9cf2e447378799a",
       "d": "2026-12-20"
     },
     "/p/pikjju-balance-plate": {
-      "h": "371eeaa2ba921218",
+      "h": "a51857b717a0533c",
       "d": "2026-12-21"
     },
     "/p/fzcspeed-putting-cup-flag": {
-      "h": "944536d2257a0b09",
+      "h": "06f4c4d307cede0b",
       "d": "2026-12-21"
     },
     "/p/viewday-impact-bag": {
-      "h": "776272573a3283d7",
+      "h": "141c6c7a4389e68b",
       "d": "2026-12-20"
     },
     "/p/pgm-putter-wrist-trainer": {
-      "h": "90ad11862ae8b644",
+      "h": "61c6733b205af3f5",
       "d": "2026-12-21"
     },
     "/p/kaxiya-swing-weight-ring": {
-      "h": "4926cd0e418aa36e",
+      "h": "21b8a0966b9a4b67",
       "d": "2026-12-20"
     },
     "/p/grosspang-face-aimer": {
-      "h": "db0786ffd5760542",
+      "h": "3d474143f06f2291",
       "d": "2026-12-20"
     },
     "/p/majesty-stunna-women-driver": {
-      "h": "e0dc709455b4b8d3",
+      "h": "9be6bdb70c1d2868",
       "d": "2026-12-21"
     },
     "/p/xxio-prime-re6-women-fairway": {
-      "h": "1a4d1201786f2fa8",
+      "h": "222bd230dc7edccd",
       "d": "2026-12-21"
     },
     "/p/odyssey-trtl-max-s2s-putter": {
-      "h": "d8bc314768f10ece",
+      "h": "7848a64d1fc5880d",
       "d": "2026-12-08"
     },
     "/p/odyssey-s2s-tri-hot-rossie-sb-putter": {
-      "h": "d3e06cc4d3c3d1fc",
+      "h": "459c80cf266c9526",
       "d": "2026-12-21"
     },
     "/p/finecaddie-upl2000": {
-      "h": "3a49d0a16b0485fb",
+      "h": "ba172fe6513c51cc",
       "d": "2026-12-20"
     },
     "/p/cobra-aerojet-driver": {
-      "h": "edab0fff6448babc",
+      "h": "c64aa46f38e55574",
       "d": "2026-12-21"
     },
     "/p/pxg-0311xp-gen8-iron": {
-      "h": "c129df6ac8804fa8",
-      "d": "2026-12-18"
+      "h": "df7c7c8e45062000",
+      "d": "2026-12-21"
     },
     "/p/flightscope-mevo-range": {
-      "h": "dbe623776f1f0114",
+      "h": "ec9fa1da4757edf7",
       "d": "2026-12-14"
     },
     "/p/footjoy-flow2-boa-shoes": {
-      "h": "fc65e29851d80c40",
+      "h": "99403406e00cb443",
       "d": "2026-12-15"
     },
     "/p/adidas-solarmotion-boa-24-shoes": {
-      "h": "e57420c40ea04dbc",
+      "h": "6405d7c2d7eb190d",
       "d": "2026-12-20"
     },
     "/p/mizuno-neo-impact-shoes": {
-      "h": "f0151043c9897494",
+      "h": "37c154594c0a4e5b",
       "d": "2026-12-20"
     },
     "/p/ping-sporty-mq-cart": {
-      "h": "5a728038f3b50a50",
+      "h": "83b4834616adb498",
       "d": "2026-12-18"
     },
     "/p/ping-sporty-lj-cart": {
-      "h": "aff1e879c7eef5fb",
+      "h": "f87bce85088c1c71",
       "d": "2026-12-18"
     },
     "/p/srixon-versatile-stand": {
-      "h": "ef820efe0c748a61",
+      "h": "9925d7be4c22369b",
       "d": "2026-12-21"
     },
     "/p/taylormade-field-stand": {
-      "h": "cec62c166bbacdf5",
+      "h": "09c15ad13369eb8a",
       "d": "2026-12-18"
     },
     "/p/volvik-75-light-stand": {
-      "h": "5565ce657481e841",
+      "h": "8444488813fa66a3",
       "d": "2026-12-18"
     },
     "/p/taylormade-qi4d-tour-fairway": {
-      "h": "747814cc59cbf1cd",
+      "h": "7f449b6e9237eb82",
       "d": "2026-12-21"
     },
     "/p/callaway-quantum-ti-fairway": {
-      "h": "a42e20754ff234c5",
+      "h": "0193bcb1c5736d44",
       "d": "2026-12-17"
     },
     "/p/elite-eagle-multi-ball-liner": {
-      "h": "7352542ce66632e0",
+      "h": "81ae8c31822fee71",
       "d": "2026-12-21"
     },
     "/p/manyeopick-line-alignment-ball": {
-      "h": "0b72313166d3977d",
+      "h": "e30136608d8ca60e",
       "d": "2026-12-21"
     },
     "/p/junix-putting-mat-3m": {
-      "h": "aa1d015bf64eb63e",
+      "h": "b936786472a1f617",
       "d": "2026-12-21"
     },
     "/p/pgm-indoor-hitting-cage": {
-      "h": "cf9e911452151ef4",
+      "h": "b5f5c8f206aee287",
       "d": "2026-12-21"
     },
     "/p/onco-2tier-swing-mat": {
-      "h": "7608e3683def45df",
+      "h": "3a3bb229be9f96fb",
       "d": "2026-12-21"
     },
     "/p/cityzone-swing-mat": {
-      "h": "7e7fe942da272d89",
+      "h": "8a9e2a2186862a8e",
       "d": "2026-12-21"
     },
     "/p/cityzone-auto-teeup-rubber-tee": {
-      "h": "620dfa44a842b8af",
+      "h": "f259dfa0e003f8fc",
       "d": "2026-12-20"
     },
     "/p/bescon-ascent-level1": {
-      "h": "08adcac9ffe6673f",
+      "h": "41f21744d4e2013a",
       "d": "2026-12-21"
     },
     "/p/fzcspeed-putting-track": {
-      "h": "c186f06088821e31",
+      "h": "0f1da2ec7d4db662",
       "d": "2026-12-21"
     },
     "/p/whygolf-bunker-mate": {
-      "h": "ae90949b248015c8",
+      "h": "7c9fae53180a260c",
       "d": "2026-12-21"
     },
     "/p/eyeline-bunker-pro-system": {
-      "h": "f45e789db7e0a443",
+      "h": "4800c523c9d03004",
       "d": "2026-12-21"
     },
     "/p/sangsang-real-bodyturn-stick": {
-      "h": "6e48769aea8bc51d",
+      "h": "37b6865ce55bbb89",
       "d": "2026-12-20"
     },
     "/p/sangsang-hip-turner": {
-      "h": "beee589a9ae86f23",
+      "h": "15199b3fb2279967",
       "d": "2026-12-20"
     },
     "/p/kasco-kira-line-putting-ball": {
-      "h": "28bc3d844c08e65d",
+      "h": "06057e8775f51493",
       "d": "2026-12-20"
     },
     "/p/todin-rhythm-backswing-trainer": {
-      "h": "10a4555c41ba59d3",
+      "h": "cb357925280831d7",
       "d": "2026-12-20"
     },
     "/p/longest-swing-rope-trainer": {
-      "h": "d56553e846202ce9",
+      "h": "5c0f3df0635c0189",
       "d": "2026-12-21"
     },
     "/p/bodyturn72-trainer": {
-      "h": "ad518a6268fb618b",
+      "h": "e931953f1fa66f05",
       "d": "2026-12-21"
     },
     "/p/birdiepro-straight-stick": {
-      "h": "5014a40544570c6a",
+      "h": "c217e42530c5b989",
       "d": "2026-12-20"
     },
     "/p/matro-swing-practice-mat": {
-      "h": "a89ca85d23d67ea0",
+      "h": "9f5b9a56dd5384f0",
       "d": "2026-12-20"
     },
     "/p/sangsang-iron-short7": {
-      "h": "d3f50b41a8361eff",
+      "h": "51c8a8662ac8d194",
       "d": "2026-12-20"
     },
     "/p/purplegreen-swing-trainer": {
-      "h": "861a95ae285cf9d1",
+      "h": "feacbdf91987da5c",
       "d": "2026-12-20"
     },
     "/p/surechip-approach-trainer": {
-      "h": "557b9771733dc0c3",
+      "h": "192f3bda0f0f61d2",
       "d": "2026-12-20"
     },
     "/p/elord-dynas9-women-driver": {
-      "h": "fad663df3841315a",
+      "h": "1eb171239a27d938",
       "d": "2026-12-21"
     },
     "/p/pxg-wildcat-women-driver": {
-      "h": "803a34bcc0c1f095",
+      "h": "af02cf7dd6f100c3",
       "d": "2026-12-19"
     },
     "/p/callaway-full-toe-sp-wedge": {
-      "h": "3bf755b045c0b109",
+      "h": "740f39dc41f84b4a",
       "d": "2026-12-13"
     },
     "/p/mizuno-jpxq2-women-putter": {
-      "h": "d98297333bf06989",
+      "h": "a6594481be6acb1e",
       "d": "2026-12-11"
     },
     "/p/cobra-3dp-tour-supernova-putter": {
-      "h": "1e1a6842e93d21a6",
+      "h": "2ef292cbd6880e59",
       "d": "2026-12-16"
     },
     "/p/taylormade-tp5x-2026": {
-      "h": "3f2660b74a10ad23",
+      "h": "b137fad95a31ed0b",
       "d": "2026-12-21"
     },
     "/p/onoff-cbt526-driver": {
-      "h": "5313d8cd1f9ae3e4",
+      "h": "3c500e3645b93ce4",
       "d": "2026-12-20"
     },
     "/p/srixon-zxi5plus-iron": {
-      "h": "29fe5d05a948ee0c",
+      "h": "b58ba5694c569731",
       "d": "2026-12-18"
     },
     "/p/adidas-codechaos27-boa-women-shoes": {
-      "h": "31a88f0a8cee604d",
+      "h": "fdee5c7d6a935b50",
       "d": "2026-12-16"
     },
     "/p/callaway-advance-cart-2026": {
-      "h": "641630238ba2dee9",
+      "h": "bc8304405ffec48a",
       "d": "2026-12-18"
     },
     "/p/honma-twgs-fairway": {
-      "h": "06c33b9e08914042",
+      "h": "60aa0fba769877ab",
       "d": "2026-12-18"
     },
     "/p/ryoma-f-fairway": {
-      "h": "1301774d8ce9cc62",
+      "h": "a3cc4bb903747163",
       "d": "2026-12-21"
     },
     "/p/yamaha-drivestar-fairway": {
-      "h": "f4fa1728beb6cdcc",
+      "h": "1b727466e8e551df",
       "d": "2026-12-17"
     },
     "/p/yamaha-udplus2-fairway": {
-      "h": "b3c014415723c465",
+      "h": "bc3aef70654c11bc",
       "d": "2026-12-17"
     },
     "/p/maruman-shuttle-fairway": {
-      "h": "560e7298b987900b",
+      "h": "943f26e160ea066f",
       "d": "2026-12-17"
     },
     "/p/jegobi-wrist-arm-band-set": {
-      "h": "3df8819528eeed2c",
+      "h": "bd2f0e11434a69b6",
       "d": "2026-12-21"
     },
     "/p/pgm-flat-ball-basket-50": {
-      "h": "0a6b2eff5555ad46",
+      "h": "b90ed6d09c59f165",
       "d": "2026-12-21"
     },
     "/p/kaxiya-plastic-hole-ball-12p": {
-      "h": "79931b0430437f2e",
+      "h": "fa9a8639954e54cb",
       "d": "2026-12-20"
     },
     "/p/matro-silent-swing-target": {
-      "h": "c38272c2ace57543",
+      "h": "a99302b0a7f7a300",
       "d": "2026-12-21"
     },
     "/p/birdie79-navigator-putting-mirror": {
-      "h": "da975c4f1d63d74a",
+      "h": "1b76e2bd03ec5a57",
       "d": "2026-12-21"
     },
     "/p/koa-telescopic-timing-grip": {
-      "h": "55916803227ef458",
+      "h": "61f414d27bec6714",
       "d": "2026-12-20"
     },
     "/p/yeko-putting-laser-guide": {
-      "h": "d01458b477c4d0dc",
+      "h": "bcf7f68671ec9e16",
       "d": "2026-12-21"
     },
     "/p/amareo-swing-path-mat": {
-      "h": "95b63ed02f4ac289",
+      "h": "b6cbfb20f7b29f07",
       "d": "2026-12-21"
     },
     "/p/bj-putting-stance-mat": {
-      "h": "df6d8f6ee432b3af",
+      "h": "da4ada596ca81cbb",
       "d": "2026-12-21"
     },
     "/p/pingpong-putting-mat": {
-      "h": "d168bd0f5c70bc48",
+      "h": "69a454ca58b0234f",
       "d": "2026-12-21"
     },
     "/p/srixon-zxi-rkt-max-driver": {
-      "h": "640727e087d230d2",
+      "h": "05f48e980d84c8aa",
       "d": "2026-12-20"
     },
     "/p/prgr-rs-just-fairway": {
-      "h": "ae6d2861e5e46558",
+      "h": "d57da25b28219c1a",
       "d": "2026-12-18"
     },
     "/p/cobra-dsadapt-max-women-iron": {
-      "h": "769c6ff6c1263b84",
+      "h": "3a37cf4944021c14",
       "d": "2026-12-21"
     },
     "/p/fourteen-tb5-forged-iron": {
-      "h": "9843cca9c6f3d85d",
+      "h": "ce59d635a09e4601",
       "d": "2026-12-18"
     },
     "/p/pxg-85-superlight-cart": {
-      "h": "7fcebb67670d5c9b",
+      "h": "8f046bb562abef91",
       "d": "2026-12-18"
     },
     "/p/pxg-85-prolite-stand": {
-      "h": "79f7e91eaa7b255e",
+      "h": "8678b63e132f833f",
       "d": "2026-12-18"
     },
     "/p/pxg-85-premium-hybrid-stand": {
-      "h": "9f42fe18e889dc0a",
+      "h": "43575c003fc12686",
       "d": "2026-12-18"
     },
     "/p/pxg-9-molded-mid-tour-cart": {
-      "h": "f34a169728339d28",
+      "h": "c2bec76e6b4108f9",
       "d": "2026-12-18"
     },
     "/p/bushnell-golf-stand": {
-      "h": "019c283477daadab",
+      "h": "7ec1385be0c0e203",
       "d": "2026-12-18"
     },
     "/p/ecco-s-three-boa-shoes": {
-      "h": "95f260f7634cc6dc",
+      "h": "a5f636abf5288d8c",
       "d": "2026-12-20"
     },
     "/p/ecco-s-three-boa-women-shoes": {
-      "h": "ff44fa64d5682465",
+      "h": "3e3c5cf53f61ace8",
       "d": "2026-12-16"
     },
     "/p/ecco-biom-g5-boa-women-shoes": {
-      "h": "33d28254c360bdb5",
+      "h": "ce5524a3b4e1bbc8",
       "d": "2026-12-16"
     },
     "/p/ua-charged-breathe-2-sl-women-shoes": {
-      "h": "ca42a59afe33ac48",
+      "h": "ffad1d9e90847640",
       "d": "2026-12-21"
     },
     "/p/nike-infinity-tour-2-shoes": {
-      "h": "3729d77af384de3c",
+      "h": "1bfd3e819f82ab00",
       "d": "2026-12-19"
     },
     "/p/honma-beres10-hybrid": {
-      "h": "cd42279e455bd352",
+      "h": "de01d86477ca3545",
       "d": "2026-12-19"
     },
     "/p/honma-bezeal4-hybrid": {
-      "h": "1b9cac2060e1ae78",
+      "h": "e07aee7304d8e8d4",
       "d": "2026-12-19"
     },
     "/p/pxg-players-women-glove": {
-      "h": "b634463abd15b957",
+      "h": "57f3531ef54c93b5",
       "d": "2026-12-16"
     },
     "/p/rorolandy-pro-impacter": {
-      "h": "6d3a95ae5d631c3c",
+      "h": "746c3cf0a68c0530",
       "d": "2026-12-21"
     },
     "/p/minyu-tent-practice-net": {
-      "h": "8a571450bde6e2a5",
+      "h": "92037bc655eb1222",
       "d": "2026-12-21"
     },
     "/p/bomnae-swing-rope": {
-      "h": "b92603f004f0a6d6",
+      "h": "449c530eee4e421d",
       "d": "2026-12-20"
     },
     "/p/chicken-doctor-armband": {
-      "h": "65ee69c473c76927",
+      "h": "55178b7048c781c5",
       "d": "2026-12-20"
     },
     "/p/wixx-whistle-trainer": {
-      "h": "d81e8a498b9b1fe6",
+      "h": "79c724f64147942a",
       "d": "2026-12-21"
     },
     "/p/holida-ball-feeder": {
-      "h": "f30f2d017fc92550",
+      "h": "4d21d6ca02602fe0",
       "d": "2026-12-21"
     },
     "/p/greenhour-swing-mat": {
-      "h": "6455ba34f1ffec9c",
+      "h": "835444271b33dd8b",
       "d": "2026-12-21"
     },
     "/p/deolleongi-swing-club": {
-      "h": "bb5a3425d236c532",
+      "h": "3a5fe8d27442c00e",
       "d": "2026-12-21"
     },
     "/p/macgolf-swing-trainer-set": {
-      "h": "295233c0a25dbba1",
+      "h": "dfe8a9950a03f89b",
       "d": "2026-12-21"
     },
     "/p/prgr-ls-women-driver": {
-      "h": "82118957a6a6dea1",
+      "h": "7f79b59a76dc571d",
       "d": "2026-12-19"
     },
     "/p/honma-bezeal4-women-fairway": {
-      "h": "8564a942c7b17f16",
+      "h": "214e63ec0f052430",
       "d": "2026-12-21"
     },
     "/p/odyssey-aione-milled-six-t-putter": {
-      "h": "17e0e9b94c6473ff",
+      "h": "c980bfde0cb0ebf0",
       "d": "2026-12-21"
     },
     "/p/ping-gle3-women-putter": {
-      "h": "b7bb2305d88da129",
+      "h": "71c712fb677228a8",
       "d": "2026-12-20"
     },
     "/p/cleveland-hbsoft2-black-putter": {
-      "h": "7c8a024deb594fc1",
+      "h": "882bdcba6b35734f",
       "d": "2026-12-17"
     },
     "/p/honma-bezeal4-women-hybrid": {
-      "h": "d10c44522c166cea",
+      "h": "343df7d71008218c",
       "d": "2026-12-21"
     },
     "/p/callaway-quantum-mini-spinner-fairway": {
-      "h": "936a94aaef8e9e44",
+      "h": "9e7c6318a0d50417",
       "d": "2026-12-18"
     },
     "/p/honma-bezeal4-fairway": {
-      "h": "03d34eaca9d46536",
+      "h": "8192d22178319a3f",
       "d": "2026-12-18"
     },
     "/p/srixon-zxi5-2027-iron": {
-      "h": "6f790c81769928f7",
+      "h": "61be200e01e69a32",
       "d": "2026-12-21"
     },
     "/p/srixon-zxi7-2027-iron": {
-      "h": "8bf0f7000dbc73c4",
+      "h": "bb52273727e1e1a1",
       "d": "2026-12-18"
     },
     "/p/titleist-performance-quarter-bag": {
-      "h": "48a5e5b0407387e7",
+      "h": "722698b5f3da67ea",
       "d": "2026-12-18"
     },
     "/p/taylormade-cirque-women-cart": {
-      "h": "098fb48d46fd0090",
+      "h": "8a9ad06c254e0626",
       "d": "2026-12-18"
     },
     "/p/footjoy-hyperflex-carbon-shoes": {
-      "h": "f0d01d22d95f9a7a",
+      "h": "27af4c2bd846d1b2",
       "d": "2026-12-19"
     },
     "/p/gfore-gallivanter-shoes": {
-      "h": "c09407a320a46d2b",
+      "h": "2618c199d183e3a8",
       "d": "2026-12-20"
     },
     "/p/pelz-putting-tutor": {
-      "h": "40f6bd40d9a82937",
+      "h": "f5fe7f8b1b7aa32a",
       "d": "2026-12-21"
     },
     "/p/eyeline-putting-mirror": {
-      "h": "c4571342ea164c8b",
+      "h": "913406846f572a2c",
       "d": "2026-12-21"
     },
     "/p/cobra-airx-offset-women-driver": {
-      "h": "4a5a15494401185a",
+      "h": "4100cc5c74bfb709",
       "d": "2026-12-20"
     },
+    "/p/callaway-xforged26-iron": {
+      "h": "edfd3aa744f882af",
+      "d": "2026-12-21"
+    },
+    "/p/onoff-cbt526-iron": {
+      "h": "5b0c2661492d3b45",
+      "d": "2026-12-21"
+    },
     "/c/driver": {
-      "h": "48bfa3a2e761af23",
+      "h": "94280626ec62416c",
       "d": "2026-12-21"
     },
     "/c/wood": {
-      "h": "0eecbf2ec43fd6d5",
+      "h": "287f6c4e532d2f04",
       "d": "2026-12-21"
     },
     "/c/utility": {
-      "h": "4a9c9971058a256b",
+      "h": "6236a8846a9ebeea",
       "d": "2026-12-21"
     },
     "/c/iron": {
-      "h": "e1ab54c7bee4d4ff",
+      "h": "93cef0ffdf80028e",
       "d": "2026-12-21"
     },
     "/c/wedge": {
-      "h": "95dc6398a5789609",
+      "h": "f5ec71ba9431c22b",
       "d": "2026-12-21"
     },
     "/c/putter": {
-      "h": "3a874b65de44f3d3",
+      "h": "abcbefae343f970a",
       "d": "2026-12-21"
     },
     "/c/ball": {
-      "h": "bc8b073b0bda187c",
+      "h": "ab5c72434267669a",
       "d": "2026-12-21"
     },
     "/c/rangefinder": {
-      "h": "75c686e4c6491c7c",
+      "h": "4792e6c8d6b11862",
       "d": "2026-12-20"
     },
     "/c/gps": {
@@ -5035,23 +5043,23 @@
       "d": "2026-12-14"
     },
     "/c/launch": {
-      "h": "a248e2c7034554f0",
+      "h": "8d569ff4faa4a784",
       "d": "2026-12-09"
     },
     "/c/shoes": {
-      "h": "33b18a8b2264d5a7",
+      "h": "8cc30b047fcd3ebb",
       "d": "2026-12-21"
     },
     "/c/bag": {
-      "h": "694995bb70bad975",
+      "h": "e2f850aa1cdb8be9",
       "d": "2026-12-21"
     },
     "/c/glove": {
-      "h": "4d4a567926f0d497",
+      "h": "dad4be395726c6d4",
       "d": "2026-12-21"
     },
     "/c/practice": {
-      "h": "343523dbeafec1ef",
+      "h": "824d1b11a982d99c",
       "d": "2026-12-21"
     },
     "/g/driver-recommend-2026": {
@@ -5067,11 +5075,11 @@
       "d": "2026-12-21"
     },
     "/g/womens-fairway-wood-recommend": {
-      "h": "88ce7f8d5449aea5",
+      "h": "8d895944e9df042e",
       "d": "2026-12-21"
     },
     "/g/iron-recommend": {
-      "h": "983ba354cfd41553",
+      "h": "e582fc1b90ea1e0a",
       "d": "2026-12-21"
     },
     "/g/womens-utility-recommend": {
@@ -5203,11 +5211,11 @@
       "d": "2026-12-20"
     },
     "/g/iron-recommend-intermediate": {
-      "h": "55d307bbeaf1fbd5",
-      "d": "2026-12-18"
+      "h": "9a8e6add568341d2",
+      "d": "2026-12-21"
     },
     "/g/iron-recommend-advanced": {
-      "h": "63a7b320d615941c",
+      "h": "8c31ccadb0e92bd9",
       "d": "2026-12-21"
     },
     "/g/iron-recommend-pro": {
@@ -5383,7 +5391,7 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "f22c01683977745f",
+      "h": "706e17da60695bb4",
       "d": "2026-12-21"
     },
     "/about": {
@@ -6271,11 +6279,6 @@
       "d": "2026-12-21"
     },
     {
-      "url": "/",
-      "kind": "updated",
-      "d": "2026-12-21"
-    },
-    {
       "url": "/vs/callaway-elyte-td-fairway-vs-callaway-roguest-fairway",
       "kind": "updated",
       "d": "2026-12-21"
@@ -6287,6 +6290,376 @@
     },
     {
       "url": "/vs/mizuno-stz230-fairway-vs-callaway-quantum-td-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/mizuno-jpxq-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/taylormade-sim2maxd-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-roguest-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/xxio13-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/majesty-royal-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/honma-nx-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/taylormade-qi35maxlite-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-elyte-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/honma-aizu-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/ping-gle3-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/honma-kiwami6-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/ping-gle4-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/mizuno-jpxq2-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/xxio14-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/onoff-lp423-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/taylormade-qi4d-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-gbb-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/xxio14-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/titleist-t350-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/ping-i530-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/mizuno-pro-245-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/honma-beres09-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-quantummaxfast-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-quantummax-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/cobra-dsadaptmax-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/cobra-darkspeedmax-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/prgr-superegg-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/mizuno-pro-s3-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/pxg-0311xp-gen7-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/xxio-prime-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/yonex-ezonegt3-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/bridgestone-blady-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/majesty-prestigio13-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/majesty-sublime-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/honma-beres09-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-revarise-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/onoff-lp425-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/majesty-sterna-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/honma-beres10-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/taylormade-p7mc-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/pxg-0311t-gen8-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-aismokemaxfast-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/jestime-ponytail-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/mutsumihonma-mh622-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-apex-ai150-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/cobra-optm-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/yamaha-drivestar-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/maruman-shuttle-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/elord-dynas9-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/honma-bezeal3-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/pxg-lightning-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/prgr-crystalegg-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/prgr-superegg-hexa-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/taylormade-glory27-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/ping-g440hl-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/xxio14plus-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/honma-twgs-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/yamaha-udplus2-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-roguestfast-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/wilson-staffmodel-xb-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/majesty-prestigio14-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/ryoma-f-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/yamaha-cs-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/xxio-prime-re6-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/pxg-0311xp-gen8-iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/honma-bezeal4-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/callaway-xforged26-iron",
+      "kind": "new",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/p/onoff-cbt526-iron",
+      "kind": "new",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/c/iron",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/g/womens-fairway-wood-recommend",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/g/iron-recommend",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/g/iron-recommend-intermediate",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/g/iron-recommend-advanced",
+      "kind": "updated",
+      "d": "2026-12-21"
+    },
+    {
+      "url": "/",
       "kind": "updated",
       "d": "2026-12-21"
     }
