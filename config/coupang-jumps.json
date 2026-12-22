@@ -7,22 +7,10 @@
     "last": "2026-12-16"
   },
   "taylormade-tp-genuine-leather-glove": {
-    "price": 22700,
+    "price": 22620,
     "held": 42000,
-    "first": "2026-12-19",
-    "last": "2026-12-19"
-  },
-  "techskin-elite-fit-women-pair-glove": {
-    "price": 35000,
-    "held": 18720,
-    "first": "2026-12-19",
-    "last": "2026-12-19"
-  },
-  "ua-charged-breathe-2-sl-women-shoes": {
-    "price": 35600,
-    "held": 54100,
-    "first": "2026-12-19",
-    "last": "2026-12-19"
+    "first": "2026-12-23",
+    "last": "2026-12-23"
   },
   "zikandi-wrist-brace-trainer": {
     "price": 7900,
@@ -35,5 +23,29 @@
     "held": 209000,
     "first": "2026-12-21",
     "last": "2026-12-21"
+  },
+  "taylormade-tp5-pix": {
+    "price": 105570,
+    "held": 57000,
+    "first": "2026-12-23",
+    "last": "2026-12-23"
+  },
+  "techskin-flex-fit-women-glove": {
+    "price": 7950,
+    "held": 13600,
+    "first": "2026-12-23",
+    "last": "2026-12-23"
+  },
+  "cobra-ds-adapt-maxk-driver": {
+    "price": 700000,
+    "held": 359000,
+    "first": "2026-12-23",
+    "last": "2026-12-23"
+  },
+  "pgm-indoor-hitting-cage": {
+    "price": 24200,
+    "held": 38900,
+    "first": "2026-12-23",
+    "last": "2026-12-23"
   }
 }
