@@ -4479,8 +4479,8 @@
       "d": "2026-12-22"
     },
     "/p/callaway-quantum-mini-driver": {
-      "h": "dc2d46eaf2ed0f17",
-      "d": "2026-12-21"
+      "h": "bf90479f3596d130",
+      "d": "2026-12-23"
     },
     "/p/puma-fusion-grip-shoes": {
       "h": "e7459c0dbad27f2a",
@@ -4587,8 +4587,8 @@
       "d": "2026-12-20"
     },
     "/p/cobra-aerojet-driver": {
-      "h": "c64aa46f38e55574",
-      "d": "2026-12-21"
+      "h": "5f390bd5518b37ab",
+      "d": "2026-12-23"
     },
     "/p/pxg-0311xp-gen8-iron": {
       "h": "8cf3b8a017ea04f1",
@@ -5086,9 +5086,13 @@
       "h": "8a56b66730ba601a",
       "d": "2026-12-22"
     },
+    "/p/yonex-ezonegt4-driver": {
+      "h": "ffa64baf2e8e58a7",
+      "d": "2026-12-23"
+    },
     "/c/driver": {
-      "h": "28072b9237c0ddb6",
-      "d": "2026-12-22"
+      "h": "50ef4c41313bfe48",
+      "d": "2026-12-23"
     },
     "/c/wood": {
       "h": "287f6c4e532d2f04",
@@ -5143,8 +5147,8 @@
       "d": "2026-12-22"
     },
     "/g/driver-recommend-2026": {
-      "h": "d39a6a38de55cf43",
-      "d": "2026-12-22"
+      "h": "5170d813aa2353fb",
+      "d": "2026-12-23"
     },
     "/g/fairway-wood-recommend": {
       "h": "0394a9c77e637da9",
@@ -5227,8 +5231,8 @@
       "d": "2026-12-21"
     },
     "/g/driver-recommend-2026-intermediate": {
-      "h": "13f88a8c983c3ee0",
-      "d": "2026-12-21"
+      "h": "de89608618f86854",
+      "d": "2026-12-23"
     },
     "/g/driver-recommend-2026-advanced": {
       "h": "a7fb3965990e15ee",
@@ -5471,8 +5475,8 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "19c0d635b53ac718",
-      "d": "2026-12-22"
+      "h": "c293a6c2f88b8dc4",
+      "d": "2026-12-23"
     },
     "/about": {
       "h": "2017092cc610983a",
@@ -7073,11 +7077,6 @@
       "d": "2026-12-22"
     },
     {
-      "url": "/g/driver-recommend-2026",
-      "kind": "updated",
-      "d": "2026-12-22"
-    },
-    {
       "url": "/g/fairway-wood-recommend",
       "kind": "updated",
       "d": "2026-12-22"
@@ -8618,11 +8617,6 @@
       "d": "2026-12-22"
     },
     {
-      "url": "/c/driver",
-      "kind": "updated",
-      "d": "2026-12-22"
-    },
-    {
       "url": "/g/womens-driver-recommend",
       "kind": "updated",
       "d": "2026-12-22"
@@ -8638,9 +8632,39 @@
       "d": "2026-12-22"
     },
     {
+      "url": "/p/callaway-quantum-mini-driver",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/p/cobra-aerojet-driver",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/p/yonex-ezonegt4-driver",
+      "kind": "new",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/c/driver",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/g/driver-recommend-2026",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/g/driver-recommend-2026-intermediate",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
       "url": "/",
       "kind": "updated",
-      "d": "2026-12-22"
+      "d": "2026-12-23"
     }
   ]
 }
