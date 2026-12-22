@@ -1531,8 +1531,8 @@
       "d": "2026-12-21"
     },
     "/p/cobra-dsadaptmax-women-fairway": {
-      "h": "a59f37ccb5af1bf6",
-      "d": "2026-12-21"
+      "h": "ef6c7592d1345dc8",
+      "d": "2026-12-23"
     },
     "/p/cobra-darkspeedmax-women-fairway": {
       "h": "4f6581befae5e2a2",
@@ -2591,8 +2591,8 @@
       "d": "2026-12-21"
     },
     "/p/mutsumihonma-mh622-women-fairway": {
-      "h": "75e5b84f4c934c60",
-      "d": "2026-12-21"
+      "h": "21010a526e864e90",
+      "d": "2026-12-23"
     },
     "/p/ping-gle3-women-hybrid": {
       "h": "380f29d783bf07a2",
@@ -2955,8 +2955,8 @@
       "d": "2026-12-18"
     },
     "/p/cobra-optm-women-fairway": {
-      "h": "14105a526ea15743",
-      "d": "2026-12-21"
+      "h": "dd4f5aa0f33f0d43",
+      "d": "2026-12-23"
     },
     "/p/yamaha-drivestar-women-fairway": {
       "h": "408f8f689b82cc6b",
@@ -3987,8 +3987,8 @@
       "d": "2026-12-18"
     },
     "/p/yamaha-cs-women-fairway": {
-      "h": "4459f51935e7e825",
-      "d": "2026-12-21"
+      "h": "ef0657cfa4208071",
+      "d": "2026-12-23"
     },
     "/p/callaway-x-forged-26-wedge": {
       "h": "0be1e9268a3a711b",
@@ -4571,8 +4571,8 @@
       "d": "2026-12-22"
     },
     "/p/xxio-prime-re6-women-fairway": {
-      "h": "222bd230dc7edccd",
-      "d": "2026-12-21"
+      "h": "ff08904de459c1b2",
+      "d": "2026-12-23"
     },
     "/p/odyssey-trtl-max-s2s-putter": {
       "h": "7848a64d1fc5880d",
@@ -5087,7 +5087,7 @@
       "d": "2026-12-22"
     },
     "/p/yonex-ezonegt4-driver": {
-      "h": "ffa64baf2e8e58a7",
+      "h": "94efa83bfcc35faa",
       "d": "2026-12-23"
     },
     "/c/driver": {
@@ -5095,8 +5095,8 @@
       "d": "2026-12-23"
     },
     "/c/wood": {
-      "h": "287f6c4e532d2f04",
-      "d": "2026-12-21"
+      "h": "ed25d12f0e66a3f1",
+      "d": "2026-12-23"
     },
     "/c/utility": {
       "h": "102c25b35b7e567a",
@@ -5159,8 +5159,8 @@
       "d": "2026-12-22"
     },
     "/g/womens-fairway-wood-recommend": {
-      "h": "c5cf92c4e49ff397",
-      "d": "2026-12-22"
+      "h": "7318062e91243607",
+      "d": "2026-12-23"
     },
     "/g/iron-recommend": {
       "h": "a766af066fd029d8",
@@ -5275,8 +5275,8 @@
       "d": "2026-12-14"
     },
     "/g/womens-fairway-wood-recommend-beginner": {
-      "h": "b7cdd7d671800d61",
-      "d": "2026-12-21"
+      "h": "adff44e398be869c",
+      "d": "2026-12-23"
     },
     "/g/womens-fairway-wood-recommend-intermediate": {
       "h": "ca7824372442b325",
@@ -5475,7 +5475,7 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "c293a6c2f88b8dc4",
+      "h": "8bee76b564db7919",
       "d": "2026-12-23"
     },
     "/about": {
@@ -7087,11 +7087,6 @@
       "d": "2026-12-22"
     },
     {
-      "url": "/g/womens-fairway-wood-recommend",
-      "kind": "updated",
-      "d": "2026-12-22"
-    },
-    {
       "url": "/g/iron-recommend",
       "kind": "updated",
       "d": "2026-12-22"
@@ -8642,11 +8637,6 @@
       "d": "2026-12-23"
     },
     {
-      "url": "/p/yonex-ezonegt4-driver",
-      "kind": "new",
-      "d": "2026-12-23"
-    },
-    {
       "url": "/c/driver",
       "kind": "updated",
       "d": "2026-12-23"
@@ -8658,6 +8648,51 @@
     },
     {
       "url": "/g/driver-recommend-2026-intermediate",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/p/cobra-dsadaptmax-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/p/mutsumihonma-mh622-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/p/cobra-optm-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/p/yamaha-cs-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/p/xxio-prime-re6-women-fairway",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/p/yonex-ezonegt4-driver",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/c/wood",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/g/womens-fairway-wood-recommend",
+      "kind": "updated",
+      "d": "2026-12-23"
+    },
+    {
+      "url": "/g/womens-fairway-wood-recommend-beginner",
       "kind": "updated",
       "d": "2026-12-23"
     },
