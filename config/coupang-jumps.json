@@ -18,12 +18,6 @@
     "first": "2026-12-21",
     "last": "2026-12-21"
   },
-  "honma-bezeal3-women-fairway": {
-    "price": 315000,
-    "held": 209000,
-    "first": "2026-12-21",
-    "last": "2026-12-21"
-  },
   "taylormade-tp5-pix": {
     "price": 105570,
     "held": 57000,
@@ -47,5 +41,29 @@
     "held": 38900,
     "first": "2026-12-23",
     "last": "2026-12-23"
+  },
+  "saintnine-n-pro-x": {
+    "price": 39100,
+    "held": 67000,
+    "first": "2026-12-24",
+    "last": "2026-12-24"
+  },
+  "empire-training-grip-g2681": {
+    "price": 17520,
+    "held": 28200,
+    "first": "2026-12-24",
+    "last": "2026-12-24"
+  },
+  "footjoy-raingrip-glove": {
+    "price": 32600,
+    "held": 17000,
+    "first": "2026-12-24",
+    "last": "2026-12-24"
+  },
+  "matro-silent-swing-target": {
+    "price": 52000,
+    "held": 31100,
+    "first": "2026-12-24",
+    "last": "2026-12-24"
   }
 }

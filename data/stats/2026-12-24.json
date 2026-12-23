@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-24",
+  "saved": "2026-12-24T05:42+09:00",
+  "by": {
+    "act": {
+      "직접·북마크|/p/jegobi-wrist-arm-band-set": 1
+    },
+    "asn": {
+      "AS9318 SK Broadband Co Ltd": 1
+    },
+    "bot": {
+      "OAI-SearchBot|/c/ball": 2,
+      "OAI-SearchBot|/c/driver": 3,
+      "OAI-SearchBot|/c/iron": 3,
+      "OAI-SearchBot|/c/rangefinder": 3,
+      "OAI-SearchBot|/c/shoes": 3,
+      "OAI-SearchBot|/robots.txt": 1,
+      "PerplexityBot|/c/ball": 1,
+      "PerplexityBot|/c/rangefinder": 1,
+      "PerplexityBot|/g/iron-recommend": 1,
+      "PerplexityBot|/g/putter-recommend": 1,
+      "PerplexityBot|/g/womens-shoes-recommend-beginner": 1,
+      "PerplexityBot|/p/bushnell-tour-v6-shift": 1,
+      "PerplexityBot|/p/caddytalk-cube": 1,
+      "PerplexityBot|/p/caddytalk-minion": 1,
+      "PerplexityBot|/p/callaway-racer-stand-2026": 1,
+      "PerplexityBot|/p/cleveland-frontline-elite-putter": 1,
+      "PerplexityBot|/p/cobra-agera-cb-putter": 1,
+      "PerplexityBot|/p/nike-infinity-tour-2-shoes": 1,
+      "PerplexityBot|/p/pgm-l-shape-bodyturn-trainer": 1,
+      "PerplexityBot|/p/pxg-hot-rod-zt-putter": 1,
+      "PerplexityBot|/p/voicecaddie-l6": 1,
+      "PerplexityBot|/p/voicecaddie-laser-fit": 1,
+      "PerplexityBot|/p/voicecaddie-laser-fit-2": 1,
+      "PerplexityBot|/p/xxio14plus-iron": 1,
+      "PerplexityBot|/robots.txt": 2,
+      "Yeti|/": 1,
+      "bingbot|/p/ping-g430-hl-max-driver": 1,
+      "bingbot|/p/ping-scottsdale-tec-ketsch-onset-putter": 1,
+      "bingbot|/p/taylormade-qi10max-rescue": 1
+    },
+    "cty": {
+      "KR": 1
+    },
+    "depth": {
+      "/p/jegobi-wrist-arm-band-set|25%": 1
+    },
+    "dev": {
+      "모바일": 1
+    },
+    "hour": {
+      "00": 1
+    },
+    "landdev": {
+      "/p|모바일|직접·지인": 1
+    },
+    "pv": {
+      "/p/jegobi-wrist-arm-band-set": 1
+    },
+    "pvprice": {
+      "가격 보임|/p/jegobi-wrist-arm-band-set": 1
+    },
+    "ref": {
+      "직접·북마크": 1
+    },
+    "refland": {
+      "직접·북마크|/p/jegobi-wrist-arm-band-set": 1
+    },
+    "seen": {
+      "/p/jegobi-wrist-arm-band-set": 1
+    },
+    "seendev": {
+      "/p|모바일": 1
+    },
+    "seenpos": {
+      "상품 페이지": 1
+    },
+    "seenref": {
+      "직접·북마크": 1
+    },
+    "stay": {
+      "/p/jegobi-wrist-arm-band-set|10~30초": 1
+    },
+    "stayout": {
+      "/p|모바일|10~30초|이동 없음": 1
+    },
+    "visit": {
+      "/p/jegobi-wrist-arm-band-set": 1
+    }
+  },
+  "journey": []
+}

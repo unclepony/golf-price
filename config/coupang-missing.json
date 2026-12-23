@@ -2,9 +2,9 @@
   "_설명": "src/prices/coupang-refresh.mjs 가 관리한다. 상품 id → { since: 처음 못 찾은 날, days: 연속으로 못 찾은 날 수, last: 마지막으로 못 찾은 날 }. 5일이면 picks.json gone.",
   "golfbuddy-atom": {
     "since": "2026-10-31",
-    "days": 34,
-    "last": "2026-12-21",
-    "why": "검색 결과 7건에 상품 번호 없음"
+    "days": 35,
+    "last": "2026-12-24",
+    "why": "검색 결과 8건에 상품 번호 없음"
   },
   "ping-pioneer-cart": {
     "since": "2026-11-03",
@@ -14,14 +14,14 @@
   },
   "srixon-z-star-diamond": {
     "since": "2026-11-07",
-    "days": 22,
-    "last": "2026-12-20",
-    "why": "검색 결과 3건에 상품 번호 없음"
+    "days": 23,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
   },
   "bridgestone-tour-b-rxs": {
     "since": "2026-11-10",
-    "days": 32,
-    "last": "2026-12-21",
+    "days": 33,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "callaway-reva-women-driver": {
@@ -32,14 +32,14 @@
   },
   "xxio-prime-women-fairway": {
     "since": "2026-11-11",
-    "days": 19,
-    "last": "2026-12-20",
+    "days": 20,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "bj-sml-putting-trainer": {
     "since": "2026-11-11",
-    "days": 32,
-    "last": "2026-12-21",
+    "days": 33,
+    "last": "2026-12-24",
     "why": "검색 결과 6건에 상품 번호 없음"
   },
   "taylormade-stealth-women-iron": {
@@ -50,15 +50,15 @@
   },
   "adidas-women-cool-pair-glove": {
     "since": "2026-11-13",
-    "days": 30,
-    "last": "2026-12-21",
+    "days": 31,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "footjoy-wintersof-women-pair-glove": {
     "since": "2026-11-13",
-    "days": 22,
-    "last": "2026-12-21",
-    "why": "검색 결과 7건에 상품 번호 없음"
+    "days": 23,
+    "last": "2026-12-24",
+    "why": "검색 결과 2건에 상품 번호 없음"
   },
   "ping-tomcat14-putter": {
     "since": "2026-11-14",
@@ -80,8 +80,8 @@
   },
   "garmin-approach-z82": {
     "since": "2026-11-20",
-    "days": 17,
-    "last": "2026-12-21",
+    "days": 18,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "odyssey-white-hot-og-2ball-putter": {
@@ -92,15 +92,15 @@
   },
   "bridgestone-biting-spin-wedge": {
     "since": "2026-11-21",
-    "days": 23,
-    "last": "2026-12-21",
+    "days": 24,
+    "last": "2026-12-24",
     "why": "검색 결과 5건에 상품 번호 없음"
   },
   "srixon-z-star-xv-divide": {
     "since": "2026-11-23",
-    "days": 14,
-    "last": "2026-12-20",
-    "why": "검색 결과 10건에 상품 번호 없음"
+    "days": 15,
+    "last": "2026-12-24",
+    "why": "검색 결과 5건에 상품 번호 없음"
   },
   "cobra-darkspeed-hybrid": {
     "since": "2026-11-24",
@@ -134,14 +134,14 @@
   },
   "rapsodo-mlm": {
     "since": "2026-11-29",
-    "days": 11,
-    "last": "2026-12-20",
-    "why": "검색 결과 6건에 상품 번호 없음"
+    "days": 12,
+    "last": "2026-12-24",
+    "why": "검색 결과 7건에 상품 번호 없음"
   },
   "honma-twgs-women-fairway": {
     "since": "2026-12-01",
-    "days": 11,
-    "last": "2026-12-21",
+    "days": 12,
+    "last": "2026-12-24",
     "why": "검색 결과 5건에 상품 번호 없음"
   },
   "mizuno-pro-225-iron": {
@@ -152,8 +152,8 @@
   },
   "lab-mezz1-putter": {
     "since": "2026-12-02",
-    "days": 10,
-    "last": "2026-12-21",
+    "days": 11,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "mizuno-pro-camo-stand": {
@@ -164,9 +164,9 @@
   },
   "srixon-z-star-diamond-2025": {
     "since": "2026-12-02",
-    "days": 9,
-    "last": "2026-12-20",
-    "why": "검색 결과 10건에 상품 번호 없음"
+    "days": 10,
+    "last": "2026-12-24",
+    "why": "검색 결과 5건에 상품 번호 없음"
   },
   "callaway-warbird": {
     "since": "2026-12-03",
@@ -182,8 +182,8 @@
   },
   "honma-aizu-women-hybrid": {
     "since": "2026-12-05",
-    "days": 8,
-    "last": "2026-12-21",
+    "days": 9,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "odyssey-aidual-7-putter": {
@@ -224,8 +224,8 @@
   },
   "mizuno-jpx923-wedge": {
     "since": "2026-12-09",
-    "days": 6,
-    "last": "2026-12-21",
+    "days": 7,
+    "last": "2026-12-24",
     "why": "검색 결과 5건에 상품 번호 없음"
   },
   "prgr-crystalegg-women-fairway": {
@@ -236,14 +236,14 @@
   },
   "bushnell-pro-x3": {
     "since": "2026-12-11",
-    "days": 6,
-    "last": "2026-12-21",
+    "days": 7,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "bushnell-tour-v6": {
     "since": "2026-12-11",
-    "days": 6,
-    "last": "2026-12-21",
+    "days": 7,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "callaway-roguest-maxos-iron": {
@@ -260,27 +260,27 @@
   },
   "footjoy-fuel-boa-women-shoes": {
     "since": "2026-12-11",
-    "days": 5,
-    "last": "2026-12-21",
+    "days": 6,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "honma-beres-aizu-driver": {
     "since": "2026-12-11",
-    "days": 5,
-    "last": "2026-12-21",
+    "days": 6,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "honma-beres09-fairway": {
     "since": "2026-12-11",
-    "days": 5,
-    "last": "2026-12-21",
+    "days": 6,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "hoongolf-balance-board-hl011": {
     "since": "2026-12-11",
-    "days": 5,
-    "last": "2026-12-21",
-    "why": "검색 결과 4건에 상품 번호 없음"
+    "days": 6,
+    "last": "2026-12-24",
+    "why": "검색 결과 2건에 상품 번호 없음"
   },
   "xxio13-women-driver": {
     "since": "2026-12-12",
@@ -356,8 +356,8 @@
   },
   "srixon-zxi-hybrid": {
     "since": "2026-12-12",
-    "days": 4,
-    "last": "2026-12-20",
+    "days": 5,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "xxio14-women-fairway": {
@@ -368,8 +368,8 @@
   },
   "callaway-apex-ai200-iron": {
     "since": "2026-12-13",
-    "days": 5,
-    "last": "2026-12-21",
+    "days": 6,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "callaway-quantum-maxos-hybrid": {
@@ -386,45 +386,39 @@
   },
   "evnroll-er22-putter": {
     "since": "2026-12-14",
-    "days": 4,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "honma-beres09-iron": {
-    "since": "2026-12-14",
-    "days": 4,
-    "last": "2026-12-21",
+    "days": 5,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "honma-beres09-women-fairway": {
     "since": "2026-12-14",
-    "days": 4,
-    "last": "2026-12-21",
+    "days": 5,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "licata-fitmade-x": {
     "since": "2026-12-14",
-    "days": 4,
-    "last": "2026-12-21",
+    "days": 5,
+    "last": "2026-12-24",
     "why": "상품 번호는 검색 결과에 있음 · 가격 300,000원(기존 149,900원의 0.5~2배 밖)"
   },
   "majesty-prestigio13-hybrid": {
     "since": "2026-12-14",
-    "days": 4,
-    "last": "2026-12-21",
+    "days": 5,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "mizuno-jpx925f-women-iron": {
     "since": "2026-12-14",
-    "days": 4,
-    "last": "2026-12-21",
-    "why": "검색 결과 9건에 상품 번호 없음"
+    "days": 5,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
   },
   "volvik-skull-lycra-glove": {
     "since": "2026-12-14",
-    "days": 3,
-    "last": "2026-12-20",
-    "why": "상품 번호는 검색 결과에 있음 · 가격 32,400원(기존 15,700원의 0.5~2배 밖)"
+    "days": 4,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
   },
   "cobra-dsadaptmax-women-fairway": {
     "since": "2026-12-14",
@@ -434,14 +428,14 @@
   },
   "eyeline-bunker-pro-system": {
     "since": "2026-12-14",
-    "days": 4,
-    "last": "2026-12-21",
+    "days": 5,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "hoongolf-honeycomb-board": {
     "since": "2026-12-14",
-    "days": 4,
-    "last": "2026-12-21",
+    "days": 5,
+    "last": "2026-12-24",
     "why": "검색 결과 5건에 상품 번호 없음"
   },
   "mizuno-pro-241-iron": {
@@ -470,8 +464,8 @@
   },
   "srixon-all-weather-glove": {
     "since": "2026-12-15",
-    "days": 3,
-    "last": "2026-12-20",
+    "days": 4,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "xxio13-fairway": {
@@ -488,8 +482,8 @@
   },
   "air-jordan-1-low-g-shoes": {
     "since": "2026-12-15",
-    "days": 4,
-    "last": "2026-12-21",
+    "days": 5,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "callaway-quantummax-women-fairway": {
@@ -512,27 +506,21 @@
   },
   "golflex-shot-tracker-2": {
     "since": "2026-12-16",
-    "days": 3,
-    "last": "2026-12-21",
+    "days": 4,
+    "last": "2026-12-24",
     "why": "상품 번호는 검색 결과에 있음 · 가격 47,990원(기존 19,900원의 0.5~2배 밖)"
   },
   "honma-beres10-women-driver": {
     "since": "2026-12-16",
-    "days": 3,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "honma-tw757d-driver": {
-    "since": "2026-12-16",
-    "days": 3,
-    "last": "2026-12-21",
+    "days": 4,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "honma-tw757s-driver": {
     "since": "2026-12-16",
-    "days": 3,
-    "last": "2026-12-21",
-    "why": "검색 결과 9건에 상품 번호 없음"
+    "days": 4,
+    "last": "2026-12-24",
+    "why": "검색 결과 8건에 상품 번호 없음"
   },
   "onoff-lp423-women-fairway": {
     "since": "2026-12-17",
@@ -554,27 +542,9 @@
   },
   "sklz-smash-bag": {
     "since": "2026-12-18",
-    "days": 2,
-    "last": "2026-12-20",
-    "why": "검색 결과 1건에 상품 번호 없음"
-  },
-  "swingclassic-bodyturn-sickle": {
-    "since": "2026-12-18",
-    "days": 2,
-    "last": "2026-12-21",
+    "days": 3,
+    "last": "2026-12-24",
     "why": "검색 결과 5건에 상품 번호 없음"
-  },
-  "swingclassic-elbow-trainer": {
-    "since": "2026-12-18",
-    "days": 2,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "swingclassic-wrist-trainer": {
-    "since": "2026-12-18",
-    "days": 2,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
   },
   "yamaha-inpres-drivestar-women-iron": {
     "since": "2026-12-18",
@@ -590,74 +560,50 @@
   },
   "ecco-biom-c4-shoes": {
     "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
+    "days": 3,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "elord-dynas9-women-iron": {
     "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
+    "days": 3,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "elord-dynas9-women-utility": {
     "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "evnroll-er5-putter": {
-    "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "evnroll-z5s-putter": {
-    "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "footjoy-raingrip-women-pair-glove": {
-    "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
+    "days": 3,
+    "last": "2026-12-24",
+    "why": "검색 결과 9건에 상품 번호 없음"
   },
   "honma-beres09-hybrid": {
     "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
+    "days": 3,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "inbirdie-tempo-plus": {
     "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
+    "days": 3,
+    "last": "2026-12-24",
     "why": "검색 결과 9건에 상품 번호 없음"
   },
   "junix-putting-mat-3m": {
     "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
+    "days": 3,
+    "last": "2026-12-24",
     "why": "검색 결과 6건에 상품 번호 없음"
   },
   "kasco-dolphin-dw125g-wedge": {
     "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
+    "days": 3,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "kaxiya-sponge-ball-6p": {
     "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
-    "why": "검색 결과 5건에 상품 번호 없음"
-  },
-  "melelinks-swing-trainer": {
-    "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
+    "days": 3,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "mycaddie-mini-mg3": {
@@ -680,9 +626,9 @@
   },
   "bushnell-pro-xm": {
     "since": "2026-12-19",
-    "days": 2,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
+    "days": 3,
+    "last": "2026-12-24",
+    "why": "검색 결과 9건에 상품 번호 없음"
   },
   "onoff-cbt526-fairway": {
     "since": "2026-12-20",
@@ -698,15 +644,15 @@
   },
   "wellsense-black-eagle-pro": {
     "since": "2026-12-20",
-    "days": 1,
-    "last": "2026-12-20",
-    "why": "검색 결과 2건에 상품 번호 없음"
+    "days": 2,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
   },
   "winnerspirit-miracle-205": {
     "since": "2026-12-20",
-    "days": 1,
-    "last": "2026-12-20",
-    "why": "검색 결과 8건에 상품 번호 없음"
+    "days": 2,
+    "last": "2026-12-24",
+    "why": "검색 결과 6건에 상품 번호 없음"
   },
   "cleveland-rtx6-wedge": {
     "since": "2026-12-20",
@@ -722,15 +668,15 @@
   },
   "sklz-gold-flex-trainer": {
     "since": "2026-12-20",
-    "days": 1,
-    "last": "2026-12-20",
+    "days": 2,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "sklz-home-driving-range-kit": {
     "since": "2026-12-20",
-    "days": 1,
-    "last": "2026-12-20",
-    "why": "검색 결과 10건에 상품 번호 없음"
+    "days": 2,
+    "last": "2026-12-24",
+    "why": "검색 결과 8건에 상품 번호 없음"
   },
   "taylormade-spider-zt-max-putter": {
     "since": "2026-12-21",
@@ -774,112 +720,58 @@
     "last": "2026-12-21",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
-  "adidas-codechaos25-boa-women-shoes": {
-    "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "blacktee-shot5": {
-    "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
-    "why": "검색 결과 2건에 상품 번호 없음"
-  },
   "bridgestone-tour-b-rx": {
     "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "bridgestone-v300-iron": {
-    "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "callaway-apex-tcb24-iron": {
-    "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
+    "days": 2,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "ecco-biom-c4-women-shoes": {
     "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "ecco-biom-g5-boa-women-shoes": {
-    "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
+    "days": 2,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "ecco-goretex-women-shoes": {
     "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
+    "days": 2,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "ecco-s-three-boa-shoes": {
     "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
+    "days": 2,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "elord-dynas8-hybrid": {
     "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
+    "days": 2,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "elord-dynas9-women-fairway": {
-    "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "empire-training-grip-g2681": {
-    "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
-    "why": "상품 번호는 검색 결과에 있음 · 가격 6,340원(기존 28,200원의 0.5~2배 밖)"
   },
   "greenhour-swing-mat": {
     "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
+    "days": 2,
+    "last": "2026-12-24",
     "why": "상품 번호는 검색 결과에 있음 · 가격 47,000원(기존 21,000원의 0.5~2배 밖)"
   },
   "honma-tw767-fairway": {
     "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
+    "days": 2,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "honma-tw767-hybrid": {
     "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
-    "why": "상품 번호는 검색 결과에 있음 · 가격 458,550원(기존 226,040원의 0.5~2배 밖)"
-  },
-  "kaxiya-plastic-hole-ball-12p": {
-    "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
-    "why": "검색 결과 5건에 상품 번호 없음"
+    "days": 2,
+    "last": "2026-12-24",
+    "why": "상품 번호는 검색 결과에 있음 · 가격 465,220원(기존 226,040원의 0.5~2배 밖)"
   },
   "lab-oz1i-putter": {
     "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
-    "why": "검색 결과 10건에 상품 번호 없음"
-  },
-  "majesty-prestigio13-driver": {
-    "since": "2026-12-21",
-    "days": 1,
-    "last": "2026-12-21",
+    "days": 2,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   },
   "mizuno-neo-impact-shoes": {
@@ -1018,6 +910,78 @@
     "since": "2026-12-23",
     "days": 1,
     "last": "2026-12-23",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "srixon-q-star-tour": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "srixon-z-star-xv": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "bridgestone-tour-b-x": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 8건에 상품 번호 없음"
+  },
+  "bridgestone-tour-b-xs": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "footjoy-pulse-boa-women-shoes": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "gfore-essential-patch-women-glove": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 5건에 상품 번호 없음"
+  },
+  "lab-mezz1-max-putter": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "majesty-prestigio13-women-fairway": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "manyeopick-line-alignment-ball": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "maruman-shuttle-fairway": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 8건에 상품 번호 없음"
+  },
+  "superspeed-speed-sticks-pro": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
+    "why": "검색 결과 10건에 상품 번호 없음"
+  },
+  "taylormade-p7cb-iron": {
+    "since": "2026-12-24",
+    "days": 1,
+    "last": "2026-12-24",
     "why": "검색 결과 10건에 상품 번호 없음"
   }
 }
