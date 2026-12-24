@@ -1,6 +1,0 @@
-[
- {"id":"relink-mizuno-jpx925f-women-iron","query":"미즈노 JPX925 포지드 여성 아이언","must":["jpx925 포지드","아이언"],"mustAny":["여성","레이디","우먼","women","ladies","lady"],"exclude":["단품","중고","시타","헤드만","샤프트만","병행","직수입","남성","핫메탈"]},
- {"id":"relink-mizuno-jpx925f-women-iron-alt","query":"한국미즈노 JPX925 FORGED 여성용 아이언세트","must":["jpx925","아이언"],"mustAny":["여성","레이디","women","ladies","lady"],"exclude":["단품","중고","시타","헤드만","샤프트만","병행","직수입","남성","핫메탈","hot metal","hotmetal","투어","tour"]},
- {"id":"relink-taylormade-stealth-women-iron","query":"테일러메이드 2022년 스텔스 여성 8아이언","must":["스텔스","아이언"],"mustAny":["여성","레이디","우먼","women","ladies","lady"],"exclude":["중고","시타","헤드만","샤프트만","헤드커버","풀세트","골프백","남성","드라이버","페어웨이","하이브리드","유틸","병행","직수입","스텔스2","스텔스 2","글로리","gloire","hd","단품"]},
- {"id":"callaway-aismoke-women-iron-v3","query":"캘러웨이 AI SMOKE 여성 아이언 세트","mustAny":["스모크","smoke"],"must":["아이언"],"exclude":["중고","시타","헤드만","샤프트만","병행","직수입","남성","드라이버","유틸","ut","풀세트"]}
-]
