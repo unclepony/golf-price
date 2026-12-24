@@ -30,18 +30,6 @@
     "first": "2026-12-23",
     "last": "2026-12-23"
   },
-  "cobra-ds-adapt-maxk-driver": {
-    "price": 700000,
-    "held": 359000,
-    "first": "2026-12-23",
-    "last": "2026-12-23"
-  },
-  "pgm-indoor-hitting-cage": {
-    "price": 24200,
-    "held": 38900,
-    "first": "2026-12-23",
-    "last": "2026-12-23"
-  },
   "saintnine-n-pro-x": {
     "price": 39100,
     "held": 67000,
@@ -65,5 +53,23 @@
     "held": 31100,
     "first": "2026-12-24",
     "last": "2026-12-24"
+  },
+  "majesty-royale-women-hybrid": {
+    "price": 700000,
+    "held": 382000,
+    "first": "2026-12-25",
+    "last": "2026-12-25"
+  },
+  "mizuno-stz230-hybrid": {
+    "price": 350000,
+    "held": 210000,
+    "first": "2026-12-25",
+    "last": "2026-12-25"
+  },
+  "callaway-winter-glory-women-pair-glove": {
+    "price": 48400,
+    "held": 30000,
+    "first": "2026-12-25",
+    "last": "2026-12-25"
   }
 }

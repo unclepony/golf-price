@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-25",
+  "saved": "2026-12-25T05:43+09:00",
+  "by": {
+    "bot": {
+      "ChatGPT-User|/jp": 1,
+      "OAI-SearchBot|/c/driver": 3,
+      "OAI-SearchBot|/c/iron": 3,
+      "OAI-SearchBot|/c/rangefinder": 3,
+      "OAI-SearchBot|/robots.txt": 1,
+      "PerplexityBot|/c/bag": 1,
+      "PerplexityBot|/c/ball": 2,
+      "PerplexityBot|/g/golf-ball-compare-pro": 1,
+      "PerplexityBot|/g/golf-shoes-recommend": 1,
+      "PerplexityBot|/g/putter-recommend": 1,
+      "PerplexityBot|/p/adidas-alphamotion-boa-shoes": 1,
+      "PerplexityBot|/p/adidas-codechaos25-boa-women-shoes": 1,
+      "PerplexityBot|/p/adidas-tour360-24-boa-shoes": 1,
+      "PerplexityBot|/p/callaway-cg-tour-flagship-cart": 1,
+      "PerplexityBot|/p/callaway-quantum-maxfast-fairway": 1,
+      "PerplexityBot|/p/ecco-biom-h4-women-shoes": 1,
+      "PerplexityBot|/p/ecco-biom-tour-shoes": 1,
+      "PerplexityBot|/p/footjoy-flow2-boa-women-shoes": 1,
+      "PerplexityBot|/p/footjoy-tour-rival-women-shoes": 1,
+      "PerplexityBot|/p/fourteen-dj6-wedge": 1,
+      "PerplexityBot|/p/mizuno-jpxq-women-hybrid": 1,
+      "PerplexityBot|/p/ping-ds72-putter": 1,
+      "PerplexityBot|/p/ping-sporty-mx3-cart": 1,
+      "PerplexityBot|/p/sangsang-iron-short7": 1,
+      "PerplexityBot|/p/taylormade-distance-plus": 1,
+      "PerplexityBot|/p/taylormade-spider-tour-putter": 1,
+      "PerplexityBot|/p/titleist-players4-carbon-stand": 1,
+      "PerplexityBot|/p/volvik-condor-s3": 1,
+      "PerplexityBot|/robots.txt": 2,
+      "Yeti|/": 2,
+      "Yeti|/sitemap.xml": 1,
+      "bingbot|/c/rangefinder": 1,
+      "bingbot|/g/utility-recommend": 1,
+      "bingbot|/p/majesty-stunna-women-driver": 1,
+      "bingbot|/p/mggolf-swing-spring": 1,
+      "bingbot|/p/nuber-putting-trainer": 1,
+      "bingbot|/p/ping-scottsdale-prime-tyne-c-putter": 1,
+      "bingbot|/p/xxio13-women-driver": 1,
+      "bingbot|/p/yamaha-inpres-udplus2-women-iron": 1,
+      "bingbot|/robots.txt": 2
+    },
+    "skip": {
+      "내부(관리자 브라우저)": 1
+    },
+    "skipout": {
+      "내부(관리자 브라우저)": 1
+    }
+  },
+  "journey": []
+}
