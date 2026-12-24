@@ -1,0 +1,90 @@
+[
+ {
+  "id": "cobra-optm-maxd-driver",
+  "category": "driver",
+  "name": "코브라 OPTM MAX-D 드라이버 (2026) 남성",
+  "query": "코브라 OPTM MAX-D 드라이버 남성 정품",
+  "must": [
+   "optm",
+   "드라이버"
+  ],
+  "mustAny": [
+   "maxd",
+   "max-d",
+   "맥스d",
+   "맥스-d"
+  ],
+  "exclude": [
+   "여성",
+   "레이디",
+   "헤드만",
+   "샤프트만",
+   "헤드커버",
+   "커버만",
+   "중고",
+   "병행",
+   "직수입",
+   "직구",
+   "해외",
+   "무게추",
+   "호환",
+   "페어웨이",
+   "우드",
+   "유틸",
+   "하이브리드",
+   "아이언",
+   "풀세트",
+   "시타",
+   "보호필름",
+   "드라이버헤드",
+   "왼손",
+   "좌타",
+   "adapt",
+   "어댑트",
+   "maxk",
+   "max-k",
+   "ls",
+   "optmx",
+   "optm x"
+  ],
+  "summary": "코브라가 2026년 1월 내놓은 OPTM 드라이버 중 가장 드로 성향이 강한 모델입니다. 460cc 헤드에 힐 쪽 고정 무게추를 둬 무게중심을 호젤 쪽으로 옮겨 슬라이스를 줄이도록 설계됐다고 소개됩니다(제조사 자료). 로프트는 10.5·12도.",
+  "points": [
+   "2026년 OPTM 시리즈 — 코브라 역대 가장 강한 드로 성향(제조사 자료)",
+   "460cc, 힐 쪽 고정 무게추",
+   "로프트 10.5·12도, 샤프트 구성은 판매처 확인"
+  ],
+  "guidePick": {
+   "role": "슬라이스 잡는 드로 드라이버",
+   "forWhom": "슬라이스가 고민인 초심자·중급 남성 골퍼",
+   "short": "OPTM MAX-D",
+   "plus": "드로 성향·관용성",
+   "minus": "페이드 치는 골퍼에겐 왼쪽 실수",
+   "pros": [
+    "강한 드로 설계로 슬라이스 완화",
+    "460cc 큰 헤드"
+   ],
+   "cons": [
+    "볼을 왼쪽으로 치는 골퍼에겐 맞지 않음",
+    "국내 남성 사양 구성은 판매처마다 다름"
+   ],
+   "scores": [
+    5,
+    3,
+    5,
+    3
+   ],
+   "specs": [
+    "10.5·12도",
+    "2026년",
+    "TBD"
+   ],
+   "verdict": "슬라이스가 고민인 남성 골퍼를 위한 코브라 2026 드로 드라이버",
+   "skill": "초심자",
+   "dist": 4
+  },
+  "sources": [
+   "https://www.cobragolf.com/products/optm-max-d-driver",
+   "https://www.pgatour.com/pt/article/news/equipment-report/2026/01/13/cobra-launches-new-optm-drivers-metalwoods-with-switch-in-industry-focus-product-inertia-rickie-fowler"
+  ]
+ }
+]
