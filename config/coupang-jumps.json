@@ -1,34 +1,10 @@
 {
   "_설명": "src/prices/coupang-refresh.mjs 가 관리한다. 상품 id → { price: 1.5배 넘게 튄 API 값(반영 보류), held: 그때 유지한 직전 값, first: 처음 본 날, last: 마지막으로 본 날 }. 다음 날 이후 같은 값이 다시 나오면 반영하고 지운다.",
-  "honma-beres09-hybrid": {
-    "price": 980000,
-    "held": 523130,
-    "first": "2026-12-16",
-    "last": "2026-12-16"
-  },
-  "taylormade-tp-genuine-leather-glove": {
-    "price": 22620,
-    "held": 42000,
-    "first": "2026-12-23",
-    "last": "2026-12-23"
-  },
   "zikandi-wrist-brace-trainer": {
     "price": 7900,
     "held": 11900,
     "first": "2026-12-21",
     "last": "2026-12-21"
-  },
-  "taylormade-tp5-pix": {
-    "price": 105570,
-    "held": 57000,
-    "first": "2026-12-23",
-    "last": "2026-12-23"
-  },
-  "techskin-flex-fit-women-glove": {
-    "price": 7950,
-    "held": 13600,
-    "first": "2026-12-23",
-    "last": "2026-12-23"
   },
   "saintnine-n-pro-x": {
     "price": 39100,
@@ -36,23 +12,11 @@
     "first": "2026-12-24",
     "last": "2026-12-24"
   },
-  "empire-training-grip-g2681": {
-    "price": 17520,
-    "held": 28200,
-    "first": "2026-12-24",
-    "last": "2026-12-24"
-  },
   "footjoy-raingrip-glove": {
-    "price": 32600,
+    "price": 32710,
     "held": 17000,
-    "first": "2026-12-24",
-    "last": "2026-12-24"
-  },
-  "matro-silent-swing-target": {
-    "price": 52000,
-    "held": 31100,
-    "first": "2026-12-24",
-    "last": "2026-12-24"
+    "first": "2026-12-26",
+    "last": "2026-12-26"
   },
   "majesty-royale-women-hybrid": {
     "price": 700000,
@@ -71,5 +35,29 @@
     "held": 30000,
     "first": "2026-12-25",
     "last": "2026-12-25"
+  },
+  "prgr-crystalegg-women-utility": {
+    "price": 286400,
+    "held": 436900,
+    "first": "2026-12-26",
+    "last": "2026-12-26"
+  },
+  "techskin-elite-fit-women-pair-glove": {
+    "price": 35000,
+    "held": 18720,
+    "first": "2026-12-26",
+    "last": "2026-12-26"
+  },
+  "honma-bezeal3-women-fairway": {
+    "price": 199000,
+    "held": 315000,
+    "first": "2026-12-26",
+    "last": "2026-12-26"
+  },
+  "jestime-ponytail-women-hybrid": {
+    "price": 150610,
+    "held": 285000,
+    "first": "2026-12-26",
+    "last": "2026-12-26"
   }
 }
