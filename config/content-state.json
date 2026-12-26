@@ -1007,12 +1007,12 @@
       "d": "2026-12-26"
     },
     "/p/taylormade-p7cb-iron": {
-      "h": "083123e02f80ca1b",
-      "d": "2026-12-25"
+      "h": "5821bb18ef0e2b95",
+      "d": "2026-12-27"
     },
     "/p/ping-blueprint-t-iron": {
-      "h": "9fbe248295da7aac",
-      "d": "2026-12-25"
+      "h": "3922ce0f4481bfef",
+      "d": "2026-12-27"
     },
     "/p/taylormade-qi4dmax-hybrid": {
       "h": "230244fc3f818458",
@@ -1383,8 +1383,8 @@
       "d": "2026-12-26"
     },
     "/p/ping-blueprint-s-iron": {
-      "h": "2cdbfc2365c98a22",
-      "d": "2026-12-25"
+      "h": "e83c37410e80d807",
+      "d": "2026-12-27"
     },
     "/p/callaway-apex-ai200-iron": {
       "h": "e6abf000979ab263",
@@ -1739,8 +1739,8 @@
       "d": "2026-12-25"
     },
     "/p/mizuno-pro-241-iron": {
-      "h": "57c0d8a85e5dcae1",
-      "d": "2026-12-25"
+      "h": "0ffe4454a2088062",
+      "d": "2026-12-27"
     },
     "/p/mizuno-pro-s3-iron": {
       "h": "f4d5b93e13b8e9b7",
@@ -2331,8 +2331,8 @@
       "d": "2026-12-17"
     },
     "/p/callaway-apex-mb24-iron": {
-      "h": "bc3546e7e0468b6d",
-      "d": "2026-12-25"
+      "h": "c6bbcceb89ac66aa",
+      "d": "2026-12-27"
     },
     "/p/callaway-elyte-hl-iron": {
       "h": "26a1c38dc5f2b361",
@@ -2347,8 +2347,8 @@
       "d": "2026-12-26"
     },
     "/p/srixon-zforged2-iron": {
-      "h": "ae3e45038bf67359",
-      "d": "2026-12-25"
+      "h": "4efe0e126c170198",
+      "d": "2026-12-27"
     },
     "/p/taylormade-p7mc-iron": {
       "h": "05d176f0a10319dd",
@@ -2691,8 +2691,8 @@
       "d": "2026-12-26"
     },
     "/p/callaway-apex-tcb24-iron": {
-      "h": "062d48616a6a64dd",
-      "d": "2026-12-25"
+      "h": "d0c66987b9d1b312",
+      "d": "2026-12-27"
     },
     "/p/callaway-apex-ai150-iron": {
       "h": "c798b3a8a07331fe",
@@ -2703,8 +2703,8 @@
       "d": "2026-12-26"
     },
     "/p/bridgestone-bforged-100cb-iron": {
-      "h": "49061e8f8ef19b4e",
-      "d": "2026-12-25"
+      "h": "e085e2cfdec5a35c",
+      "d": "2026-12-27"
     },
     "/p/bridgestone-bforged-200cbplus-iron": {
       "h": "92d9a28d03bba651",
@@ -5183,8 +5183,8 @@
       "d": "2026-12-25"
     },
     "/c/iron": {
-      "h": "d945268ba12918d3",
-      "d": "2026-12-26"
+      "h": "bc8f03f399d53679",
+      "d": "2026-12-27"
     },
     "/c/wedge": {
       "h": "5ef223d0ea352012",
@@ -5243,8 +5243,8 @@
       "d": "2026-12-27"
     },
     "/g/iron-recommend": {
-      "h": "44e8f2b3c28c6149",
-      "d": "2026-12-26"
+      "h": "c3a19eb696026f68",
+      "d": "2026-12-27"
     },
     "/g/womens-utility-recommend": {
       "h": "7b5417fd8a71f31a",
@@ -5383,8 +5383,8 @@
       "d": "2026-12-26"
     },
     "/g/iron-recommend-pro": {
-      "h": "cb048a4315f3505d",
-      "d": "2026-12-25"
+      "h": "41ae0e69f7f28fb4",
+      "d": "2026-12-27"
     },
     "/g/womens-utility-recommend-beginner": {
       "h": "4aa9030218c59ccf",
@@ -5555,7 +5555,7 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "91ea4492c967eb9e",
+      "h": "50eb93a252f004d6",
       "d": "2026-12-27"
     },
     "/about": {
@@ -6399,5 +6399,66 @@
       "d": "2026-10-19"
     }
   },
-  "pending": []
+  "pending": [
+    {
+      "url": "/p/taylormade-p7cb-iron",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/p/ping-blueprint-t-iron",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/p/ping-blueprint-s-iron",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/p/mizuno-pro-241-iron",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/p/callaway-apex-mb24-iron",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/p/srixon-zforged2-iron",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/p/callaway-apex-tcb24-iron",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/p/bridgestone-bforged-100cb-iron",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/c/iron",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/g/iron-recommend",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/g/iron-recommend-pro",
+      "kind": "updated",
+      "d": "2026-12-27"
+    },
+    {
+      "url": "/",
+      "kind": "updated",
+      "d": "2026-12-27"
+    }
+  ]
 }
