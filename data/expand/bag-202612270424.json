@@ -5,7 +5,7 @@
    "https://search.kakaku.com/CB12604/"
   ],
   "id": "honma-cb12604-cart",
-  "name": "혼마 캐디백 CB12604",
+  "name": "혼마 스포츠 캐디백 CB12604 (2026)",
   "query": "혼마 캐디백 CB12604",
   "must": [
    "혼마"
@@ -143,7 +143,7 @@
    "https://sports.yahoo.co.jp/column/detail/2026062000004-spnavido"
   ],
   "id": "ping-cb-u2505-cart",
-  "name": "핑 캐디백 CB-U2505",
+  "name": "핑 캐디백 CB-U2505 XLT (2026)",
   "query": "핑 캐디백 CB-U2505",
   "must": [
    "핑"
@@ -174,7 +174,7 @@
    "여성",
    "레이디"
   ],
-  "summary": "핑 캐디백 CB-U2505(상품명). 무게·칸 수는 판매처 확인.",
+  "summary": "핑 캐디백 CB-U2505 XLT 엑스트라 라이트 9형(2026년 모델, 상품명). 무게·칸 수는 판매처 확인.",
   "points": [
    "캐디백(상품명)",
    "품번 U2505(상품명)",
@@ -183,11 +183,11 @@
   "guidePick": {
    "role": "핑 9인치 캐디백",
    "forWhom": "가벼운 9인치 핑 캐디백을 찾는 분",
-   "short": "핑 CB-U2505",
+   "short": "핑 CB-U2505 XLT",
    "plus": "핑 9인치 캐디백",
    "minus": "사양 판매처 확인",
    "pros": [
-    "핑 캐디백 CB-U2505(상품명)입니다"
+    "핑 CB-U2505 XLT 엑스트라 라이트 9형 캐디백(2026년 모델, 상품명)입니다"
    ],
    "cons": [
     "칸 수·무게는 판매처 확인"
@@ -212,7 +212,7 @@
    "https://www.atpress.ne.jp/news/620807"
   ],
   "id": "srixon-ggc-s215-cart",
-  "name": "스릭슨 경량 캐디백 GGC-S215",
+  "name": "스릭슨 스타일리쉬 캐디백 GGC-S215 (2026)",
   "query": "스릭슨 캐디백 GGC-S215",
   "must": [
    "스릭슨"
@@ -279,7 +279,7 @@
    "https://www.atpress.ne.jp/news/620807"
   ],
   "id": "srixon-ggc-s214-cart",
-  "name": "스릭슨 프로 레플리카 캐디백 GGC-S214",
+  "name": "스릭슨 클래식 캐디백 GGC-S214 (2026)",
   "query": "스릭슨 캐디백 GGC-S214",
   "must": [
    "스릭슨"
@@ -346,7 +346,7 @@
    "https://www.atpress.ne.jp/news/620807"
   ],
   "id": "srixon-ggc-s223-stand",
-  "name": "스릭슨 프리미엄 스탠드백 GGC-S223",
+  "name": "스릭슨 스타일리쉬 스탠드백 GGC-S223 (2026)",
   "query": "스릭슨 스탠드백 GGC-S223",
   "must": [
    "스릭슨"
