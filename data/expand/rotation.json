@@ -37,7 +37,7 @@
     "glove": "2026-12-25",
     "practice": "2026-12-25",
     "womens-wood": "2026-12-26",
-    "womens-utility": "2026-12-24",
+    "womens-utility": "2026-12-27",
     "womens-iron": "2026-12-24"
   },
   "relinkFirst": {
@@ -77,5 +77,10 @@
     "gps": {
       "garmin-marq-golfer-gen3": "2026-12-21 국내 출시, 12/26 쿠팡 검색 결과 없음 — 다음 gps 차례에 다시 검색(후보 파일 data/expand/gps-202612261222.json)"
     }
+  },
+  "soonTried": {
+    "honma-aizu-women-hybrid": "2026-12-27",
+    "elord-dynas9-women-utility": "2026-12-27",
+    "yamaha-cs2025-women-utility": "2026-12-27"
   }
 }
