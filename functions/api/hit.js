@@ -99,14 +99,34 @@ function journey(db, waitUntil, x) {
     .bind(at, at.slice(0, 10), p(x.pid), p(x.page), p(x.src), p(x.kw), p(x.url), typeof j.l === 'string' ? j.l.slice(0, 120) : '', tr, Math.min(999, Number(j.n) || 0), Math.min(86400, Number(j.s) || 0), p(x.dev), p(x.pos)).run().catch(() => {}));
 }
 
-export async function onRequestPost({ request, env, waitUntil }) {
+// 방문 기록이 오류로 죽으면 그 사실만 'err' 칸에 남긴다(2026-12-28 저녁 관제탑, 테크기어 49db6ff 와 같은 장치):
+// 테크기어는 11/26~12/28 함수 한 줄이 지워져 캠페인·검색 유입이 33일 동안 조용히 사라졌다. 이제 data/stats 의 by.err 에 '오류 이름: 내용'이 하루 횟수로 찍힌다(개인 정보 없음).
+export async function onRequestPost(ctx) {
+  try {
+    return await record(ctx);
+  } catch (e) {
+    console.error('hit 기록 오류', e);
+    try {
+      // 날짜는 여기서 따로 낸다 — day() 정의가 지워져도 err 는 남게(12/28 저녁 sonnet 지적)
+      const d = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+      const msg = String(`${e?.name ?? 'Error'}: ${e?.message ?? ''}`).replace(/[\u0000-\u001f]/g, ' ').slice(0, 80) || 'Error';
+      ctx.waitUntil(ctx.env.CLICKS.prepare('INSERT INTO stats (day, kind, k, n) VALUES (?1, ?2, ?3, 1) ON CONFLICT(day, kind, k) DO UPDATE SET n = n + 1').bind(d, 'err', msg).run().catch(() => {}));
+    } catch { /* 기록도 못 하면 그냥 넘어간다 */ }
+    return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
+  }
+}
+
+async function record({ request, env, waitUntil }) {
   const done = new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
   if (!env.CLICKS) return done;
   const url = new URL(request.url);
   const h = request.headers;
   const ua = h.get('user-agent') ?? '';
   const origin = h.get('origin');
-  if ((origin && new URL(origin).host !== url.host) || BOT.test(ua)) return done;
+  // Origin 이 'null'·깨진 값이면 다른 곳에서 온 신호로 보고 버린다(new URL 이 던지면 err 칸에 가짜 오류가 쌓이므로 — 테크기어 12/28 sonnet 지적)
+  let originHost = '';
+  try { originHost = origin ? new URL(origin).host : url.host; } catch { return done; }
+  if (originHost !== url.host || BOT.test(ua)) return done;
   const skip = skipReason(request);
   if (skip) {
     const sb = await request.json().catch(() => null);
@@ -119,6 +139,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (raw.length > 3000) return done;
   let b;
   try { b = JSON.parse(raw); } catch { return done; }
+  // 깨진 본문(null·객체가 아닌 값·문자열 아닌 p)은 버린다 — 바깥에서 보낸 가짜 신호가 err 칸에 쌓이지 않게(12/28 저녁 sonnet 지적)
+  if (!b || typeof b !== 'object' || (b.p != null && typeof b.p !== 'string')) return done;
   await tables(env, url);
   const path = norm(String(b.p ?? '').slice(0, 200));
   if (!PATHS.has(path)) {
