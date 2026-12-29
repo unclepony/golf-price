@@ -167,7 +167,7 @@
       "d": "2026-12-24"
     },
     "/p/garmin-approach-s70": {
-      "h": "f91ec998803f6b53",
+      "h": "ab9f5d94bbed6f5e",
       "d": "2026-12-29"
     },
     "/p/garmin-approach-s50": {
@@ -175,7 +175,7 @@
       "d": "2026-12-29"
     },
     "/p/voicecaddie-t13-pro": {
-      "h": "99a249046bc301ec",
+      "h": "67f1cb098a70aef0",
       "d": "2026-12-29"
     },
     "/p/golfbuddy-aim-w12": {
@@ -1103,11 +1103,11 @@
       "d": "2026-12-27"
     },
     "/p/garmin-marq-golfer-gen2": {
-      "h": "cb415a45bcaf46a8",
+      "h": "5dc17bec75a12cf8",
       "d": "2026-12-29"
     },
     "/p/garmin-fenix-8-amoled": {
-      "h": "5d1d9c168eabeab5",
+      "h": "7b797dc8890ac256",
       "d": "2026-12-29"
     },
     "/p/voicecaddie-sc200-plus": {
@@ -1843,7 +1843,7 @@
       "d": "2026-12-29"
     },
     "/p/galaxy-watch8-classic-golf": {
-      "h": "326ef115c50c4b6f",
+      "h": "efb9ff6e695e6af7",
       "d": "2026-12-29"
     },
     "/p/footjoy-pulse-boa-shoes": {
@@ -5222,6 +5222,10 @@
       "h": "f52fdf6d7724eb2c",
       "d": "2026-12-29"
     },
+    "/p/garmin-approach-s72": {
+      "h": "11e56e38c553eb40",
+      "d": "2026-12-29"
+    },
     "/c/driver": {
       "h": "152f08596f223a5d",
       "d": "2026-12-28"
@@ -5255,8 +5259,8 @@
       "d": "2026-12-29"
     },
     "/c/gps": {
-      "h": "a05dbcb239aec347",
-      "d": "2026-12-24"
+      "h": "cea5c570a0e59053",
+      "d": "2026-12-29"
     },
     "/c/launch": {
       "h": "abf6cb36d1cbba37",
@@ -5327,7 +5331,7 @@
       "d": "2026-12-28"
     },
     "/g/golf-watch-recommend": {
-      "h": "3e2d5f594a676535",
+      "h": "112d784d1188f628",
       "d": "2026-12-29"
     },
     "/g/launch-monitor-recommend": {
@@ -5543,16 +5547,20 @@
       "d": "2026-12-29"
     },
     "/g/golf-watch-recommend-beginner": {
-      "h": "cfbb0903f3d751e6",
-      "d": "2026-12-24"
+      "h": "5e937286fefb77e2",
+      "d": "2026-12-29"
     },
     "/g/golf-watch-recommend-intermediate": {
-      "h": "6fdb5822519755d6",
-      "d": "2026-12-24"
+      "h": "291d1b5cde68468f",
+      "d": "2026-12-29"
+    },
+    "/g/golf-watch-recommend-advanced": {
+      "h": "d9ccd614af194eff",
+      "d": "2026-12-29"
     },
     "/g/golf-watch-recommend-pro": {
-      "h": "7d0cf39040c55b57",
-      "d": "2026-11-14"
+      "h": "339b77d9d8664fd9",
+      "d": "2026-12-29"
     },
     "/g/launch-monitor-recommend-beginner": {
       "h": "a1fef97a021c7f85",
@@ -5607,7 +5615,7 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "c09dc7a13b15c277",
+      "h": "8e7968e652ddabc7",
       "d": "2026-12-29"
     },
     "/about": {
@@ -5999,8 +6007,8 @@
       "d": "2026-12-24"
     },
     "/vs/garmin-approach-s70-vs-voicecaddie-t13-pro": {
-      "h": "a38033d7f19a49a7",
-      "d": "2026-11-14"
+      "h": "6655027b45523c3a",
+      "d": "2026-12-29"
     },
     "/vs/honma-aizu-women-driver-vs-honma-nx-women-driver": {
       "h": "247ddabe447290a0",
@@ -6391,8 +6399,8 @@
       "d": "2026-12-23"
     },
     "/vs/voicecaddie-t13-pro-vs-garmin-approach-s50": {
-      "h": "f27479e4d2edc48e",
-      "d": "2026-12-24"
+      "h": "5813482833032c84",
+      "d": "2026-12-29"
     },
     "/vs/xxio12-fairway-vs-callaway-elyte-fairway": {
       "h": "714e3cdcd1394810",
@@ -6492,7 +6500,77 @@
       "d": "2026-12-29"
     },
     {
+      "url": "/p/garmin-approach-s70",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/p/voicecaddie-t13-pro",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/p/garmin-marq-golfer-gen2",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/p/garmin-fenix-8-amoled",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/p/galaxy-watch8-classic-golf",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/p/garmin-approach-s72",
+      "kind": "new",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/c/gps",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/g/golf-watch-recommend",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/g/golf-watch-recommend-beginner",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/g/golf-watch-recommend-intermediate",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/g/golf-watch-recommend-advanced",
+      "kind": "new",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/g/golf-watch-recommend-pro",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
       "url": "/",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/vs/garmin-approach-s70-vs-voicecaddie-t13-pro",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/vs/voicecaddie-t13-pro-vs-garmin-approach-s50",
       "kind": "updated",
       "d": "2026-12-29"
     }
