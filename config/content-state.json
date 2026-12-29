@@ -91,8 +91,8 @@
       "d": "2026-12-07"
     },
     "/p/nikon-coolshot-pro3": {
-      "h": "c1e4c9388fd557db",
-      "d": "2026-12-27"
+      "h": "751fd5248aae6f32",
+      "d": "2026-12-29"
     },
     "/p/taylormade-qi35-maxlite-women-driver": {
       "h": "14121446891d08f2",
@@ -1087,8 +1087,8 @@
       "d": "2026-12-27"
     },
     "/p/nikon-coolshot-pro2-stabilized": {
-      "h": "545cecfa9b5a9cd4",
-      "d": "2026-12-27"
+      "h": "a5b33f323794e1ed",
+      "d": "2026-12-29"
     },
     "/p/bushnell-tour-v7-shift": {
       "h": "922c5e4b52a27caf",
@@ -1443,8 +1443,8 @@
       "d": "2026-12-28"
     },
     "/p/bushnell-tour-v6": {
-      "h": "715146ff828ac01d",
-      "d": "2026-12-27"
+      "h": "2e7df301a6c3e2c7",
+      "d": "2026-12-29"
     },
     "/p/voicecaddie-laser-fit": {
       "h": "a66d26232bbd942d",
@@ -4343,8 +4343,8 @@
       "d": "2026-12-21"
     },
     "/p/bushnell-pro-xm": {
-      "h": "124ac763b0d14be3",
-      "d": "2026-12-28"
+      "h": "8556e1c8613b7011",
+      "d": "2026-12-29"
     },
     "/p/majesty-sublime-women-iron": {
       "h": "1497c10a403d2595",
@@ -5251,8 +5251,8 @@
       "d": "2026-12-26"
     },
     "/c/rangefinder": {
-      "h": "b29f16a27677e7b8",
-      "d": "2026-12-28"
+      "h": "43d92b9271f07b54",
+      "d": "2026-12-29"
     },
     "/c/gps": {
       "h": "a05dbcb239aec347",
@@ -5311,7 +5311,7 @@
       "d": "2026-12-28"
     },
     "/g/rangefinder-recommend": {
-      "h": "714198b50d38d021",
+      "h": "3e735818fc784ebd",
       "d": "2026-12-29"
     },
     "/g/womens-driver-recommend": {
@@ -5495,8 +5495,8 @@
       "d": "2026-12-23"
     },
     "/g/rangefinder-recommend-advanced": {
-      "h": "42f06f2d968c33cb",
-      "d": "2026-12-28"
+      "h": "3af523447a46a0e5",
+      "d": "2026-12-29"
     },
     "/g/womens-driver-recommend-beginner": {
       "h": "570412b52b2892e7",
@@ -5607,7 +5607,7 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "3572f5c057d76488",
+      "h": "c09dc7a13b15c277",
       "d": "2026-12-29"
     },
     "/about": {
@@ -6455,5 +6455,46 @@
       "d": "2026-10-19"
     }
   },
-  "pending": []
+  "pending": [
+    {
+      "url": "/p/nikon-coolshot-pro3",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/p/nikon-coolshot-pro2-stabilized",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/p/bushnell-tour-v6",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/p/bushnell-pro-xm",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/c/rangefinder",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/g/rangefinder-recommend",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/g/rangefinder-recommend-advanced",
+      "kind": "updated",
+      "d": "2026-12-29"
+    },
+    {
+      "url": "/",
+      "kind": "updated",
+      "d": "2026-12-29"
+    }
+  ]
 }
