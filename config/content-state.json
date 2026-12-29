@@ -2999,8 +2999,8 @@
       "d": "2026-12-21"
     },
     "/p/elord-dynas9-women-iron": {
-      "h": "351cf7436f2aef7a",
-      "d": "2026-12-28"
+      "h": "71c52a0580abfdaa",
+      "d": "2026-12-30"
     },
     "/p/jestime-fairlady-women-iron": {
       "h": "9d51b9f2ee929f6f",
@@ -3403,8 +3403,8 @@
       "d": "2026-12-24"
     },
     "/p/pxg-blackops-women-iron": {
-      "h": "f9479a9b575175ea",
-      "d": "2026-12-28"
+      "h": "17bc6dd5fe65ecaf",
+      "d": "2026-12-30"
     },
     "/p/onoff-lady-2025-women-iron": {
       "h": "a003f4f5b080c1a4",
@@ -5239,8 +5239,8 @@
       "d": "2026-12-28"
     },
     "/c/iron": {
-      "h": "eb183d1f32d68b28",
-      "d": "2026-12-29"
+      "h": "69d4834df77c7b84",
+      "d": "2026-12-30"
     },
     "/c/wedge": {
       "h": "8ad5d8b745ee5391",
@@ -5351,8 +5351,8 @@
       "d": "2026-12-29"
     },
     "/g/womens-iron-recommend": {
-      "h": "94894a9b6ae545cf",
-      "d": "2026-12-28"
+      "h": "e0c888b78702728a",
+      "d": "2026-12-30"
     },
     "/g/womens-shoes-recommend": {
       "h": "e1ae72fdfb355a14",
@@ -5591,8 +5591,8 @@
       "d": "2026-12-28"
     },
     "/g/womens-iron-recommend-intermediate": {
-      "h": "1b3552e4b2973ca3",
-      "d": "2026-12-28"
+      "h": "1aa464343cd7be61",
+      "d": "2026-12-30"
     },
     "/g/womens-iron-recommend-advanced": {
       "h": "2e2d8acf754de9fa",
@@ -5615,7 +5615,7 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "912007352169aa64",
+      "h": "e537b2168cd22d3b",
       "d": "2026-12-30"
     },
     "/about": {
@@ -6991,6 +6991,31 @@
     },
     {
       "url": "/g/fairway-wood-recommend-intermediate",
+      "kind": "updated",
+      "d": "2026-12-30"
+    },
+    {
+      "url": "/p/elord-dynas9-women-iron",
+      "kind": "updated",
+      "d": "2026-12-30"
+    },
+    {
+      "url": "/p/pxg-blackops-women-iron",
+      "kind": "updated",
+      "d": "2026-12-30"
+    },
+    {
+      "url": "/c/iron",
+      "kind": "updated",
+      "d": "2026-12-30"
+    },
+    {
+      "url": "/g/womens-iron-recommend",
+      "kind": "updated",
+      "d": "2026-12-30"
+    },
+    {
+      "url": "/g/womens-iron-recommend-intermediate",
       "kind": "updated",
       "d": "2026-12-30"
     },
