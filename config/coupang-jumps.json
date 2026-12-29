@@ -7,28 +7,16 @@
     "last": "2026-12-21"
   },
   "footjoy-raingrip-glove": {
-    "price": 33160,
+    "price": 30400,
     "held": 17000,
-    "first": "2026-12-28",
-    "last": "2026-12-28"
+    "first": "2026-12-30",
+    "last": "2026-12-30"
   },
   "prgr-crystalegg-women-utility": {
     "price": 286400,
     "held": 436900,
     "first": "2026-12-26",
     "last": "2026-12-26"
-  },
-  "srixon-zxi-hybrid": {
-    "price": 330000,
-    "held": 205000,
-    "first": "2026-12-27",
-    "last": "2026-12-27"
-  },
-  "honma-bezeal3-women-hybrid": {
-    "price": 270000,
-    "held": 179000,
-    "first": "2026-12-28",
-    "last": "2026-12-28"
   },
   "honma-bezeal3-women-iron": {
     "price": 950000,
@@ -41,5 +29,23 @@
     "held": 5540,
     "first": "2026-12-29",
     "last": "2026-12-29"
+  },
+  "volvik-skull-lycra-glove": {
+    "price": 32400,
+    "held": 17260,
+    "first": "2026-12-30",
+    "last": "2026-12-30"
+  },
+  "barosports-rubber-tee-10": {
+    "price": 16980,
+    "held": 8900,
+    "first": "2026-12-30",
+    "last": "2026-12-30"
+  },
+  "footjoy-pulse-boa-shoes": {
+    "price": 171400,
+    "held": 269000,
+    "first": "2026-12-30",
+    "last": "2026-12-30"
   }
 }
