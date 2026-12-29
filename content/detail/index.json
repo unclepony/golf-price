@@ -42,7 +42,7 @@
  "cobra-optm-hybrid": "18d00fb11ecb",
  "garmin-approach-s70": "3b0b673da215",
  "garmin-approach-s50": "1a15e7cb022b",
- "voicecaddie-t13-pro": "877a7ea2473d",
+ "voicecaddie-t13-pro": "b29500f1883b",
  "golfbuddy-aim-w12": "dad89b99e234",
  "garmin-approach-r10": "67228d8b9c5b",
  "voicecaddie-sc4-pro": "6f79ca9ccf0c",
@@ -459,7 +459,7 @@
  "mycaddie-mini-mg3": "f23bf39c334d",
  "mycaddie-gps-m2": "b4a318bc0a4e",
  "galaxy-watch8-golf": "29f89243f5eb",
- "galaxy-watch8-classic-golf": "3ae16d0cfd23",
+ "galaxy-watch8-classic-golf": "a8b0772c3c6e",
  "footjoy-pulse-boa-shoes": "c1b46ee86343",
  "adidas-adipower-sl-boa-shoes": "5b96b404ae4c",
  "nike-victory-tour-4-boa-shoes": "8ad0b0a513dd",
@@ -1303,5 +1303,6 @@
  "crestgolf-wood-putting-mat-3m": "0e8d1151aa8a",
  "layerlab-alignment-stick-holder": "98196be01c77",
  "barosports-rubber-tee-10": "320f7c292ce8",
- "birdieguard-winter-rubber-tee": "dd8efdc24f02"
+ "birdieguard-winter-rubber-tee": "dd8efdc24f02",
+ "garmin-approach-s72": "d706aede8ebb"
 }
