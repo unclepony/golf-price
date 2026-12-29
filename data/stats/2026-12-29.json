@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-29",
+  "saved": "2026-12-29T09:02+09:00",
+  "by": {
+    "act": {
+      "캠페인: chatgpt.com|/g/womens-fairway-wood-recommend": 1,
+      "캠페인: chatgpt.com|/p/majesty-royal-women-fairway": 1
+    },
+    "asn": {
+      "AS24432 Axiata (Bangladesh) Limited": 1,
+      "AS4766 Korea Telecom": 2,
+      "AS58715 EarthTelecommunication": 1
+    },
+    "asncamp": {
+      "AS24432 Axiata (Bangladesh) Limited|youtube / video / t-golf-watch-recommend-3|PC": 1,
+      "AS4766 Korea Telecom|chatgpt.com|모바일": 2,
+      "AS58715 EarthTelecommunication|youtube / video / t-golf-watch-recommend-3|PC": 1
+    },
+    "bot": {
+      "GPTBot|/p/barosports-rubber-tee-10": 1,
+      "GPTBot|/p/birdieguard-winter-rubber-tee": 1,
+      "GPTBot|/p/crestgolf-wood-putting-mat-3m": 1,
+      "GPTBot|/p/layerlab-alignment-stick-holder": 1,
+      "GPTBot|/p/mybirdie-auto-return-putting-mat": 1,
+      "Googlebot|/robots.txt": 1,
+      "OAI-SearchBot|/": 1,
+      "OAI-SearchBot|/c/bag": 1,
+      "OAI-SearchBot|/c/ball": 3,
+      "OAI-SearchBot|/c/driver": 6,
+      "OAI-SearchBot|/c/glove": 1,
+      "OAI-SearchBot|/c/gps": 1,
+      "OAI-SearchBot|/c/iron": 5,
+      "OAI-SearchBot|/c/launch": 1,
+      "OAI-SearchBot|/c/rangefinder": 6,
+      "OAI-SearchBot|/c/shoes": 5,
+      "OAI-SearchBot|/c/wedge": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026": 1,
+      "OAI-SearchBot|/g/driver-recommend-2026-intermediate": 1,
+      "OAI-SearchBot|/g/fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/golf-bag-recommend": 1,
+      "OAI-SearchBot|/g/golf-watch-recommend": 1,
+      "OAI-SearchBot|/g/putter-recommend": 1,
+      "OAI-SearchBot|/g/putter-recommend-beginner": 1,
+      "OAI-SearchBot|/g/rangefinder-recommend-beginner": 1,
+      "OAI-SearchBot|/g/utility-recommend-advanced": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend": 1,
+      "OAI-SearchBot|/g/womens-driver-recommend-beginner": 1,
+      "OAI-SearchBot|/g/womens-fairway-wood-recommend": 1,
+      "OAI-SearchBot|/g/womens-utility-recommend": 1,
+      "OAI-SearchBot|/jp": 1,
+      "OAI-SearchBot|/qa/golf-gps-watch-beginner": 1,
+      "OAI-SearchBot|/qa/golf-rangefinder-recommend": 1,
+      "OAI-SearchBot|/qa/senior-golf-clubs-beginner": 1,
+      "OAI-SearchBot|/robots.txt": 1,
+      "PerplexityBot|/c/bag": 6,
+      "PerplexityBot|/c/ball": 4,
+      "PerplexityBot|/c/gps": 1,
+      "PerplexityBot|/c/iron": 1,
+      "PerplexityBot|/c/launch": 1,
+      "PerplexityBot|/c/practice": 1,
+      "PerplexityBot|/c/putter": 1,
+      "PerplexityBot|/c/shoes": 3,
+      "PerplexityBot|/c/utility": 1,
+      "PerplexityBot|/c/wood": 1,
+      "PerplexityBot|/g/driver-recommend-2026-intermediate": 1,
+      "PerplexityBot|/g/driver-recommend-2026-pro": 1,
+      "PerplexityBot|/g/fairway-wood-recommend": 1,
+      "PerplexityBot|/g/fairway-wood-recommend-pro": 1,
+      "PerplexityBot|/g/golf-ball-compare-advanced": 1,
+      "PerplexityBot|/g/golf-ball-compare-beginner": 1,
+      "PerplexityBot|/g/golf-shoes-recommend": 1,
+      "PerplexityBot|/g/golf-shoes-recommend-beginner": 1,
+      "PerplexityBot|/g/golf-watch-recommend-intermediate": 1,
+      "PerplexityBot|/g/iron-recommend-advanced": 1,
+      "PerplexityBot|/g/launch-monitor-recommend": 1,
+      "PerplexityBot|/g/practice-gear-recommend-intermediate": 1,
+      "PerplexityBot|/g/putter-recommend": 1,
+      "PerplexityBot|/g/rangefinder-recommend-beginner": 1,
+      "PerplexityBot|/g/utility-recommend": 1,
+      "PerplexityBot|/g/womens-fairway-wood-recommend": 1,
+      "PerplexityBot|/g/womens-shoes-recommend": 1,
+      "PerplexityBot|/jp": 1,
+      "PerplexityBot|/p/adidas-adizero-zg-boa-women-shoes": 1,
+      "PerplexityBot|/p/adidas-alphamotion-boa-shoes": 1,
+      "PerplexityBot|/p/adidas-codechaos25-boa-women-shoes": 1,
+      "PerplexityBot|/p/adidas-samba-golf-shoes": 1,
+      "PerplexityBot|/p/adidas-zg23-shoes": 1,
+      "PerplexityBot|/p/aeik-impact-sticker": 1,
+      "PerplexityBot|/p/asics-gel-kayano-ace-2-shoes": 1,
+      "PerplexityBot|/p/bridgestone-bforged-200cbplus-iron": 1,
+      "PerplexityBot|/p/bridgestone-blady-women-fairway": 1,
+      "PerplexityBot|/p/callaway-apex-cb24-iron": 1,
+      "PerplexityBot|/p/callaway-xforged-max-iron": 1,
+      "PerplexityBot|/p/cobra-kingmax-women-iron": 1,
+      "PerplexityBot|/p/crestgolf-wood-putting-mat-3m": 1,
+      "PerplexityBot|/p/ecco-biom-c4-women-shoes": 1,
+      "PerplexityBot|/p/ecco-biom-c5-shoes": 1,
+      "PerplexityBot|/p/ecco-golf-street-vibe-shoes": 1,
+      "PerplexityBot|/p/ecco-s-three-boa-shoes": 1,
+      "PerplexityBot|/p/ecco-street-720-goretex-women-shoes": 1,
+      "PerplexityBot|/p/evnroll-er2-putter": 1,
+      "PerplexityBot|/p/footjoy-flow2-boa-shoes": 1,
+      "PerplexityBot|/p/footjoy-flow2-boa-women-shoes": 1,
+      "PerplexityBot|/p/footjoy-hyperflex-boa-shoes": 1,
+      "PerplexityBot|/p/footjoy-hyperflex-boa-women-shoes": 1,
+      "PerplexityBot|/p/footjoy-hyperflex-carbon-shoes": 1,
+      "PerplexityBot|/p/footjoy-pulse-boa-shoes": 1,
+      "PerplexityBot|/p/footjoy-pure-touch-glove": 1,
+      "PerplexityBot|/p/footjoy-quantum-women-shoes": 1,
+      "PerplexityBot|/p/footjoy-tour-rival-boa-shoes": 1,
+      "PerplexityBot|/p/footjoy-tour-rival-women-shoes": 1,
+      "PerplexityBot|/p/gfore-gallivanter-shoes": 1,
+      "PerplexityBot|/p/gfore-mg4-plus-o2-shoes": 1,
+      "PerplexityBot|/p/honma-beres-aizu-hybrid": 1,
+      "PerplexityBot|/p/honma-tw747-putter": 1,
+      "PerplexityBot|/p/jordan-adg-5-shoes": 1,
+      "PerplexityBot|/p/lab-mezz1-putter": 1,
+      "PerplexityBot|/p/majesty-prestigio13-iron": 1,
+      "PerplexityBot|/p/majesty-prestigio14-fairway": 1,
+      "PerplexityBot|/p/majesty-prestigio14-iron": 1,
+      "PerplexityBot|/p/mycaddie-mini-mg3": 1,
+      "PerplexityBot|/p/nike-air-max-1-86-og-g-shoes": 1,
+      "PerplexityBot|/p/nike-air-max-90-g-women-shoes": 1,
+      "PerplexityBot|/p/nike-roshe-g-shoes": 1,
+      "PerplexityBot|/p/odyssey-aione-milled-six-t-putter": 1,
+      "PerplexityBot|/p/ping-gle3-women-putter": 1,
+      "PerplexityBot|/p/ping-i240-iron": 1,
+      "PerplexityBot|/p/ping-kushin4-putter": 1,
+      "PerplexityBot|/p/ping-pld-milled-ds72-putter": 1,
+      "PerplexityBot|/p/ping-pld-milled-oslo3-putter": 1,
+      "PerplexityBot|/p/ping-scottsdale-crazye-putter": 1,
+      "PerplexityBot|/p/ping-scottsdale-tec-ally-blue-h-putter": 1,
+      "PerplexityBot|/p/ping-scottsdale-tec-hayden-putter": 1,
+      "PerplexityBot|/p/puma-fusion-pro-shoes": 1,
+      "PerplexityBot|/p/pxg-battle-ready2-brandon-putter": 1,
+      "PerplexityBot|/p/solbaramjip-putting-mat-3m": 1,
+      "PerplexityBot|/p/taylormade-sim2-titanium-fairway": 1,
+      "PerplexityBot|/p/taylormade-spider-tour-v-putter": 1,
+      "PerplexityBot|/p/taylormade-systm2-putter": 1,
+      "PerplexityBot|/p/techskin-monkeypak-wrist-trainer": 1,
+      "PerplexityBot|/p/titleist-players5-carbon-stand": 1,
+      "PerplexityBot|/p/volvik-performance-wheel-stand": 1,
+      "PerplexityBot|/p/xxio13-iron": 1,
+      "PerplexityBot|/p/yamaha-rmx-vdm-iron": 1,
+      "PerplexityBot|/p/yamaha-udplus2-women-fairway": 1,
+      "PerplexityBot|/p/zikandi-body-swing-ball": 1,
+      "PerplexityBot|/qa": 1,
+      "PerplexityBot|/qa/3-wood-vs-5-wood": 1,
+      "PerplexityBot|/qa/forgiving-iron-beginner": 1,
+      "PerplexityBot|/qa/winter-golf-glove": 1,
+      "PerplexityBot|/qa/winter-indoor-golf-practice": 1,
+      "PerplexityBot|/robots.txt": 2,
+      "bingbot|/p/callaway-quantum-maxfast-fairway": 1,
+      "bingbot|/p/under72-impact-sticker": 1,
+      "bingbot|/robots.txt": 2
+    },
+    "cty": {
+      "BD": 2,
+      "KR": 2
+    },
+    "depth": {
+      "/g/womens-fairway-wood-recommend|첫 화면": 1,
+      "/p/majesty-royal-women-fairway|첫 화면": 1
+    },
+    "dev": {
+      "PC": 2,
+      "모바일": 2
+    },
+    "hour": {
+      "07": 2,
+      "08": 2
+    },
+    "landdev": {
+      "/g|PC|외부": 2,
+      "/g|모바일|외부": 1,
+      "/p|모바일|외부": 1
+    },
+    "landgdev": {
+      "/g/golf-watch-recommend|PC": 2,
+      "/g/womens-fairway-wood-recommend|모바일": 1
+    },
+    "landref": {
+      "캠페인: chatgpt.com|/g|모바일": 1,
+      "캠페인: chatgpt.com|/p|모바일": 1,
+      "캠페인: youtube|/g|PC": 2
+    },
+    "out": {
+      "/g/womens-fairway-wood-recommend|callaway-elyte-women-fairway": 1,
+      "/g/womens-fairway-wood-recommend|ping-gle4-women-fairway": 1,
+      "/g/womens-fairway-wood-recommend|xxio13-women-fairway": 1,
+      "/p/majesty-royal-women-fairway|majesty-royal-women-fairway": 1
+    },
+    "outact": {
+      "조작 후|캠페인: chatgpt.com": 4
+    },
+    "outcamp": {
+      "chatgpt.com|callaway-elyte-women-fairway": 1,
+      "chatgpt.com|majesty-royal-women-fairway": 1,
+      "chatgpt.com|ping-gle4-women-fairway": 1,
+      "chatgpt.com|xxio13-women-fairway": 1
+    },
+    "outdev": {
+      "/g|모바일|결론 표": 3,
+      "/p|모바일|상품 페이지": 1
+    },
+    "outdevx": {
+      "/g|모바일|외부": 3,
+      "/p|모바일|외부": 1
+    },
+    "outref": {
+      "캠페인: chatgpt.com": 4
+    },
+    "pos": {
+      "결론 표": 3,
+      "상품 페이지": 1
+    },
+    "pv": {
+      "/g/golf-watch-recommend": 2,
+      "/g/womens-fairway-wood-recommend": 1,
+      "/p/majesty-royal-women-fairway": 1
+    },
+    "pvprice": {
+      "가격 보임|/p/majesty-royal-women-fairway": 1
+    },
+    "ref": {
+      "캠페인: chatgpt.com": 2,
+      "캠페인: youtube": 2
+    },
+    "refland": {
+      "캠페인: chatgpt.com|/g/womens-fairway-wood-recommend": 1,
+      "캠페인: chatgpt.com|/p/majesty-royal-women-fairway": 1,
+      "캠페인: youtube|/g/golf-watch-recommend": 2
+    },
+    "refurl": {
+      "chatgpt.com": 2,
+      "youtube / video / t-golf-watch-recommend-3": 2
+    },
+    "seen": {
+      "/g/golf-watch-recommend": 2,
+      "/g/womens-fairway-wood-recommend": 1,
+      "/p/majesty-royal-women-fairway": 1
+    },
+    "seendev": {
+      "/g|PC": 2,
+      "/g|모바일": 1,
+      "/p|모바일": 1
+    },
+    "seenpos": {
+      "결론 표": 3,
+      "상품 페이지": 1
+    },
+    "seenref": {
+      "캠페인: chatgpt.com": 2,
+      "캠페인: youtube": 2
+    },
+    "stay": {
+      "/g/womens-fairway-wood-recommend|10초 미만": 1,
+      "/p/majesty-royal-women-fairway|10초 미만": 1
+    },
+    "stayout": {
+      "/g|모바일|10초 미만|이동함": 1,
+      "/p|모바일|10초 미만|이동함": 1
+    },
+    "visit": {
+      "/g/golf-watch-recommend": 2,
+      "/g/womens-fairway-wood-recommend": 1,
+      "/p/majesty-royal-women-fairway": 1
+    },
+    "xpv": {
+      "/g/golf-watch-recommend": 2,
+      "/g/womens-fairway-wood-recommend": 1,
+      "/p/majesty-royal-women-fairway": 1
+    },
+    "ytbot": {
+      "youtube / video / t-golf-watch-recommend-3": 2
+    },
+    "ytbotland": {
+      "/g|PC": 2
+    }
+  },
+  "journey": [
+    {
+      "hour": "08",
+      "pid": "majesty-royal-women-fairway",
+      "page": "/p/majesty-royal-women-fairway",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/p/majesty-royal-women-fairway",
+      "trail": "/p/majesty-royal-women-fairway",
+      "steps": 1,
+      "secs": 9,
+      "dev": "모바일",
+      "pos": "상품 페이지"
+    },
+    {
+      "hour": "08",
+      "pid": "ping-gle4-women-fairway",
+      "page": "/g/womens-fairway-wood-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-fairway-wood-recommend",
+      "trail": "/g/womens-fairway-wood-recommend",
+      "steps": 1,
+      "secs": 25,
+      "dev": "모바일",
+      "pos": "결론 표"
+    },
+    {
+      "hour": "08",
+      "pid": "xxio13-women-fairway",
+      "page": "/g/womens-fairway-wood-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-fairway-wood-recommend",
+      "trail": "/g/womens-fairway-wood-recommend",
+      "steps": 1,
+      "secs": 6,
+      "dev": "모바일",
+      "pos": "결론 표"
+    },
+    {
+      "hour": "08",
+      "pid": "callaway-elyte-women-fairway",
+      "page": "/g/womens-fairway-wood-recommend",
+      "src": "캠페인: chatgpt.com",
+      "kw": "",
+      "url": "chatgpt.com",
+      "land": "/g/womens-fairway-wood-recommend",
+      "trail": "/g/womens-fairway-wood-recommend",
+      "steps": 1,
+      "secs": 94,
+      "dev": "모바일",
+      "pos": "결론 표"
+    }
+  ]
+}

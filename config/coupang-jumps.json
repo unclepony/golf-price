@@ -18,27 +18,9 @@
     "first": "2026-12-26",
     "last": "2026-12-26"
   },
-  "techskin-elite-fit-women-pair-glove": {
-    "price": 35000,
-    "held": 18720,
-    "first": "2026-12-26",
-    "last": "2026-12-26"
-  },
   "srixon-zxi-hybrid": {
     "price": 330000,
     "held": 205000,
-    "first": "2026-12-27",
-    "last": "2026-12-27"
-  },
-  "mmc-putting-gate": {
-    "price": 12250,
-    "held": 6800,
-    "first": "2026-12-27",
-    "last": "2026-12-27"
-  },
-  "nike-infinity-tour-2-shoes": {
-    "price": 190000,
-    "held": 124800,
     "first": "2026-12-27",
     "last": "2026-12-27"
   },
@@ -53,5 +35,11 @@
     "held": 1820000,
     "first": "2026-12-28",
     "last": "2026-12-28"
+  },
+  "zion-training-grip": {
+    "price": 2830,
+    "held": 5540,
+    "first": "2026-12-29",
+    "last": "2026-12-29"
   }
 }
