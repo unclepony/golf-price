@@ -3251,12 +3251,12 @@
       "d": "2026-12-22"
     },
     "/p/adidas-adipower26-boa-women-shoes": {
-      "h": "257067641cdb54b6",
-      "d": "2026-12-25"
+      "h": "463f2d0605e70b32",
+      "d": "2026-12-31"
     },
     "/p/wideangle-cloudium-fancy-women-shoes": {
-      "h": "2f703cf4b4b91d24",
-      "d": "2026-12-25"
+      "h": "c034a68b1bfbde10",
+      "d": "2026-12-31"
     },
     "/p/sunmountain-c130-cart": {
       "h": "1d6276423d6170c0",
@@ -3871,8 +3871,8 @@
       "d": "2026-12-25"
     },
     "/p/skechers-go-golf-elite-6-women-shoes": {
-      "h": "262c4e0c5991184d",
-      "d": "2026-12-25"
+      "h": "1b96329faac1747e",
+      "d": "2026-12-31"
     },
     "/p/footjoy-hyperflex-boa-women-shoes": {
       "h": "09dc7fb3daf31e1e",
@@ -4875,8 +4875,8 @@
       "d": "2026-12-16"
     },
     "/p/ua-charged-breathe-2-sl-women-shoes": {
-      "h": "1175c68aad41e7fd",
-      "d": "2026-12-25"
+      "h": "198881cf5cf2324f",
+      "d": "2026-12-31"
     },
     "/p/nike-infinity-tour-2-shoes": {
       "h": "1bfd3e819f82ab00",
@@ -5147,8 +5147,8 @@
       "d": "2026-12-25"
     },
     "/p/adidas-s2g-26-women-shoes": {
-      "h": "272f8374141b72f2",
-      "d": "2026-12-25"
+      "h": "f6c3fdc6e1567c94",
+      "d": "2026-12-31"
     },
     "/p/zenmore-masterfit-swing-band": {
       "h": "8a7be504bc4359a3",
@@ -5283,8 +5283,8 @@
       "d": "2026-12-24"
     },
     "/c/shoes": {
-      "h": "7a7cb0794f8ccdca",
-      "d": "2026-12-28"
+      "h": "a1fc4512a346579d",
+      "d": "2026-12-31"
     },
     "/c/bag": {
       "h": "ba3ed173be4a77d7",
@@ -5371,8 +5371,8 @@
       "d": "2026-12-30"
     },
     "/g/womens-shoes-recommend": {
-      "h": "aecc8730f1e0d63b",
-      "d": "2026-12-30"
+      "h": "3dfb661632856b1b",
+      "d": "2026-12-31"
     },
     "/g/golf-gift-guide-2026": {
       "h": "f2926cc5d44ff275",
@@ -5619,8 +5619,8 @@
       "d": "2026-11-29"
     },
     "/g/womens-shoes-recommend-beginner": {
-      "h": "39111c4b64d67165",
-      "d": "2026-12-25"
+      "h": "03f2eeccd46b8ac2",
+      "d": "2026-12-31"
     },
     "/g/womens-shoes-recommend-intermediate": {
       "h": "f3fccc0e19d9318d",
@@ -5631,8 +5631,8 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "dc97cf3b805c6b2d",
-      "d": "2026-12-30"
+      "h": "d915157a054ea73f",
+      "d": "2026-12-31"
     },
     "/about": {
       "h": "2017092cc610983a",
@@ -6936,11 +6936,6 @@
       "d": "2026-12-30"
     },
     {
-      "url": "/g/womens-shoes-recommend",
-      "kind": "updated",
-      "d": "2026-12-30"
-    },
-    {
       "url": "/g/golf-gift-guide-2026",
       "kind": "updated",
       "d": "2026-12-30"
@@ -6987,11 +6982,6 @@
     },
     {
       "url": "/g/womens-utility-recommend-intermediate",
-      "kind": "updated",
-      "d": "2026-12-30"
-    },
-    {
-      "url": "/",
       "kind": "updated",
       "d": "2026-12-30"
     },
@@ -7484,6 +7474,51 @@
       "url": "/g/golf-bag-recommend",
       "kind": "updated",
       "d": "2026-12-30"
+    },
+    {
+      "url": "/p/adidas-adipower26-boa-women-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/wideangle-cloudium-fancy-women-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/skechers-go-golf-elite-6-women-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/ua-charged-breathe-2-sl-women-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/adidas-s2g-26-women-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/c/shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/g/womens-shoes-recommend",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/g/womens-shoes-recommend-beginner",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/",
+      "kind": "updated",
+      "d": "2026-12-31"
     }
   ]
 }
