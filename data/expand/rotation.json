@@ -37,7 +37,7 @@
     "glove": "2026-12-28",
     "practice": "2026-12-28",
     "womens-wood": "2026-12-29",
-    "womens-utility": "2026-12-27",
+    "womens-utility": "2026-12-30",
     "womens-iron": "2026-12-27"
   },
   "relinkFirst": {
@@ -88,14 +88,15 @@
     }
   },
   "soonTried": {
-    "honma-aizu-women-hybrid": "2026-12-27",
-    "elord-dynas9-women-utility": "2026-12-27",
-    "yamaha-cs2025-women-utility": "2026-12-27",
+    "honma-aizu-women-hybrid": "2026-12-30",
+    "elord-dynas9-women-utility": "2026-12-30",
+    "yamaha-cs2025-women-utility": "2026-12-30",
     "ping-gle3-women-iron": "2026-12-27",
     "elord-dynas9-women-iron": "2026-12-27",
     "honma-nx-women-driver": "2026-12-30",
     "titleist-trufeel": "2026-12-29",
     "wideangle-cloudium-fancy-women-shoes": "2026-12-29",
-    "mizuno-stmax230-hybrid": "2026-12-29"
+    "mizuno-stmax230-hybrid": "2026-12-29",
+    "majesty-prestigio13-women-utility": "2026-12-30"
   }
 }
