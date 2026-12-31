@@ -2443,8 +2443,8 @@
       "d": "2026-12-28"
     },
     "/p/majesty-royale-women-driver": {
-      "h": "61a17273c4698d55",
-      "d": "2026-12-28"
+      "h": "1e885785f6453eb2",
+      "d": "2027-01-01"
     },
     "/p/voicecaddie-vc4": {
       "h": "24a96466360f0c3a",
@@ -3579,8 +3579,8 @@
       "d": "2026-12-28"
     },
     "/p/honma-tw-queen-women-driver": {
-      "h": "247b9cd34c1f9970",
-      "d": "2026-12-28"
+      "h": "a8c539aff1cfa8c9",
+      "d": "2027-01-01"
     },
     "/p/callaway-quantum-mini-buffy-fairway": {
       "h": "227a522c52e78908",
@@ -5243,36 +5243,40 @@
       "d": "2026-12-31"
     },
     "/p/gravitycaddy-auto-teeup": {
-      "h": "fc7d5fb15fa73211",
-      "d": "2026-12-31"
+      "h": "66f04d2a49d4d1a8",
+      "d": "2027-01-01"
     },
     "/p/homenlink-chickenwing-armband": {
-      "h": "098b37c2bdb03720",
-      "d": "2026-12-31"
+      "h": "62b5596880e418dc",
+      "d": "2027-01-01"
     },
     "/p/greenunion-t-ball-liner": {
-      "h": "7a777d1f9dd6c5bd",
-      "d": "2026-12-31"
+      "h": "37a29d64d973f27b",
+      "d": "2027-01-01"
     },
     "/p/gx16-putting-mat": {
-      "h": "b32f07700acb9301",
-      "d": "2026-12-31"
+      "h": "0846788e0719a197",
+      "d": "2027-01-01"
     },
     "/p/bj-twoway-hybrid-h504": {
-      "h": "d251287bdfc83aa4",
-      "d": "2026-12-31"
+      "h": "17b08c7c7c7167a1",
+      "d": "2027-01-01"
+    },
+    "/p/taylormade-glory27-women-driver": {
+      "h": "e9915f97c787d48f",
+      "d": "2027-01-01"
     },
     "/c/driver": {
-      "h": "457589ea36a208ee",
-      "d": "2026-12-31"
+      "h": "2b624f2ceb1712ca",
+      "d": "2027-01-01"
     },
     "/c/wood": {
-      "h": "1a4c83086e809b8e",
-      "d": "2026-12-31"
+      "h": "73f7961ddf4e9775",
+      "d": "2027-01-01"
     },
     "/c/utility": {
-      "h": "20c88dcdb6891f3e",
-      "d": "2026-12-30"
+      "h": "29f9063157a08631",
+      "d": "2027-01-01"
     },
     "/c/iron": {
       "h": "69d4834df77c7b84",
@@ -5319,28 +5323,28 @@
       "d": "2026-12-31"
     },
     "/g/driver-recommend-2026": {
-      "h": "ce7eea79127aba80",
-      "d": "2026-12-31"
+      "h": "6229ea120611e7c8",
+      "d": "2027-01-01"
     },
     "/g/fairway-wood-recommend": {
-      "h": "f6899f26da0f0810",
-      "d": "2026-12-30"
+      "h": "49d0676936352e85",
+      "d": "2027-01-01"
     },
     "/g/utility-recommend": {
-      "h": "61135f8ff8a8536b",
-      "d": "2026-12-30"
+      "h": "b91ce84e3463a4ae",
+      "d": "2027-01-01"
     },
     "/g/womens-fairway-wood-recommend": {
-      "h": "a3230b82f2ea24fa",
-      "d": "2026-12-31"
+      "h": "9e958a1b127a9998",
+      "d": "2027-01-01"
     },
     "/g/iron-recommend": {
       "h": "cd7de1f388909fc4",
       "d": "2026-12-30"
     },
     "/g/womens-utility-recommend": {
-      "h": "a927a1313b690dbb",
-      "d": "2026-12-30"
+      "h": "79d592e120b7367b",
+      "d": "2027-01-01"
     },
     "/g/wedge-recommend": {
       "h": "3fa1d4c2412e3213",
@@ -5355,8 +5359,8 @@
       "d": "2026-12-30"
     },
     "/g/womens-driver-recommend": {
-      "h": "0018565ec736a6c8",
-      "d": "2026-12-30"
+      "h": "5462d6bfb3c60c2b",
+      "d": "2027-01-01"
     },
     "/g/putter-recommend": {
       "h": "63ba029cd686513f",
@@ -5543,8 +5547,8 @@
       "d": "2026-12-28"
     },
     "/g/womens-driver-recommend-intermediate": {
-      "h": "609f0d5494ee18bf",
-      "d": "2026-12-26"
+      "h": "acb20017858e125a",
+      "d": "2027-01-01"
     },
     "/g/womens-driver-recommend-advanced": {
       "h": "1f762e2f8eeff243",
@@ -5651,8 +5655,8 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "b7384ef02b07712a",
-      "d": "2026-12-31"
+      "h": "38024d99fd45dcfd",
+      "d": "2027-01-01"
     },
     "/about": {
       "h": "2017092cc610983a",
@@ -8355,31 +8359,6 @@
       "d": "2026-12-31"
     },
     {
-      "url": "/p/gravitycaddy-auto-teeup",
-      "kind": "new",
-      "d": "2026-12-31"
-    },
-    {
-      "url": "/p/homenlink-chickenwing-armband",
-      "kind": "new",
-      "d": "2026-12-31"
-    },
-    {
-      "url": "/p/greenunion-t-ball-liner",
-      "kind": "new",
-      "d": "2026-12-31"
-    },
-    {
-      "url": "/p/gx16-putting-mat",
-      "kind": "new",
-      "d": "2026-12-31"
-    },
-    {
-      "url": "/p/bj-twoway-hybrid-h504",
-      "kind": "new",
-      "d": "2026-12-31"
-    },
-    {
       "url": "/c/practice",
       "kind": "updated",
       "d": "2026-12-31"
@@ -8405,9 +8384,99 @@
       "d": "2026-12-31"
     },
     {
+      "url": "/p/majesty-royale-women-driver",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/p/honma-tw-queen-women-driver",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/p/gravitycaddy-auto-teeup",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/p/homenlink-chickenwing-armband",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/p/greenunion-t-ball-liner",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/p/gx16-putting-mat",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/p/bj-twoway-hybrid-h504",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/p/taylormade-glory27-women-driver",
+      "kind": "new",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/c/driver",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/c/wood",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/c/utility",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/g/driver-recommend-2026",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/g/fairway-wood-recommend",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/g/utility-recommend",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/g/womens-fairway-wood-recommend",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/g/womens-utility-recommend",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/g/womens-driver-recommend",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/g/womens-driver-recommend-intermediate",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
       "url": "/",
       "kind": "updated",
-      "d": "2026-12-31"
+      "d": "2027-01-01"
     }
   ]
 }
