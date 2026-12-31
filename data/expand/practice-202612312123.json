@@ -1,0 +1,182 @@
+[
+ {
+  "id": "relink-sklz-smash-bag",
+  "query": "SKLZ 스매시백 골프 임팩트백",
+  "must": [
+   "sklz",
+   "스매시"
+  ],
+  "exclude": [
+   "임팩트볼",
+   "중고",
+   "부품",
+   "교체용"
+  ]
+ },
+ {
+  "id": "relink-puttist-2-digital-putting",
+  "query": "퍼티스트2 디지털 퍼팅연습기",
+  "must": [
+   "퍼티스트"
+  ],
+  "exclude": [
+   "매트만",
+   "거치대만",
+   "중고",
+   "부품",
+   "교체용",
+   "리퍼"
+  ]
+ },
+ {
+  "id": "relink-golflex-shot-tracker-2",
+  "query": "골플렉스 샷트래커2 스윙매트",
+  "must": [
+   "골플렉스",
+   "샷트래커"
+  ],
+  "exclude": [
+   "중고",
+   "부품",
+   "교체용",
+   "리퍼",
+   "손목",
+   "지박스"
+  ]
+ },
+ {
+  "id": "relink-chicken-doctor-armband",
+  "query": "골프 치킨닥터 치킨윙교정 암밴드",
+  "must": [
+   "치킨닥터"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼",
+   "부품",
+   "교체용",
+   "파크골프",
+   "해외",
+   "직구",
+   "일본",
+   "유통품"
+  ]
+ },
+ {
+  "id": "relink-greenhour-swing-mat",
+  "query": "그린아워 골프 실내외 연습용 스윙 매트 고밀도 8mm",
+  "must": [
+   "그린아워"
+  ],
+  "exclude": [
+   "중고",
+   "리퍼",
+   "부품",
+   "교체용",
+   "파크골프",
+   "해외",
+   "직구",
+   "일본",
+   "유통품"
+  ],
+  "mustAny": [
+   "매트"
+  ]
+ },
+ {
+  "id": "d01",
+  "query": "골프 퍼팅 매트 4m",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d02",
+  "query": "골프 볼 회수기 줍는 튜브",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d03",
+  "query": "골프 실내 퍼팅 그린 대형",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d04",
+  "query": "골프 팔꿈치 스윙 플레인 교정기",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d05",
+  "query": "골프 자동 티업기",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d06",
+  "query": "골프 퍼팅 정렬 거울",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d07",
+  "query": "골프 체중이동 발판 연습",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d08",
+  "query": "골프공 라인 마커 도구",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d09",
+  "query": "골프 스탠스 정렬 매트",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d10",
+  "query": "골프 다운스윙 래깅 연습기",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d11",
+  "query": "골프 퍼팅 스피드 연습",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ },
+ {
+  "id": "d12",
+  "query": "골프 스윙 연습 고무 타이어 임팩트",
+  "must": [
+   "__discover__"
+  ],
+  "exclude": []
+ }
+]
