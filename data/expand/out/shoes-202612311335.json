@@ -1,0 +1,42 @@
+{
+ "puma-avant-shoes": {
+  "none": "검색 10개 중 조건 맞는 상품 없음",
+  "seen": [
+   "깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 고급롤화장지",
+   "키루에 의자 컴퓨터의자 책상의자 사무용의자푹신한 메쉬 의자",
+   "☆레스트리☆ ♥ S20 타워 클린",
+   "제니퍼룸 전자동 에스프레소 커피머신",
+   "★(골드박스) 특가 입장권 1인권"
+  ]
+ },
+ "puma-avant-women-shoes": {
+  "none": "검색 10개 중 조건 맞는 상품 없음",
+  "seen": [
+   "깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 고급롤화장지, 30m, 30개입, 1개",
+   "키루에 의자 컴퓨터의자 책상의자 사무용의자푹신한 메쉬 의자, 블랙",
+   "[충청] [제천] 리솜 레스트리/포레스트, 쿠팡 단독 특가 패키지!",
+   "제니퍼룸 전자동 에스프레소 커피머신, JR-EM0212WHDP, 화이트",
+   "[청도] [골드박스] 청도 프로방스 입장권"
+  ]
+ },
+ "skechers-go-golf-prestige-sl-women-shoes": {
+  "link": "https://link.coupang.com/re/AFFSDP?lptag=AF1139540&pageKey=9707840418&itemId=29044095680&vendorItemId=95971113575&traceid=V0-153-c68c42b066b79cd4&requestid=20261231132545091073959400&token=31850C%7CMIXED&pt=0&slot=6",
+  "title": "스케쳐스 여성 핸즈프리 슬립인즈 고골프 프레스티지 SL 123126",
+  "rocket": false,
+  "productId": "9707840418",
+  "price": 433300,
+  "image": "https://ads-partners.coupang.com/image1/zuG67gEEOF5ewQYszhbzDKY8GRRTMblkp2Xu8Fbp6Ai-5yrlbmdBPcLua4jkSk1yPVM8E7LyXv6ID3Diu3VhCIha6VU-EkRPM0_rB649mYh2zLdJtq6LyAjyxqhu2xWa4SH6DLrZIEkx1BY6DU2dDwR0OOgiBukeKEOZeXI8E8KJ8lZWy1snTNEwgawFKzwAl-SJViKJHSwJuI_iM_dLACfVehsnCc1MCevYayOESO8KeifiqLIHq4A321Hy5GqiLZJt4GI5dMNzyVedJ-CkKGyvIjciNRmGgnvcWD9bhNrebFHjMK3gIvHH7Igcpgf1Es9662B6ygyS4Z5FA2uITy85Hr-9DALEqcQtQKmI4Tn0WDyKOvlPWmWgKBoeiXSiHb1gR2qmvzADfMbVaCf7l8-BWs5_uPt8xed9jWlKb66JRS7W3Vujv2Oz9exmGIVWJmk1XBQGRnY8xFBwmi1Mwkg8N8sju5tdn84olHsOn9sCcHGffHikjOmZT31nagnKH1OvttbMb2mhKl0Vi842jDn3417cxPEtTXquBNyl7AFR2797T5Z4BzDeYcSu4WiIWZXEIwZsTYk9blmE",
+  "checked": "2026-12-31",
+  "cands": 6
+ },
+ "ecco-classic-hybrid-women-shoes": {
+  "none": "검색 9개 중 조건 맞는 상품 없음",
+  "seen": [
+   "에코 골프화 바이옴 G2 프리 여성/101533-50756",
+   "에코 골프 바이옴 투어 여성 골프화 화이트 / Golf Biom Tour [132903-01007]",
+   "에코 여성용 비옴 골프 하이브리드 W 10054301163",
+   "에코 골프화 클래식 하이브리드 윙팁 골프화 스파이크리스",
+   "ECCO 에코 남성용 클래식 하이브리드 하이드로맥스 방수"
+  ]
+ }
+}
