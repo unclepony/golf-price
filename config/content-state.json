@@ -3863,7 +3863,7 @@
       "d": "2026-12-23"
     },
     "/p/nike-air-max-1-86-og-g-shoes": {
-      "h": "e51c5c2800ff00d0",
+      "h": "24c4a4e888006c74",
       "d": "2026-12-31"
     },
     "/p/adidas-samba-golf-shoes": {
@@ -4203,7 +4203,7 @@
       "d": "2026-12-19"
     },
     "/p/jordan-adg-5-shoes": {
-      "h": "186ae1d0b6b6e94c",
+      "h": "212f105b4b171135",
       "d": "2026-12-31"
     },
     "/p/ping-sc-oj-cart": {
@@ -4603,11 +4603,11 @@
       "d": "2026-12-22"
     },
     "/p/adidas-solarmotion-boa-24-shoes": {
-      "h": "6405d7c2d7eb190d",
+      "h": "ca7c2e0bcfc7bf94",
       "d": "2026-12-31"
     },
     "/p/mizuno-neo-impact-shoes": {
-      "h": "d7ebabae486c26f2",
+      "h": "99b72648d70f2f42",
       "d": "2026-12-31"
     },
     "/p/ping-sporty-mq-cart": {
@@ -4983,7 +4983,7 @@
       "d": "2026-12-19"
     },
     "/p/gfore-gallivanter-shoes": {
-      "h": "5759c339cc337ca4",
+      "h": "4ff47acfb543db6c",
       "d": "2026-12-31"
     },
     "/p/pelz-putting-tutor": {
@@ -5031,7 +5031,7 @@
       "d": "2026-12-22"
     },
     "/p/ecco-classic-hybrid-shoes": {
-      "h": "6e64049384c1ece4",
+      "h": "0449bcb2bab86ed7",
       "d": "2026-12-31"
     },
     "/p/skechers-go-golf-prestige-sl-shoes": {
@@ -5195,7 +5195,7 @@
       "d": "2026-12-31"
     },
     "/p/descente-acmt-max-shoes": {
-      "h": "484b3ff54ff88a53",
+      "h": "1829859ad1b819e0",
       "d": "2026-12-31"
     },
     "/p/descente-acmt-tour-shoes": {
@@ -5283,7 +5283,7 @@
       "d": "2026-12-24"
     },
     "/c/shoes": {
-      "h": "dbbc2b439947a6df",
+      "h": "a753a4bcae10a718",
       "d": "2026-12-31"
     },
     "/c/bag": {
@@ -5343,7 +5343,7 @@
       "d": "2026-12-30"
     },
     "/g/golf-shoes-recommend": {
-      "h": "ab44021d6c3b4958",
+      "h": "8024427148e2e814",
       "d": "2026-12-31"
     },
     "/g/golf-watch-recommend": {
@@ -5555,7 +5555,7 @@
       "d": "2026-12-25"
     },
     "/g/golf-shoes-recommend-intermediate": {
-      "h": "94016fb9ffecfbef",
+      "h": "8175696bc32e7c7b",
       "d": "2026-12-31"
     },
     "/g/golf-shoes-recommend-advanced": {
@@ -5631,7 +5631,7 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "8cbaf2dbf47f0ffa",
+      "h": "dc2b1b3099da9723",
       "d": "2026-12-31"
     },
     "/about": {
@@ -6941,6 +6941,61 @@
     },
     {
       "url": "/g/golf-bag-recommend",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/nike-air-max-1-86-og-g-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/jordan-adg-5-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/adidas-solarmotion-boa-24-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/mizuno-neo-impact-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/gfore-gallivanter-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/ecco-classic-hybrid-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/p/descente-acmt-max-shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/c/shoes",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/g/golf-shoes-recommend",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/g/golf-shoes-recommend-intermediate",
+      "kind": "updated",
+      "d": "2026-12-31"
+    },
+    {
+      "url": "/",
       "kind": "updated",
       "d": "2026-12-31"
     }
