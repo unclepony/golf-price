@@ -194,6 +194,10 @@
       "won": 125000,
       "d": "2026-12-14"
     },
+    "bj-twoway-hybrid-h504": {
+      "won": 114000,
+      "d": "2026-12-31"
+    },
     "blacktee-shot5": {
       "won": 299000,
       "d": "2026-12-07"
@@ -1670,13 +1674,25 @@
       "won": 20830,
       "d": "2026-11-08"
     },
+    "gravitycaddy-auto-teeup": {
+      "won": 179900,
+      "d": "2026-12-31"
+    },
     "greenhour-swing-mat": {
       "won": 21000,
       "d": "2026-12-16"
     },
+    "greenunion-t-ball-liner": {
+      "won": 8900,
+      "d": "2026-12-31"
+    },
     "grosspang-face-aimer": {
       "won": 9990,
       "d": "2026-12-07"
+    },
+    "gx16-putting-mat": {
+      "won": 127000,
+      "d": "2026-12-31"
     },
     "h1-hinge-stick": {
       "won": 80000,
@@ -1685,6 +1701,10 @@
     "holida-ball-feeder": {
       "won": 25170,
       "d": "2026-12-28"
+    },
+    "homenlink-chickenwing-armband": {
+      "won": 9800,
+      "d": "2026-12-31"
     },
     "homeswing-package-trainer": {
       "won": 28800,
