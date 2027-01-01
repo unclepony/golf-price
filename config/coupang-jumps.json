@@ -18,18 +18,6 @@
     "first": "2026-12-28",
     "last": "2026-12-28"
   },
-  "volvik-skull-lycra-glove": {
-    "price": 32400,
-    "held": 17260,
-    "first": "2026-12-30",
-    "last": "2026-12-30"
-  },
-  "callaway-winter-glory-women-pair-glove": {
-    "price": 28000,
-    "held": 48400,
-    "first": "2026-12-31",
-    "last": "2026-12-31"
-  },
   "ua-charged-breathe-2-sl-women-shoes": {
     "price": 54100,
     "held": 35600,
@@ -47,5 +35,11 @@
     "held": 150610,
     "first": "2027-01-01",
     "last": "2027-01-01"
+  },
+  "mmc-putting-gate": {
+    "price": 12250,
+    "held": 6800,
+    "first": "2027-01-02",
+    "last": "2027-01-02"
   }
 }
