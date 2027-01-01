@@ -28,7 +28,7 @@
     "wood": "2026-12-30",
     "utility": "2026-12-31",
     "iron": "2026-12-30",
-    "putter": "2026-12-29",
+    "putter": "2027-01-01",
     "rangefinder": "2026-12-29",
     "gps": "2026-12-29",
     "launch": "2026-12-30",
@@ -87,6 +87,9 @@
     },
     "launch": {
       "garmin-approach-g82": "2026-12-30 쿠팡 결과 1건(9472207422) 121.86만원 — 국내 권장가 95.9만원의 1.27배·로켓 아님·해외 판매글식 상품명이라 구매대행으로 보고 뺌. 정식 판매글이 나오면 다음 launch 차례에 다시(후보 파일 data/expand/launch-202611240922.json)"
+    },
+    "putter": {
+      "scotty-cameron-2026-oc-phantom": "2027-01-01 팬텀 3.2·12·11R OC·패스트백 OC·팬텀 5 OC 쿠팡 결과가 특별 주문·왼손·아메리카 모델 등 해외 판매글(120만~283만원, 공식 $499~549의 약 2~4배)이라 뺌 — 국내 정품 판매글이 나오면 다음 putter 차례에 다시(후보 파일 data/expand/putter-202701010024.json)"
     }
   },
   "soonTried": {
@@ -99,6 +102,7 @@
     "titleist-trufeel": "2026-12-31",
     "wideangle-cloudium-fancy-women-shoes": "2026-12-31",
     "mizuno-stmax230-hybrid": "2026-12-31",
-    "majesty-prestigio13-women-utility": "2026-12-30"
+    "majesty-prestigio13-women-utility": "2026-12-30",
+    "golfbuddy-gb-laser-2s-pro": "2027-01-01"
   }
 }
