@@ -1323,8 +1323,8 @@
       "d": "2027-01-01"
     },
     "/p/callaway-paradym-aismoke-max-fairway": {
-      "h": "e391eeb20c1cee61",
-      "d": "2027-01-01"
+      "h": "a97177468c45c9c8",
+      "d": "2027-01-02"
     },
     "/p/xxio13-fairway": {
       "h": "26116268ebe601ac",
@@ -2031,12 +2031,12 @@
       "d": "2027-01-01"
     },
     "/p/onoff-cbt526-fairway": {
-      "h": "1e15ac8608a4b6b3",
-      "d": "2027-01-01"
+      "h": "17d68a8e9bf4284b",
+      "d": "2027-01-02"
     },
     "/p/honma-beres09-fairway": {
-      "h": "4dc850c7ae7f35b7",
-      "d": "2027-01-01"
+      "h": "d13afaa460384905",
+      "d": "2027-01-02"
     },
     "/p/pxg-lightning-fairway": {
       "h": "af450e6fa548256b",
@@ -2943,16 +2943,16 @@
       "d": "2027-01-01"
     },
     "/p/honma-beres10-fairway": {
-      "h": "03f4d583b157ccff",
-      "d": "2027-01-01"
+      "h": "ccb399030baa6557",
+      "d": "2027-01-02"
     },
     "/p/wilson-dynapower-max-fairway": {
       "h": "92291107f0c2a458",
       "d": "2027-01-01"
     },
     "/p/majesty-conquest-fairway": {
-      "h": "44068eabdeebe8f8",
-      "d": "2027-01-01"
+      "h": "a9fc2f9e45c9ef73",
+      "d": "2027-01-02"
     },
     "/p/cobra-optm-women-fairway": {
       "h": "9ecd976ba86918bc",
@@ -3279,8 +3279,8 @@
       "d": "2027-01-01"
     },
     "/p/majesty-prestigio14-fairway": {
-      "h": "e185fa942b9db216",
-      "d": "2027-01-01"
+      "h": "02da059a1f069b37",
+      "d": "2027-01-02"
     },
     "/p/honma-beres-aizu-fairway": {
       "h": "24438b6e17363c0d",
@@ -4771,8 +4771,8 @@
       "d": "2027-01-01"
     },
     "/p/ryoma-f-fairway": {
-      "h": "6cbd9bc9cc013c1e",
-      "d": "2027-01-01"
+      "h": "00fe102e1e7f7c5b",
+      "d": "2027-01-02"
     },
     "/p/yamaha-drivestar-fairway": {
       "h": "252eaec2f1316582",
@@ -4831,8 +4831,8 @@
       "d": "2026-12-30"
     },
     "/p/prgr-rs-just-fairway": {
-      "h": "4597d2c11e63d4c4",
-      "d": "2027-01-01"
+      "h": "c4730ae75560a741",
+      "d": "2027-01-02"
     },
     "/p/cobra-dsadapt-max-women-iron": {
       "h": "bf6b07022152d058",
@@ -5275,8 +5275,8 @@
       "d": "2027-01-01"
     },
     "/c/wood": {
-      "h": "43fc72e4f54f73f7",
-      "d": "2027-01-01"
+      "h": "76b233ec73dac566",
+      "d": "2027-01-02"
     },
     "/c/utility": {
       "h": "29f9063157a08631",
@@ -5331,8 +5331,8 @@
       "d": "2027-01-01"
     },
     "/g/fairway-wood-recommend": {
-      "h": "79b0c724ccad7c6a",
-      "d": "2027-01-01"
+      "h": "13491665daa25647",
+      "d": "2027-01-02"
     },
     "/g/utility-recommend": {
       "h": "b91ce84e3463a4ae",
@@ -5427,8 +5427,8 @@
       "d": "2026-12-28"
     },
     "/g/fairway-wood-recommend-intermediate": {
-      "h": "db89d4867f1452b7",
-      "d": "2026-12-30"
+      "h": "6cffa3b444930f07",
+      "d": "2027-01-02"
     },
     "/g/fairway-wood-recommend-advanced": {
       "h": "c38a931686d40970",
@@ -5659,8 +5659,8 @@
       "d": "2026-12-16"
     },
     "/": {
-      "h": "949f00b6f906a423",
-      "d": "2027-01-01"
+      "h": "b728542b9cdef8bf",
+      "d": "2027-01-02"
     },
     "/about": {
       "h": "2017092cc610983a",
@@ -6656,11 +6656,6 @@
       "d": "2027-01-01"
     },
     {
-      "url": "/p/callaway-paradym-aismoke-max-fairway",
-      "kind": "updated",
-      "d": "2027-01-01"
-    },
-    {
       "url": "/p/xxio13-fairway",
       "kind": "updated",
       "d": "2027-01-01"
@@ -6702,16 +6697,6 @@
     },
     {
       "url": "/p/yonex-ezonegt3-fairway",
-      "kind": "updated",
-      "d": "2027-01-01"
-    },
-    {
-      "url": "/p/onoff-cbt526-fairway",
-      "kind": "updated",
-      "d": "2027-01-01"
-    },
-    {
-      "url": "/p/honma-beres09-fairway",
       "kind": "updated",
       "d": "2027-01-01"
     },
@@ -6796,17 +6781,7 @@
       "d": "2027-01-01"
     },
     {
-      "url": "/p/honma-beres10-fairway",
-      "kind": "updated",
-      "d": "2027-01-01"
-    },
-    {
       "url": "/p/wilson-dynapower-max-fairway",
-      "kind": "updated",
-      "d": "2027-01-01"
-    },
-    {
-      "url": "/p/majesty-conquest-fairway",
       "kind": "updated",
       "d": "2027-01-01"
     },
@@ -6837,11 +6812,6 @@
     },
     {
       "url": "/p/honma-bezeal3-fairway",
-      "kind": "updated",
-      "d": "2027-01-01"
-    },
-    {
-      "url": "/p/majesty-prestigio14-fairway",
       "kind": "updated",
       "d": "2027-01-01"
     },
@@ -7016,11 +6986,6 @@
       "d": "2027-01-01"
     },
     {
-      "url": "/p/ryoma-f-fairway",
-      "kind": "updated",
-      "d": "2027-01-01"
-    },
-    {
       "url": "/p/yamaha-drivestar-fairway",
       "kind": "updated",
       "d": "2027-01-01"
@@ -7032,11 +6997,6 @@
     },
     {
       "url": "/p/maruman-shuttle-fairway",
-      "kind": "updated",
-      "d": "2027-01-01"
-    },
-    {
-      "url": "/p/prgr-rs-just-fairway",
       "kind": "updated",
       "d": "2027-01-01"
     },
@@ -7057,11 +7017,6 @@
     },
     {
       "url": "/c/putter",
-      "kind": "updated",
-      "d": "2027-01-01"
-    },
-    {
-      "url": "/g/fairway-wood-recommend",
       "kind": "updated",
       "d": "2027-01-01"
     },
@@ -7666,11 +7621,6 @@
       "d": "2027-01-01"
     },
     {
-      "url": "/c/wood",
-      "kind": "updated",
-      "d": "2027-01-01"
-    },
-    {
       "url": "/g/womens-fairway-wood-recommend",
       "kind": "updated",
       "d": "2027-01-01"
@@ -7686,14 +7636,69 @@
       "d": "2027-01-01"
     },
     {
-      "url": "/",
+      "url": "/vs/callaway-gbb-women-fairway-vs-callaway-quantummax-women-fairway",
       "kind": "updated",
       "d": "2027-01-01"
     },
     {
-      "url": "/vs/callaway-gbb-women-fairway-vs-callaway-quantummax-women-fairway",
+      "url": "/p/callaway-paradym-aismoke-max-fairway",
       "kind": "updated",
-      "d": "2027-01-01"
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/p/onoff-cbt526-fairway",
+      "kind": "updated",
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/p/honma-beres09-fairway",
+      "kind": "updated",
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/p/honma-beres10-fairway",
+      "kind": "updated",
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/p/majesty-conquest-fairway",
+      "kind": "updated",
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/p/majesty-prestigio14-fairway",
+      "kind": "updated",
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/p/ryoma-f-fairway",
+      "kind": "updated",
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/p/prgr-rs-just-fairway",
+      "kind": "updated",
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/c/wood",
+      "kind": "updated",
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/g/fairway-wood-recommend",
+      "kind": "updated",
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/g/fairway-wood-recommend-intermediate",
+      "kind": "updated",
+      "d": "2027-01-02"
+    },
+    {
+      "url": "/",
+      "kind": "updated",
+      "d": "2027-01-02"
     }
   ]
 }
