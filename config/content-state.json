@@ -5355,7 +5355,7 @@
       "d": "2027-01-01"
     },
     "/g/golf-ball-compare": {
-      "h": "da494a2efb98fb0a",
+      "h": "c7cb1ed1424a3c54",
       "d": "2027-01-01"
     },
     "/g/rangefinder-recommend": {
@@ -5375,16 +5375,16 @@
       "d": "2027-01-01"
     },
     "/g/golf-watch-recommend": {
-      "h": "d9aa3d6144b3bc1a",
-      "d": "2026-12-30"
+      "h": "a7c0cb663fbfa8e1",
+      "d": "2027-01-01"
     },
     "/g/launch-monitor-recommend": {
       "h": "5f5f5168db51b303",
       "d": "2026-12-30"
     },
     "/g/golf-bag-recommend": {
-      "h": "cdc8bd2728a76131",
-      "d": "2026-12-31"
+      "h": "79e2d899de31d1b9",
+      "d": "2027-01-01"
     },
     "/g/golf-glove-recommend": {
       "h": "c8fd8f6e42847942",
@@ -7087,6 +7087,21 @@
     },
     {
       "url": "/vs/odyssey-aione-tripletrack-putter-vs-ping-shea-putter",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/g/golf-ball-compare",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/g/golf-watch-recommend",
+      "kind": "updated",
+      "d": "2027-01-01"
+    },
+    {
+      "url": "/g/golf-bag-recommend",
       "kind": "updated",
       "d": "2027-01-01"
     }
