@@ -38,7 +38,7 @@
     "practice": "2026-12-31",
     "womens-wood": "2027-01-01",
     "womens-utility": "2027-01-02",
-    "womens-iron": "2026-12-30"
+    "womens-iron": "2027-01-02"
   },
   "relinkFirst": {
     "_설명": "2-2(상품 번호 없는 상품 가격 다시 잇기)에서 한 번도 검색 요청에 안 들어간 상품 — 그 분야 차례에 이 id 를 먼저 넣고, 요청에 넣었으면 여기서 지운다(gp-1121-2, 2026-11-21). #66(사장님 확인 기다림) 위 11줄은 넣지 않음"
@@ -97,6 +97,10 @@
     },
     "womens-utility": {
       "callaway-quantum-maxos-women-hybrid": "2027-01-02 해외 공식(callawaygolf.com)에는 2026 여성 퀀텀 맥스 OS 하이브리드가 있으나 국내 출시·공식 사양 확인 못 함(캘러웨이코리아 페이지 이 환경에서 막힘), 쿠팡 검색 결과도 없음 — 다음 womens-utility 차례에 다시(요청 data/expand/out/relink-womens-utility-202701020823.json)"
+    },
+    "womens-iron": {
+      "kasco-pereina-gold-women-iron": "2027-01-02 쿠팡 결과 '카스코 페레이나 골드 여성 아이언세트 7개'(8915118634) 49.8만원 — 웹 검색으로 카스코 공식 사양을 못 찾고 공식 사이트(kasco.co.jp)는 이 환경에서 막혀 넣지 않음. 다음 womens-iron 차례에 공식 사양 확인 뒤(요청 data/expand/out/relink-womens-iron-202701022123.json)",
+      "prgr-ls-2025-women-iron": "2027-01-02 다른 검색에서 '2025 PRGR LS 골프 프로기아 아이언 여성용 7자루 세트' 발견 — 2025 LS 에 여성 아이언이 있는지 공식 확인 못 함(보도는 드라이버·우드·유틸만). 다음 차례에 확인"
     }
   },
   "soonTried": {
