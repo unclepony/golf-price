@@ -37,7 +37,7 @@
     "glove": "2026-12-31",
     "practice": "2026-12-31",
     "womens-wood": "2027-01-01",
-    "womens-utility": "2026-12-30",
+    "womens-utility": "2027-01-02",
     "womens-iron": "2026-12-30"
   },
   "relinkFirst": {
@@ -94,6 +94,9 @@
     },
     "bag": {
       "mizuno-mx007-cart": "2027-01-02 다시 잇기 검색에서 '[정식대리점] 26년 한국미즈노 MX 007 남성용 경량 골프 캐디백'(품번 5LXC2602, 다나와 기획전) 발견 — 이 환경에서 한국미즈노 공식 페이지가 막혀 사양 확인 못 해 넣지 않음. 다음 bag 차례에 공식 사양 확인 뒤 후보로"
+    },
+    "womens-utility": {
+      "callaway-quantum-maxos-women-hybrid": "2027-01-02 해외 공식(callawaygolf.com)에는 2026 여성 퀀텀 맥스 OS 하이브리드가 있으나 국내 출시·공식 사양 확인 못 함(캘러웨이코리아 페이지 이 환경에서 막힘), 쿠팡 검색 결과도 없음 — 다음 womens-utility 차례에 다시(요청 data/expand/out/relink-womens-utility-202701020823.json)"
     }
   },
   "soonTried": {
